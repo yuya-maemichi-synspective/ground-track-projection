@@ -1,0 +1,5 @@
+low inclinations: azimuthal variance > 9/31250 > 8/28545 >= Mercator variance, for 0 < s <= 3/10
+F_hat(9/10, 3/5) - V_{9/10}(A_M) / 2 in [-0.002284368, -0.001955082], negative
+s >= 9/10: d/ds V_s(A_M) / 2 > 0.4147207647, d/ds F_hat(s, 3/5) < 0.2861111111, difference > 1/10
+sin 17.45 deg < 3/10 < sin 17.46 deg; sin 64.15 deg < 9/10 < sin 64.16 deg
+PASS

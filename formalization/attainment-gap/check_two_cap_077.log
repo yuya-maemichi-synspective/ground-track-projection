@@ -1,0 +1,32 @@
+Python 3.13.18 NumPy 2.5.3 python-flint 0.9.0 FLINT 3.6.0 Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39
+c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0 -std=c++17 -O3 -fno-fast-math -ffp-contract=off
+fleet_s: 0.76922337 < sin(50.2842 degrees) < 0.76922338
+s=7200/10000 max_step=30/10000 leaves=13408 skipped=374 vertices=14128 band_only=9329 angular_cells=153568 min_units=147688/2^34 unresolved=0
+s=7230/10000 max_step=30/10000 leaves=13181 skipped=374 vertices=13897 band_only=8977 angular_cells=157440 min_units=134625/2^34 unresolved=0
+s=7260/10000 max_step=30/10000 leaves=12989 skipped=374 vertices=13701 band_only=8646 angular_cells=161760 min_units=131099/2^34 unresolved=0
+s=7290/10000 max_step=30/10000 leaves=12897 skipped=384 vertices=13624 band_only=8370 angular_cells=168128 min_units=133557/2^34 unresolved=0
+s=7320/10000 max_step=30/10000 leaves=12877 skipped=393 vertices=13615 band_only=8119 angular_cells=175872 min_units=137623/2^34 unresolved=0
+s=7350/10000 max_step=30/10000 leaves=12869 skipped=402 vertices=13616 band_only=7887 angular_cells=183328 min_units=131920/2^34 unresolved=0
+s=7380/10000 max_step=30/10000 leaves=12865 skipped=405 vertices=13615 band_only=7665 angular_cells=190400 min_units=131228/2^34 unresolved=0
+s=7410/10000 max_step=30/10000 leaves=12899 skipped=415 vertices=13664 band_only=7454 angular_cells=198720 min_units=134639/2^34 unresolved=0
+s=7440/10000 max_step=30/10000 leaves=13159 skipped=432 vertices=13936 band_only=7272 angular_cells=213248 min_units=134672/2^34 unresolved=0
+s=7470/10000 max_step=30/10000 leaves=13460 skipped=448 vertices=14255 band_only=7084 angular_cells=229472 min_units=137307/2^34 unresolved=0
+s=7500/10000 max_step=30/10000 leaves=13757 skipped=455 vertices=14558 band_only=6925 angular_cells=244256 min_units=132270/2^34 unresolved=0
+s=7520/10000 max_step=20/10000 leaves=12345 skipped=438 vertices=13144 band_only=5931 angular_cells=230816 min_units=133969/2^34 unresolved=0
+s=7540/10000 max_step=20/10000 leaves=12552 skipped=449 vertices=13355 band_only=5839 angular_cells=240512 min_units=131304/2^34 unresolved=0
+s=7560/10000 max_step=20/10000 leaves=12837 skipped=453 vertices=13649 band_only=5768 angular_cells=263840 min_units=135885/2^34 unresolved=0
+s=7580/10000 max_step=20/10000 leaves=13024 skipped=459 vertices=13848 band_only=5670 angular_cells=315712 min_units=136728/2^34 unresolved=0
+s=7600/10000 max_step=20/10000 leaves=13282 skipped=466 vertices=14118 band_only=5594 angular_cells=372736 min_units=133039/2^34 unresolved=0
+s=7620/10000 max_step=20/10000 leaves=13768 skipped=494 vertices=14646 band_only=5507 angular_cells=473952 min_units=137440/2^34 unresolved=0
+s=7640/10000 max_step=20/10000 leaves=14613 skipped=534 vertices=15541 band_only=5446 angular_cells=632544 min_units=132122/2^34 unresolved=0
+s=7650/10000 max_step=10/10000 leaves=12992 skipped=494 vertices=13804 band_only=4736 angular_cells=553600 min_units=159307/2^34 unresolved=0
+s=7660/10000 max_step=10/10000 leaves=13352 skipped=514 vertices=14188 band_only=4698 angular_cells=623168 min_units=138486/2^34 unresolved=0
+s=7670/10000 max_step=10/10000 leaves=14017 skipped=540 vertices=14882 band_only=4669 angular_cells=742304 min_units=131122/2^34 unresolved=0
+s=7680/10000 max_step=10/10000 leaves=14698 skipped=555 vertices=15583 band_only=4633 angular_cells=1246784 min_units=133069/2^34 unresolved=0
+s=7685/10000 max_step=5/10000 leaves=14560 skipped=553 vertices=15441 band_only=4582 angular_cells=1440608 min_units=131261/2^34 unresolved=0
+s=7690/10000 max_step=5/10000 leaves=14899 skipped=561 vertices=15790 band_only=4563 angular_cells=1691232 min_units=131668/2^34 unresolved=0
+s=7695/10000 max_step=5/10000 leaves=15319 skipped=581 vertices=16242 band_only=4554 angular_cells=2000256 min_units=131096/2^34 unresolved=0
+s=7700/10000 max_step=5/10000 leaves=16025 skipped=611 vertices=16998 band_only=4529 angular_cells=2522656 min_units=131788/2^34 unresolved=0
+anchor_leaves=352644 vertices=373838 angular_cells=15426912 minimum=131096/2^34
+closed_slabs=25 uniform_gap=1/131072 unresolved=0 runtime_seconds=10.156
+PASS

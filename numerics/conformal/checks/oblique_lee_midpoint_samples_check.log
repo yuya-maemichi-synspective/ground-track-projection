@@ -1,0 +1,28 @@
+12 satellites, 103668 steps
+
+1. smallest distance of an end of a step from a cone point, degrees
+   PASS  oblique Lee, 32 W: 0.356976, recorded 0.357
+   PASS  oblique Lee, 35 W: 0.039036, recorded 0.039
+
+2. smallest distance of a midpoint from a cone point, degrees
+   PASS  Peirce: 0.105011, recorded 0.1050
+   PASS  oblique Lee, 32 W: 0.287190, recorded 0.2872
+   oblique Lee, 35 W: 0.295822, STRIX-7, 43095 s after its epoch, 2026-12-07 17:36:13 UTC, from the cone point at latitude 0.0000, longitude -160.2644; the ends of this step at 0.039036 and 0.593527
+   the next satellites: STRIX-1 0.301992, STRIX-4 0.443825, STRIX-2 0.447113
+   the end of a step of part 1 at 35 W is on the track of STRIX-7
+
+3. dispersion of ln k -> of ln s at the midpoints: fleet mean ; fleet maximum
+   Peirce             0.208662 -> 0.211135 ; 0.229266 -> 0.233611
+   oblique Lee, 32 W  0.175918 -> 0.176231 ; 0.197242 -> 0.197322
+   oblique Lee, 35 W  0.174732 -> 0.175044 ; 0.196118 -> 0.196280
+   PASS  Peirce: recorded 0.2087 -> 0.2111 ; 0.2293 -> 0.2336
+   PASS  oblique Lee, 32 W: recorded 0.1759 -> 0.1762 ; 0.1972 -> 0.1973
+   PASS  oblique Lee, 35 W, ln s: recorded 0.1750 ; 0.1963
+   oblique Lee, 35 W, ln s minus ln k by satellite: +0.000039 to +0.000531
+
+4. reduction against Peirce's map at 35 W, percent: fleet mean ; fleet maximum
+   ln s 17.094 ; 15.980
+   ln k 16.260 ; 14.458
+   PASS  ln s: recorded 17.1 ; 16.0
+
+PASS

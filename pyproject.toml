@@ -1,0 +1,46 @@
+# Python environment of the programs under formalization/ and numerics/, for uv.
+#
+#   uv sync --locked                          create .venv from uv.lock and install numerics/ in it
+#   uv run --locked python path/to/program.py run a program in that environment
+#
+# A program that carries its own "# /// script" header is run by `uv run program.py` in an
+# environment built from that header; `uv run --locked python program.py` runs it in this one.
+#
+# numerics/ is a package: its programs import one another by full names (numerics.conformal.opt4).
+# The install is editable, a path file in .venv that points to this directory, so a program runs
+# from any directory and no PYTHONPATH is set.  formalization/ is not a package; its programs
+# import the modules beside them.
+#
+# Versions: python-flint, mpmath, sympy, z3-solver and pyproj are the versions written in the
+# tree's logs and notes.  The logs record numpy 2.5.3 and scipy 1.18.1 under Python 3.13.18.
+# The tree records no version of sgp4, skyfield or shapely; theirs and that of matplotlib are the
+# newest releases that resolved on 2026-12-19.  The three PNG files of numerics/conformal/ were
+# drawn with matplotlib 3.11.2, the version written in each of them; another version may give
+# other bytes.
+
+[project]
+name = "ground-track-projection"
+version = "0"
+description = "Python environment of the programs under formalization/ and numerics/"
+requires-python = "==3.13.*"
+dependencies = [
+    "numpy==2.5.3",
+    "scipy==1.18.1",
+    "python-flint==0.9.0",
+    "mpmath==1.3.0",
+    "sympy==1.14.0",
+    "z3-solver==5.4.2.0",
+    "pyproj==3.8.0",
+    "matplotlib==3.11.2",
+    "sgp4==2.27",
+    "skyfield==1.55",
+    "shapely==2.2.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.32,<0.12"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = ""
+module-name = "numerics"

@@ -1,0 +1,14 @@
+midpoint on a cone point: node 64.937669 deg, mean anomaly -0.037590 deg, smallest distance 0.0e+00 deg
+shift of the mean anomaly [deg] | closest midpoint [deg] | plain CV | sigma_ls | CV_eps
+  45.000 |  1.69607 |  0.293 | 0.2280 | 0.293
+   5.000 |  0.34937 |  0.319 | 0.2311 | 0.290
+   0.300 |  0.30191 |  0.332 | 0.2334 | 0.291
+   0.100 |  0.10064 |  0.363 | 0.2341 | 0.295
+   0.050 |  0.05032 |  0.412 | 0.2346 | 0.295
+   0.020 |  0.02013 |  0.534 | 0.2354 | 0.295
+   0.010 |  0.01006 |  0.692 | 0.2361 | 0.295
+   0.006 |  0.00604 |  0.858 | 0.2366 | 0.295
+   0.005 |  0.00503 |  0.930 | 0.2368 | 0.295
+   0.002 |  0.00201 |  1.420 | 0.2379 | 0.295
+closest midpoint farther than 0.3 deg: plain CV 0.293 to 0.332
+all windows: sigma_ls 0.2280 to 0.2379, CV_eps 0.290 to 0.295

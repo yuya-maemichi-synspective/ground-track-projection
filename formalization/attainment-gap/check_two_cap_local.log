@@ -1,0 +1,21 @@
+Python 3.13.18 python-flint 0.9.0 FLINT 3.6.0 NumPy 2.5.3
+s in [311/400, 779/1000]; |t1|, |t2| <= 2/25 in cells of 1/500; theta in [21 pi/64, 24 pi/64]; modes 16; phase panels 2048
+tables_seconds=1.5
+theta_piece=0 boxes=515 evaluations=1030 least_pivot=[0.000850859 +/- 3.83e-10] seconds=78
+theta_piece=1 boxes=506 evaluations=2042 least_pivot=[3.93236e-5 +/- 4.06e-11] seconds=152
+theta_piece=2 boxes=506 evaluations=3054 least_pivot=[3.93236e-5 +/- 4.06e-11] seconds=228
+theta_piece=3 boxes=509 evaluations=4072 least_pivot=[3.93236e-5 +/- 4.06e-11] seconds=307
+theta_piece=4 boxes=513 evaluations=5098 least_pivot=[3.93236e-5 +/- 4.06e-11] seconds=386
+theta_piece=5 boxes=518 evaluations=6134 least_pivot=[3.93236e-5 +/- 4.06e-11] seconds=465
+theta_piece=6 boxes=525 evaluations=7184 least_pivot=[3.93236e-5 +/- 4.06e-11] seconds=543
+theta_piece=7 boxes=534 evaluations=8252 least_pivot=[3.93236e-5 +/- 4.06e-11] seconds=621
+theta_piece=8 boxes=547 evaluations=9346 least_pivot=[3.93236e-5 +/- 4.06e-11] seconds=702
+theta_piece=9 boxes=562 evaluations=10470 least_pivot=[3.93236e-5 +/- 4.06e-11] seconds=786
+theta_piece=10 boxes=580 evaluations=11630 least_pivot=[3.93236e-5 +/- 4.06e-11] seconds=873
+theta_piece=11 boxes=606 evaluations=12842 least_pivot=[3.93236e-5 +/- 4.06e-11] seconds=963
+theta_piece=12 boxes=635 evaluations=14112 least_pivot=[3.93236e-5 +/- 4.06e-11] seconds=1059
+theta_piece=13 boxes=676 evaluations=15464 least_pivot=[9.88278e-6 +/- 3.21e-12] seconds=1161
+theta_piece=14 boxes=728 evaluations=16920 least_pivot=[9.88278e-6 +/- 3.21e-12] seconds=1271
+theta_piece=15 boxes=789 evaluations=18498 least_pivot=[9.88278e-6 +/- 3.21e-12] seconds=1388
+boxes=9249 evaluations=18498 least_pivot=[9.88278e-6 +/- 3.21e-12] runtime_seconds=1388.0
+PASS

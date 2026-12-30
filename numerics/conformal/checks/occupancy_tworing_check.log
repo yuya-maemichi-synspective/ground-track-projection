@@ -1,0 +1,113 @@
+1. reduced variance F_s(t) against the kernel quadrature, and F_s'(t) against central differences of F_s (h = 1e-4)
+   iota = 10.0, rings at 3.0 deg: F_s = 0.072849652172, kernel quadrature 0.072849652172; F_s' = +0.0529791412, difference quotient +0.0529791225
+   iota = 10.0, rings at 8.17065 deg: F_s = 0.078176629083, kernel quadrature 0.078176629083; F_s' = +0.0000001806, difference quotient -0.0000001779
+   iota = 30.0, rings at 12.0 deg: F_s = 0.045921947145, kernel quadrature 0.045921947145; F_s' = +0.0620519721, difference quotient +0.0620519721
+   iota = 45.0, rings at 7.71594 deg: F_s = 0.042044968582, kernel quadrature 0.042044968582; F_s' = -0.0000000003, difference quotient +0.0000000006
+   iota = 60.0, rings at 27.96178 deg: F_s = 0.039452294728, kernel quadrature 0.039452294728; F_s' = -0.0000000017, difference quotient -0.0000000006
+   iota = 60.0, rings at 59.2 deg: F_s = 0.099743842244, kernel quadrature 0.099743842244; F_s' = +0.0004682949, difference quotient +0.0004681332
+   iota = 60.0, rings at 75.0 deg: F_s = 0.059000552740, kernel quadrature 0.059000552740; F_s' = -0.0073552492, difference quotient -0.0073552494
+   iota = 82.6, rings at 20.0 deg: F_s = 0.042631876763, kernel quadrature 0.042631876763; F_s' = -0.0427797694, difference quotient -0.0427797678
+   iota = 82.6, rings at 82.0 deg: F_s = 0.367305472007, kernel quadrature 0.367305472007; F_s' = +0.0879254781, difference quotient +0.0879254675
+   iota = 82.6, rings at 88.0 deg: F_s = 0.360541145233, kernel quadrature 0.360541145233; F_s' = -0.0001711995, difference quotient -0.0001711995
+   largest |F_s - kernel quadrature| = 9.7e-15; largest |F_s' - difference quotient| = 3.6e-07
+
+2. outside the band, t >= beta: F_s' < exp(-4 t) (1 - E exp(4 T)) < 0; limit of F_s; Var[ln cosh T] against Li2(tan^4(iota/2)) / 2
+   iota = 5.0: F_s' at t = beta x (1, 1.02, 1.3, 2, 4): -1.377e+00, -1.184e+00, -7.122e-01, -3.506e-01, -7.667e-02; largest F_s' - bound: -6.9e-02; F_s(beta + 6) - Var[ln cosh T] = +2.3e-13; Var[ln cosh T] = 0.000001816949, closed form 0.000001816949
+   iota = 30.0: F_s' at t = beta x (1, 1.02, 1.3, 2, 4): -5.829e-01, -4.179e-01, -1.254e-01, -2.030e-02, -2.348e-04; largest F_s' - bound: -1.9e-07; F_s(beta + 6) - Var[ln cosh T] = +1.6e-12; Var[ln cosh T] = 0.002580717168, closed form 0.002580717168
+   iota = 60.0: F_s' at t = beta x (1, 1.02, 1.3, 2, 4): -3.033e-01, -1.927e-01, -2.745e-02, -6.388e-04, -1.695e-08; largest F_s' - bound: -7.9e-16; F_s(beta + 6) - Var[ln cosh T] = +1.2e-12; Var[ln cosh T] = 0.057180103489, closed form 0.057180103489
+   iota = 82.6: F_s' at t = beta x (1, 1.02, 1.3, 2, 4): -7.561e-02, -3.879e-02, -1.218e-03, -5.631e-07, -1.706e-16; largest F_s' - bound: +1.6e-18; F_s(beta + 6) - Var[ln cosh T] = +3.2e-13; Var[ln cosh T] = 0.360498381053, closed form 0.360498381053
+   iota = 89.0: F_s' at t = beta x (1, 1.02, 1.3, 2, 4): -1.022e-02, -4.060e-03, -1.477e-05, -2.531e-11, +1.132e-33; largest F_s' - bound: +2.4e-18; F_s(beta + 6) - Var[ln cosh T] = +5.8e-14; Var[ln cosh T] = 0.694029820323, closed form 0.694029820323
+
+3. stationary points of F_s on 0 < t < beta: sign changes of F_s' on 400 phases and 40 points next to the turning latitude; ring latitudes in degrees
+   iota =  3.00: 0 stationary point(s); F_s'(0+) = -4.9200 t, F_s'(beta) = -1.7637
+   iota =  5.30: 0 stationary point(s); F_s'(0+) = -0.0315 t, F_s'(beta) = -1.3363
+   iota =  5.35: 1 stationary point(s); 0.32362 deg (residual +4.8e-16, F_s = 0.1029145058); F_s'(0+) = +0.0081 t, F_s'(beta) = -1.3299
+   iota =  5.39: 1 stationary point(s); 0.71354 deg (residual -1.2e-16, F_s = 0.1025381488); F_s'(0+) = +0.0389 t, F_s'(beta) = -1.3248
+   iota =  5.45: 1 stationary point(s); 1.05892 deg (residual -1.1e-15, F_s = 0.1019817833); F_s'(0+) = +0.0835 t, F_s'(beta) = -1.3173
+   iota =  5.60: 1 stationary point(s); 1.63738 deg (residual -2.7e-15, F_s = 0.1006325094); F_s'(0+) = +0.1876 t, F_s'(beta) = -1.2990
+   iota =  6.00: 1 stationary point(s); 2.65403 deg (residual +1.4e-16, F_s = 0.0973055581); F_s'(0+) = +0.4197 t, F_s'(beta) = -1.2534
+   iota = 10.00: 1 stationary point(s); 8.17065 deg (residual +1.0e-15, F_s = 0.0781766291); F_s'(0+) = +1.0967 t, F_s'(beta) = -0.9602
+   iota = 20.00: 1 stationary point(s); 18.51105 deg (residual -4.4e-15, F_s = 0.0703435325); F_s'(0+) = +0.6625 t, F_s'(beta) = -0.6949
+   iota = 30.00: 1 stationary point(s); 28.34865 deg (residual -5.9e-15, F_s = 0.0717880288); F_s'(0+) = +0.2805 t, F_s'(beta) = -0.5829
+   iota = 40.00: 1 stationary point(s); 38.35920 deg (residual -1.8e-14, F_s = 0.0731695796); F_s'(0+) = +0.0589 t, F_s'(beta) = -0.4923
+   iota = 43.90: 1 stationary point(s); 42.35977 deg (residual +1.2e-14, F_s = 0.0744276314); F_s'(0+) = +0.0010 t, F_s'(beta) = -0.4568
+   iota = 44.00: 2 stationary point(s); 1.13118 deg (residual -3.8e-17, F_s = 0.0417750193); 42.46303 deg (residual +5.9e-14, F_s = 0.0744720411); F_s'(0+) = -0.0003 t, F_s'(beta) = -0.4559
+   iota = 45.00: 2 stationary point(s); 7.71594 deg (residual +3.6e-16, F_s = 0.0420449686); 43.49733 deg (residual +1.8e-16, F_s = 0.0749581768); F_s'(0+) = -0.0131 t, F_s'(beta) = -0.4467
+   iota = 50.00: 2 stationary point(s); 18.26798 deg (residual +6.0e-16, F_s = 0.0421797777); 48.70716 deg (residual +5.8e-15, F_s = 0.0788686887); F_s'(0+) = -0.0673 t, F_s'(beta) = -0.3999
+   iota = 60.00: 2 stationary point(s); 27.96178 deg (residual -9.4e-16, F_s = 0.0394522947); 59.20489 deg (residual -2.9e-14, F_s = 0.0997438813); F_s'(0+) = -0.1382 t, F_s'(beta) = -0.3033
+   iota = 70.00: 2 stationary point(s); 32.88456 deg (residual -1.0e-15, F_s = 0.0363497307); 69.62890 deg (residual +1.2e-14, F_s = 0.1570271054); F_s'(0+) = -0.1765 t, F_s'(beta) = -0.2035
+   iota = 80.00: 2 stationary point(s); 35.22782 deg (residual -6.5e-15, F_s = 0.0344795729); 79.89452 deg (residual -2.8e-14, F_s = 0.3025212609); F_s'(0+) = -0.1951 t, F_s'(beta) = -0.1021
+   iota = 82.60: 2 stationary point(s); 35.54018 deg (residual +5.0e-16, F_s = 0.0342163956); 82.53691 deg (residual +1.7e-14, F_s = 0.3710971416); F_s'(0+) = -0.1977 t, F_s'(beta) = -0.0756
+   iota = 85.00: 2 stationary point(s); 35.73955 deg (residual +1.7e-15, F_s = 0.0340473005); 84.96679 deg (residual +6.6e-14, F_s = 0.4561775176); F_s'(0+) = -0.1993 t, F_s'(beta) = -0.0511
+   iota = 89.00: 2 stationary point(s); 35.89677 deg (residual +1.7e-15, F_s = 0.0339134722); 88.99697 deg (residual +2.2e-13, F_s = 0.6954503164); F_s'(0+) = -0.2006 t, F_s'(beta) = -0.0102
+   iota = 89.90: 2 stationary point(s); 35.90319 deg (residual +3.2e-15, F_s = 0.0339080027); 89.89986 deg (residual +7.9e-12, F_s = 0.8017824316); F_s'(0+) = -0.2007 t, F_s'(beta) = -0.0010
+
+4. Hessian in the eight coordinates at members of the family: block formulas against central differences of the kernel quadrature (h = 2e-3)
+   iota = 60.0, rings at 27.9618 deg (minimum of the family): largest |eigenvalue by differences - by formula| = 2.0e-07
+      by differences: +0.000000 +0.021459 +0.021459 +0.049113 +0.062133 +0.166649 +0.166649 +0.273310
+      by formula:     +0.000000 +0.021459 +0.021459 +0.049113 +0.062133 +0.166649 +0.166649 +0.273310
+      blocks in u: latitude adjacent -0.056049 (-C/8 = -0.056049), opposite +0.055251 (S/8 = +0.055251), row sum +0.049113 (ell = +0.049113); longitude adjacent -0.015533 (-a/8 = -0.015533), opposite -0.053166 (-b/8 = -0.053166); mixed row -0.000000 +0.029117 -0.000000 -0.029117 (|Q|/8 = 0.029117)
+   iota = 60.0, rings at 59.2049 deg (maximum of the family): largest |eigenvalue by differences - by formula| = 5.1e-04
+      by differences: -0.704960 -0.696847 -0.668677 -0.668677 +0.000000 +0.005687 +0.077204 +0.077204
+      by formula:     -0.704448 -0.696334 -0.668174 -0.668174 +0.000000 +0.005687 +0.077205 +0.077205
+      blocks in u: latitude adjacent -0.002028 (-C/8 = -0.002029), opposite -0.016920 (S/8 = -0.016916), row sum -0.704960 (ell = -0.704448); longitude adjacent -0.001422 (-a/8 = -0.001422), opposite -0.036374 (-b/8 = -0.036374); mixed row -0.000000 +0.017324 -0.000000 -0.017324 (|Q|/8 = 0.017323)
+   iota = 10.0, rings at 8.1707 deg (maximum of the family): largest |eigenvalue by differences - by formula| = 1.0e-03
+      by differences: -1.064837 -0.943346 -0.943346 -0.901735 +0.000000 +0.353117 +0.405584 +0.405584
+      by formula:     -1.063813 -0.942358 -0.942358 -0.900727 +0.000000 +0.353117 +0.405593 +0.405593
+      blocks in u: latitude adjacent -0.040775 (-C/8 = -0.040772), opposite -0.028027 (S/8 = -0.028018), row sum -1.064837 (ell = -1.063813); longitude adjacent -0.088279 (-a/8 = -0.088279), opposite -0.106455 (-b/8 = -0.106455); mixed row +0.000000 +0.073277 -0.000000 -0.073277 (|Q|/8 = 0.073270)
+   iota = 30.0, rings at 12.0000 deg (not stationary): largest |eigenvalue by differences - by formula| = 1.4e-06
+      by differences: +0.000000 +0.077452 +0.102662 +0.102662 +0.199792 +0.290089 +0.290089 +0.306106
+      by formula:     +0.000000 +0.077453 +0.102662 +0.102662 +0.199792 +0.290089 +0.290089 +0.306108
+      blocks in u: latitude adjacent -0.057163 (-C/8 = -0.057164), opposite +0.032573 (S/8 = +0.032573), row sum +0.077452 (ell = +0.077453); longitude adjacent -0.049948 (-a/8 = -0.049948), opposite -0.083110 (-b/8 = -0.083110); mixed row -0.000000 +0.031299 -0.000000 -0.031299 (|Q|/8 = 0.031298)
+   iota = 82.6, rings at 20.0000 deg (not stationary): largest |eigenvalue by differences - by formula| = 2.3e-07
+      by differences: -0.002718 -0.002718 +0.000000 +0.003295 +0.072225 +0.140444 +0.140444 +0.318913
+      by formula:     -0.002718 -0.002718 +0.000000 +0.003295 +0.072225 +0.140444 +0.140444 +0.318913
+      blocks in u: latitude adjacent -0.078905 (-C/8 = -0.078905), opposite +0.074232 (S/8 = +0.074232), row sum +0.003295 (ell = +0.003295); longitude adjacent -0.018056 (-a/8 = -0.018056), opposite -0.044487 (-b/8 = -0.044487); mixed row -0.000000 +0.022152 +0.000000 -0.022152 (|Q|/8 = 0.022152)
+   iota = 82.6, rings at 35.5402 deg (minimum of the family): largest |eigenvalue by differences - by formula| = 1.3e-07
+      by differences: +0.000000 +0.005363 +0.005363 +0.033731 +0.060290 +0.124729 +0.124729 +0.259582
+      by formula:     +0.000000 +0.005363 +0.005363 +0.033731 +0.060290 +0.124729 +0.124729 +0.259582
+      blocks in u: latitude adjacent -0.049823 (-C/8 = -0.049823), opposite +0.064241 (S/8 = +0.064241), row sum +0.060290 (ell = +0.060290); longitude adjacent -0.008433 (-a/8 = -0.008433), opposite -0.040887 (-b/8 = -0.040887); mixed row -0.000000 +0.024666 -0.000000 -0.024666 (|Q|/8 = 0.024666)
+
+5. along the branches: F_s'' = 4 ell, eigenvalues, number of negative eigenvalues, variance against V_s(A_M)
+   iota =  5.35, maximum of the family at  0.32362 deg: F_s'' = -0.01632, common shift +0.05535, twist +0.44087, tilt +0.01093 +0.45578; negative eigenvalues 1; F_s = 0.10291451, V_s(A_M) 0.00000238, F_s - V_s(A_M) = +0.102912; sigma = 0.32080
+   iota =  5.39, maximum of the family at  0.71354 deg: F_s'' = -0.07863, common shift +0.04179, twist +0.44002, tilt -0.00320 +0.45591; negative eigenvalues 3; F_s = 0.10253815, V_s(A_M) 0.00000245, F_s - V_s(A_M) = +0.102536; sigma = 0.32022
+   iota =  5.45, maximum of the family at  1.05892 deg: F_s'' = -0.17088, common shift +0.02170, twist +0.43875, tilt -0.02405 +0.45601; negative eigenvalues 3; F_s = 0.10198178, V_s(A_M) 0.00000257, F_s - V_s(A_M) = +0.101979; sigma = 0.31935
+   iota =  5.60, maximum of the family at  1.63738 deg: F_s'' = -0.39529, common shift -0.02732, twist +0.43559, tilt -0.07455 +0.45584; negative eigenvalues 4; F_s = 0.10063251, V_s(A_M) 0.00000286, F_s - V_s(A_M) = +0.100630; sigma = 0.31723
+   iota =  6.00, maximum of the family at  2.65403 deg: F_s'' = -0.95303, common shift -0.14989, twist +0.42731, tilt -0.19920 +0.45360; negative eigenvalues 4; F_s = 0.09730556, V_s(A_M) 0.00000377, F_s - V_s(A_M) = +0.097302; sigma = 0.31194
+   iota = 10.00, maximum of the family at  8.17065 deg: F_s'' = -4.25525, common shift -0.90073, twist +0.35312, tilt -0.94236 +0.40559; negative eigenvalues 4; F_s = 0.07817663, V_s(A_M) 0.00002929, F_s - V_s(A_M) = +0.078147; sigma = 0.27960
+   iota = 20.00, maximum of the family at 18.51105 deg: F_s'' = -4.79554, common shift -1.05765, twist +0.20870, tilt -1.07875 +0.29571; negative eigenvalues 4; F_s = 0.07034353, V_s(A_M) 0.00048345, F_s - V_s(A_M) = +0.069860; sigma = 0.26522
+   iota = 30.00, maximum of the family at 28.34865 deg: F_s'' = -3.38554, common shift -0.75723, twist +0.11082, tilt -0.76720 +0.21404; negative eigenvalues 4; F_s = 0.07178803, V_s(A_M) 0.00258072, F_s - V_s(A_M) = +0.069207; sigma = 0.26793
+   iota = 40.00, maximum of the family at 38.35920 deg: F_s'' = -2.61549, common shift -0.60450, twist +0.05120, tilt -0.60128 +0.15332; negative eigenvalues 4; F_s = 0.07316958, V_s(A_M) 0.00881353, F_s - V_s(A_M) = +0.064356; sigma = 0.27050
+   iota = 43.90, maximum of the family at 42.35977 deg: F_s'' = -2.51117, common shift -0.59029, twist +0.03610, tilt -0.58098 +0.13420; negative eigenvalues 4; F_s = 0.07442763, V_s(A_M) 0.01327786, F_s - V_s(A_M) = +0.061150; sigma = 0.27281
+   iota = 44.00, minimum of the family at  1.13118 deg: F_s'' = +0.00057, common shift +0.33873, twist +0.16087, tilt +0.05882 +0.21999; negative eigenvalues 0; F_s = 0.04177502, V_s(A_M) 0.01341301, F_s - V_s(A_M) = +0.028362; sigma = 0.20439
+   iota = 44.00, maximum of the family at 42.46303 deg: F_s'' = -2.50971, common shift -0.59021, twist +0.03576, tilt -0.58074 +0.13374; negative eigenvalues 4; F_s = 0.07447204, V_s(A_M) 0.01341301, F_s - V_s(A_M) = +0.061059; sigma = 0.27290
+   iota = 45.00, minimum of the family at  7.71594 deg: F_s'' = +0.02542, common shift +0.33187, twist +0.14980, tilt +0.05412 +0.21713; negative eigenvalues 0; F_s = 0.04204497, V_s(A_M) 0.01482839, F_s - V_s(A_M) = +0.027217; sigma = 0.20505
+   iota = 45.00, maximum of the family at 43.49733 deg: F_s'' = -2.49822, common shift -0.59005, twist +0.03253, tilt -0.57902 +0.12924; negative eigenvalues 4; F_s = 0.07495818, V_s(A_M) 0.01482839, F_s - V_s(A_M) = +0.060130; sigma = 0.27378
+   iota = 50.00, minimum of the family at 18.26798 deg: F_s'' = +0.11467, common shift +0.30415, twist +0.10734, tilt +0.03777 +0.20013; negative eigenvalues 0; F_s = 0.04217978, V_s(A_M) 0.02392617, F_s - V_s(A_M) = +0.018254; sigma = 0.20538
+   iota = 50.00, maximum of the family at 48.70716 deg: F_s'' = -2.51610, common shift -0.60619, twist +0.01955, tilt -0.58779 +0.10888; negative eigenvalues 4; F_s = 0.07886869, V_s(A_M) 0.02392617, F_s - V_s(A_M) = +0.054943; sigma = 0.28084
+   iota = 60.00, minimum of the family at 27.96178 deg: F_s'' = +0.19645, common shift +0.27331, twist +0.06213, tilt +0.02146 +0.16665; negative eigenvalues 0; F_s = 0.03945229, V_s(A_M) 0.05718010, F_s - V_s(A_M) = -0.017728; sigma = 0.19863
+   iota = 60.00, maximum of the family at 59.20489 deg: F_s'' = -2.81779, common shift -0.69633, twist +0.00569, tilt -0.66817 +0.07721; negative eigenvalues 4; F_s = 0.09974388, V_s(A_M) 0.05718010, F_s - V_s(A_M) = +0.042564; sigma = 0.31582
+   iota = 70.00, minimum of the family at 32.88456 deg: F_s'' = +0.22662, common shift +0.26196, twist +0.04269, tilt +0.01220 +0.14190; negative eigenvalues 0; F_s = 0.03634973, V_s(A_M) 0.12831091, F_s - V_s(A_M) = -0.091961; sigma = 0.19066
+   iota = 70.00, maximum of the family at 69.62890 deg: F_s'' = -3.24791, common shift -0.81006, twist +0.00104, tilt -0.78132 +0.05227; negative eigenvalues 4; F_s = 0.15702711, V_s(A_M) 0.12831091, F_s - V_s(A_M) = +0.028716; sigma = 0.39627
+   iota = 80.00, minimum of the family at 35.22782 deg: F_s'' = +0.23937, common shift +0.25962, twist +0.03473, tilt +0.00630 +0.12699; negative eigenvalues 0; F_s = 0.03447957, V_s(A_M) 0.28817313, F_s - V_s(A_M) = -0.253694; sigma = 0.18569
+   iota = 80.00, maximum of the family at 79.89452 deg: F_s'' = -3.38757, common shift -0.84670, twist +0.00006, tilt -0.82693 +0.02799; negative eigenvalues 4; F_s = 0.30252126, V_s(A_M) 0.28817313, F_s - V_s(A_M) = +0.014348; sigma = 0.55002
+   iota = 82.60, minimum of the family at 35.54018 deg: F_s'' = +0.24116, common shift +0.25958, twist +0.03373, tilt +0.00536 +0.12473; negative eigenvalues 0; F_s = 0.03421640, V_s(A_M) 0.36049838, F_s - V_s(A_M) = -0.326282; sigma = 0.18498
+   iota = 82.60, maximum of the family at 82.53691 deg: F_s'' = -3.24003, common shift -0.80993, twist +0.00002, tilt -0.79414 +0.02122; negative eigenvalues 4; F_s = 0.37109714, V_s(A_M) 0.36049838, F_s - V_s(A_M) = +0.010599; sigma = 0.60918
+   iota = 85.00, minimum of the family at 35.73955 deg: F_s'' = +0.24234, common shift +0.25961, twist +0.03310, tilt +0.00473 +0.12324; negative eigenvalues 0; F_s = 0.03404730, V_s(A_M) 0.44903235, F_s - V_s(A_M) = -0.414985; sigma = 0.18452
+   iota = 85.00, maximum of the family at 84.96679 deg: F_s'' = -2.93278, common shift -0.73317, twist +0.00000, tilt -0.72171 +0.01468; negative eigenvalues 4; F_s = 0.45617752, V_s(A_M) 0.44903235, F_s - V_s(A_M) = +0.007145; sigma = 0.67541
+   iota = 89.00, minimum of the family at 35.89677 deg: F_s'' = +0.24329, common shift +0.25966, twist +0.03261, tilt +0.00422 +0.12204; negative eigenvalues 0; F_s = 0.03391347, V_s(A_M) 0.69402982, F_s - V_s(A_M) = -0.660116; sigma = 0.18416
+   iota = 89.00, maximum of the family at 88.99697 deg: F_s'' = -1.41450, common shift -0.35362, twist +0.00000, tilt -0.35100 +0.00306; negative eigenvalues 4; F_s = 0.69545032, V_s(A_M) 0.69402982, F_s - V_s(A_M) = +0.001420; sigma = 0.83394
+   iota = 89.90, minimum of the family at 35.90319 deg: F_s'' = +0.24332, common shift +0.25966, twist +0.03259, tilt +0.00420 +0.12199; negative eigenvalues 0; F_s = 0.03390800, V_s(A_M) 0.80164084, F_s - V_s(A_M) = -0.767733; sigma = 0.18414
+   iota = 89.90, maximum of the family at 89.89986 deg: F_s'' = -0.31473, common shift -0.07868, twist +0.00000, tilt -0.07840 +0.00031; negative eigenvalues 4; F_s = 0.80178243, V_s(A_M) 0.80164084, F_s - V_s(A_M) = +0.000142; sigma = 0.89542
+
+6. changes of sign along the branches
+   branch of maxima: smallest tilt eigenvalue vanishes at iota = 5.38090 deg, rings at 0.6457 deg
+   branch of maxima: common-shift eigenvalue vanishes at iota = 5.51574 deg, rings at 1.3416 deg
+   branch of minima: variance equals V_s(A_M) at iota = 55.993388 deg, rings at 24.8914 deg, F_s = 0.04076894
+   the square: variance equals V_s(A_M) at iota = 57.553874 deg, F_s = 0.04657679
+
+7. polar orbit, s = 1
+   stationary point at 35.903253 deg (t = 0.67218959, residual -2.8e-17): F_s = 0.0339079475, sigma = 0.184141; F_s'' = +0.24332, common shift +0.25966, twist +0.03259, tilt +0.00420 +0.12199
+   number of stationary points found on 0 < t < 12: 1; regular tetrahedron at 35.264390 deg; V_1(A_M) = pi^2/12 = 0.8224670334; F_s'(12) = +1.67e-04
+
+quadrature: 228752 integrals; 1120 flagged by QUADPACK as not reaching the requested tolerance 1e-11, with error estimates up to 2.3e-05; largest error estimate overall 2.3e-05

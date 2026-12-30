@@ -1,0 +1,53 @@
+sympy 1.14.0: left side is a polynomial: True, degree in s: 4; left - right modulo u^2 + v^2 - 1: 0
+sympy 1.14.0: 28 of 28 identities hold
+z3 5.4.2, timeout 300 s per check
+b0: sat unsat  expected sat unsat  ok  0.43 s
+b1: sat unsat  expected sat unsat  ok  0.01 s
+b2: sat unsat  expected sat unsat  ok  2.36 s
+b3: sat unsat sat unsat  expected sat unsat sat unsat  ok  77.83 s
+b4: sat unsat sat unsat  expected sat unsat sat unsat  ok  0.02 s
+gamma_lower: sat unsat  expected sat unsat  ok  0.01 s
+gamma_upper: sat unsat  expected sat unsat  ok  0.01 s
+gamma_lower_terms: sat unsat  expected sat unsat  ok  0.01 s
+gamma_upper_premises: sat unsat  expected sat unsat  ok  0.01 s
+gamma_upper_bound: sat unsat  expected sat unsat  ok  0.00 s
+jppp: sat unsat  expected sat unsat  ok  0.00 s
+triangle3: sat unsat  expected sat unsat  ok  0.02 s
+frame4_trace: sat unsat  expected sat unsat  ok  0.00 s
+antipodal: sat unsat  expected sat unsat  ok  0.00 s
+attainment_track: sat unsat  expected sat unsat  ok  0.02 s
+attainment_two_cap: sat unsat  expected sat unsat  ok  0.00 s
+attainment_three_band: sat unsat  expected sat unsat  ok  0.00 s
+attainment_three_band_779: sat unsat sat unsat  expected sat unsat sat unsat  ok  0.01 s
+attainment_two_cap_779: sat unsat sat unsat  expected sat unsat sat unsat  ok  0.01 s
+attainment_four_band: sat unsat sat unsat  expected sat unsat sat unsat  ok  0.01 s
+attainment_four_band_779: sat unsat sat unsat  expected sat unsat sat unsat  ok  0.01 s
+attainment_coupling: sat unsat sat unsat sat unsat  expected sat unsat sat unsat sat unsat  ok  0.26 s
+ok      dT/dU = s cos U / (1 - s^2 sin^2 U)
+ok      d2T/dU2 = s sin U (2 s^2 - 1 - x^2) / (1 - x^2)^2, x = s sin U
+ok      dT/ds = sin U / (1 - x^2)
+ok      d2T/ds2 = 2 s sin^3 U / (1 - x^2)^2
+ok      dT/ds = sinh 2T / (2 s)
+ok      d2T/ds2 = 2 sinh^3 T cosh T / s^2
+ok      d/dT of sinh 2T / (2 s) is cosh 2T / s
+ok      d/dT of 2 sinh^3 T cosh T / s^2 is 2 (3 sinh^2 cosh^2 + sinh^4) / s^2
+ok      cosh(2 artanh s) / s = (1 + s^2) / ((1 - s^2) s)
+ok      at T = artanh s the second constant is 2 (3 + s^2) / (1 - s^2)^2
+ok      ln cosh artanh s = -ln(1 - s^2) / 2
+ok      d/dx of x exp(-x) is (1 - x) exp(-x)
+ok      d/dx of x^2 exp(-x) is x (2 - x) exp(-x)
+ok      artanh(77/100), increasing in s: [1.02032775832 +/- 2.34e-12] < 1.03
+ok      2 artanh(77/100), the largest distance of two ordinates: [2.04065551664 +/- 4.68e-12] < 2.06
+ok      range of f at s = 77/100, increasing in s: 2 artanh s - ln(1 - s^2) / 2: [2.49000372838 +/- 1.29e-12] < 2.6
+ok      range of f at s = 779/1000, increasing in s: 2 artanh s - ln(1 - s^2) / 2: [2.55241457054 +/- 1.58e-12] < 2.56
+ok      range of f_2 at s = 779/1000, increasing in s: artanh s - ln(1 - s^2) / 2: [1.50959257746 +/- 4.39e-12] < 1.52
+ok      sum of 1/n^2 for n <= 40, times 380: [615.692705943 +/- 3.65e-10] < 616
+ok      sum of 1/n^2 for n <= 20, times 380: [606.542032687 +/- 5.14e-11] < 607
+ok      ln cosh artanh(77/100): [0.449348211737 +/- 3.99e-13] < 0.5
+ok      largest x exp(-x), at x = 1: [0.367879441171 +/- 4.43e-13] < 0.5
+ok      largest x^2 exp(-x), at x = 2: [0.541341132946 +/- 4.51e-13] < 1
+ok      3.14 < pi < 3.15: [3.14159265359 +/- 2.07e-13]
+ok      sum of 1/n for n <= 40: [4.27854303894 +/- 3.63e-12] < 4.3
+ok      sum of 1/n for n <= 20: [3.59773965714 +/- 3.69e-12] < 3.6
+ok      sum of 1/n^2 for n <= 40, times (2 * 144 + 8 * 344) / 8: [615.692705943 +/- 3.65e-10] < 760
+sympy 1.14.0, python-flint 0.9.0: 27 of 27 checks hold

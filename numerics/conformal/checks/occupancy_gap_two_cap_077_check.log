@@ -1,0 +1,9 @@
+1. both band points on the equator, 127.2 deg
+   s = 0.77: projection less V_s(A_M) -0.0000035345, correction 0.0002586930, sum +0.0002551585
+   s = 0.76922338: projection less V_s(A_M) +0.0001287734, correction 0.0002611634, sum +0.0003899368
+2. F_40 less the larger of the two bounds, 200 random points with the cap coefficients in the unit disk
+   smallest difference 0.012611
+3. second differences of F_40, step 1e-3, 300 random points
+   largest in the phase of b 0.34, of c 0.41 (constant 120); in s 2.04 (constant 1100)
+4. s = 0.76922338: smallest value of the larger bound, 30 descents
+   +0.000390 at xi = (+0.000, +0.000), 127.1 deg

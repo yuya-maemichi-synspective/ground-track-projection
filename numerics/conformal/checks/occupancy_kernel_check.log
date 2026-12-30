@@ -1,0 +1,102 @@
+1. dilogarithm on the closed unit disk: spence(1 - z) against the series and against the boundary formula
+   z = 0.300+0.200j: |spence - series(20000 terms)| = 1.4e-16
+   z = -0.375+0.818j: |spence - series(20000 terms)| = 6.5e-16
+   z = -0.990+0.000j: |spence - series(20000 terms)| = 2.6e-15
+   Re Li2(exp(i theta)) against pi^2/6 - pi theta/2 + theta^2/4 at six angles: largest difference 8.9e-16
+
+2. algebra: 2 (A - B cos theta) = C |1 - r exp(i theta)|^2, and the Fourier series of L_a (r < 1)
+   largest error over 2000 random (x, y, theta): identity 2.2e-15, series 2.1e-13
+
+3. area measure, d rho = dx / 2: kernel against Li2((1 + t)/2) + 1 - pi^2/6
+   a = (30, 20), b = (-30, 200): t = -1.000000  K = -0.644934066848  closed form -0.644934066848  difference 2.2e-16   (zonal -0.1924, azimuthal -0.4525)
+   a = (0, 0), b = (0, 90): t = +0.000000  K = -0.062693540383  closed form -0.062693540383  difference 1.4e-17   (zonal +0.0391, azimuthal -0.1018)
+   a = (40, 10), b = (-15, 100): t = -0.166366  K = -0.174035095880  closed form -0.174035095880  difference 5.6e-17   (zonal -0.1366, azimuthal -0.0374)
+   a = (90, 0), b = (20, 50): t = +0.342020  K = +0.195514629201  closed form +0.195514629201  difference 3.1e-16   (zonal +0.1955, azimuthal +0.0000)
+   a = (62, -140), b = (35, -95): t = +0.778369  K = +0.627575037964  closed form +0.627575037964  difference 4.4e-16   (zonal +0.3698, azimuthal +0.2578)
+   a = (-35, 70), b = (-35, 70): t = +1.000000  K = +1.000000000000  closed form +1.000000000000  difference 6.7e-16   (zonal +0.2588, azimuthal +0.7412)
+   a = (10, 0), b = (10.01, 0): t = +1.000000  K = +0.999999850029  closed form +0.999999850029  difference 4.4e-16   (zonal +0.0577, azimuthal +0.9423)
+
+4. equatorial orbit (x = 0): K = 2 Re Li2(r_a r_b exp(i dlam)), against quadrature in longitude
+   a = (0, 0), b = (0, 90): K = -0.4112335167  quadrature -0.4112335167  difference 4.8e-15
+   a = (0, 0), b = (0, 0): K = +3.2898681337  quadrature +3.2898681337  difference 2.8e-13
+   a = (35, 20), b = (35, 20): K = +0.5839387563  quadrature +0.5839387563  difference 3.3e-16
+   a = (35, 20), b = (-35, 200): K = -0.5091090395  quadrature -0.5091090395  difference 3.6e-14
+   a = (50, 10), b = (-20, 130): K = -0.2677070277  quadrature -0.2677070277  difference 5.6e-17
+   a = (90, 0), b = (10, 40): K = +0.0000000000  quadrature +0.0000000000  difference 9.7e-17
+   Peirce, sigma under mu_0: 0.453449841059   pi / (4 sqrt 3) = 0.453449841059
+
+5. general inclination: kernel against the two-dimensional midpoint rule (720 x 1440 and 1440 x 2880 nodes)
+   i = 45.0, a = (20, 10), b = (-30, 80) (generic): K = +0.02494711 = zonal -0.140126 + azimuthal +0.165073;  2-D rule +0.024947, +0.024947;  differences 2.8e-07, 6.6e-08
+   i = 82.6, a = (59, -32), b = (0, 91) (generic): K = -0.21328820 = zonal -0.047451 + azimuthal -0.165837;  2-D rule -0.213288, -0.213288;  differences 5.7e-07, 1.8e-08
+   i = 45.0, a = (20, 10), b = (20.01, 10) (0.01 deg apart): K = +1.10188443 = zonal +0.106575 + azimuthal +0.995309;  2-D rule +1.101868, +1.101880;  differences 1.7e-05, 4.0e-06
+   i = 45.0, a = (45, 0), b = (-10, 60) (a on the turning latitude): K = +0.13720785 = zonal -0.105926 + azimuthal +0.243134;  2-D rule +0.137209, +0.137208;  differences 6.7e-07, 2.3e-07
+   i = 45.0, a = (45, 0), b = (45, 0) (diagonal, on the turning latitude): K = +1.16862099 = zonal +0.359109 + azimuthal +0.809512;  2-D rule +1.168375, +1.168526;  differences 2.5e-04, 9.5e-05
+   i = 82.6, a = (35.264, 0), b = (35.264, 0) (diagonal): K = +0.91008047 = zonal +0.320631 + azimuthal +0.589449;  2-D rule +0.910080, +0.910076;  differences 9.6e-07, 4.3e-06
+   i = 90.0, a = (90, 0), b = (30, 20) (polar orbit, polar cone point): K = +0.56470484 = zonal +0.564705 + azimuthal +0.000000;  2-D rule +0.564298, +0.564501;  differences 4.1e-04, 2.0e-04
+   i = 30.0, a = (70, 0), b = (60, 100) (both outside the occupancy band): K = +0.12218369 = zonal +0.146257 + azimuthal -0.024073;  2-D rule +0.122184, +0.122184;  differences 1.9e-16, 2.5e-16
+   smallest argument of a logarithm in the 2-D rules: 1.74e-07
+
+6. symmetries and positivity
+   40 random cases, largest change of K under: rotation about the axis 5.6e-16, reflection z -> -z 0.0e+00, mirror lam -> -lam 0.0e+00, swapping a and b 0.0e+00
+   smallest diagonal value K(a, a) among them: +0.081329
+   i =  0.0: smallest eigenvalue of the kernel matrix of 8 random points +6.31e-03
+   i = 45.0: smallest eigenvalue of the kernel matrix of 8 random points +1.06e-01
+   i = 82.6: smallest eigenvalue of the kernel matrix of 8 random points +1.01e-01
+   i = 90.0: smallest eigenvalue of the kernel matrix of 8 random points +4.40e-02
+   diagonal K(a, a) by latitude of a:
+     i = 45.0: lat 0: 1.0369, lat 30: 1.1741, lat 45: 1.1686, lat 60: 0.6419, lat 90: 0.3591
+     i = 82.6: lat 0: 0.7192, lat 30: 0.8544, lat 45: 1.0460, lat 60: 1.3670, lat 90: 2.0389
+     area measure: 1.0000 at every latitude
+
+7. occupancy scores of the configurations of the cone-point search, against opt4_check.log
+   by inclination: kernel value (difference from the 720 x 2880 quadrature in the log)
+     i =   0.0: 0.4534 (+0.0004)  0.0254 (+0.0004)  0.1271 (+0.0001)  0.4129 (-0.0001)  0.4040 (-0.0000)
+     i =   5.0: 0.3261 (+0.0001)  0.0352 (+0.0002)  0.1355 (+0.0005)  0.3270 (-0.0000)  0.3170 (-0.0000)
+     i =  15.0: 0.2325 (+0.0005)  0.0816 (-0.0004)  0.1986 (-0.0004)  0.2430 (+0.0000)  0.2329 (-0.0001)
+     i =  30.0: 0.1988 (-0.0002)  0.1925 (+0.0005)  0.2309 (-0.0001)  0.1774 (+0.0004)  0.1714 (+0.0004)
+     i =  38.0: 0.2003 (+0.0003)  0.2687 (-0.0003)  0.2042 (+0.0002)  0.1625 (+0.0005)  0.1626 (-0.0004)
+     i =  45.0: 0.2052 (+0.0002)  0.2469 (-0.0001)  0.1857 (-0.0003)  0.1635 (+0.0005)  0.1721 (+0.0001)
+     i =  50.0: 0.2094 (+0.0004)  0.2300 (-0.0000)  0.1755 (-0.0005)  0.1747 (-0.0003)  0.1918 (-0.0002)
+     i =  55.0: 0.2137 (-0.0003)  0.2158 (-0.0002)  0.1679 (-0.0001)  0.1980 (-0.0000)  0.2295 (+0.0005)
+     i =  65.0: 0.2214 (+0.0004)  0.1969 (-0.0001)  0.1633 (+0.0003)  0.2279 (-0.0001)  0.2199 (-0.0001)
+     i =  75.0: 0.2269 (-0.0001)  0.1878 (-0.0002)  0.1820 (-0.0000)  0.2087 (-0.0003)  0.2023 (+0.0003)
+     i =  82.6: 0.2293 (+0.0003)  0.1850 (-0.0000)  0.2230 (+0.0000)  0.1990 (+0.0000)  0.1943 (+0.0003)
+     i =  90.0: 0.2301 (+0.0001)  0.1842 (+0.0002)  0.3222 (+0.0042)  0.1958 (-0.0002)  0.1917 (-0.0003)
+   largest difference from the log table (printed there to 3 decimals): 0.0042
+   fleet of 12 inclinations: mean and max over satellites of the per-satellite dispersion; log values are the 720 x 1440 quadrature
+     Peirce                       mean 0.20942 (log 0.2094)   max 0.22933 (log 0.2293)
+     Lee edge-up                  mean 0.23962 (log 0.2396)   max 0.26892 (log 0.2689)
+     Lee vertex-up                mean 0.20158 (log 0.2016)   max 0.22282 (log 0.2228)
+     M* = M(58.6, 56.6)           mean 0.17254 (log 0.1725)   max 0.19926 (log 0.1992)
+     M regular = M(54.74, 54.74)  mean 0.17481 (log 0.1748)   max 0.19451 (log 0.1945)
+
+8. polar closed forms, q = tan(iota / 2), iota = min(i, 180 - i): K(z, z) = 2 Li2(q^2), K(z, -z) = 2 Li2(-q^2),
+   Mercator (alpha = 1 at each pole) sigma = sqrt(Li2(q^4) / 2); kernel quadrature against the closed forms
+   i =   0.000: K(z,z) = 0.000000, K(z,-z) = +0.000000, correlation undefined, Mercator sigma = 0.000000;  largest difference kernel - closed form 0.0e+00
+   i =   0.001: K(z,z) = 0.000000, K(z,-z) = -0.000000, correlation -1.000001, Mercator sigma = 0.000000;  largest difference kernel - closed form 1.1e-16
+   i =  15.000: K(z,z) = 0.034816, K(z,-z) = -0.034516, correlation -0.991371, Mercator sigma = 0.012256;  largest difference kernel - closed form 2.1e-16
+   i =  30.000: K(z,z) = 0.146257, K(z,-z) = -0.141095, correlation -0.964710, Mercator sigma = 0.050801;  largest difference kernel - closed form 4.2e-16
+   i =  45.000: K(z,z) = 0.359109, K(z,-z) = -0.329452, correlation -0.917416, Mercator sigma = 0.121772;  largest difference kernel - closed form 1.8e-16
+   i =  60.000: K(z,z) = 0.732426, K(z,-z) = -0.618066, correlation -0.843861, Mercator sigma = 0.239124;  largest difference kernel - closed form 2.2e-16
+   i =  75.000: K(z,z) = 1.421137, K(z,-z) = -1.038620, correlation -0.730837, Mercator sigma = 0.437332;  largest difference kernel - closed form 4.4e-16
+   i =  82.600: K(z,z) = 2.038942, K(z,-z) = -1.317945, correlation -0.646387, Mercator sigma = 0.600415;  largest difference kernel - closed form 1.8e-15
+   i =  87.000: K(z,z) = 2.602163, K(z,-z) = -1.505088, correlation -0.578399, Mercator sigma = 0.740633;  largest difference kernel - closed form 5.8e-15
+   i =  89.900: K(z,z) = 3.243383, K(z,-z) = -1.640101, correlation -0.505676, Mercator sigma = 0.895344;  largest difference kernel - closed form 8.0e-14
+   i =  89.999: K(z,z) = 3.289082, K(z,-z) = -1.644886, correlation -0.500105, Mercator sigma = 0.906696;  largest difference kernel - closed form 2.7e-11
+   i =  90.000: K(z,z) = 3.289868, K(z,-z) = -1.644934, correlation -0.500000, Mercator sigma = 0.906900;  largest difference kernel - closed form 1.6e-14
+   i =  97.400: K(z,z) = 2.038942, K(z,-z) = -1.317945, correlation -0.646387, Mercator sigma = 0.600415;  largest difference kernel - closed form 1.8e-15
+   i = 135.000: K(z,z) = 0.359109, K(z,-z) = -0.329452, correlation -0.917416, Mercator sigma = 0.121772;  largest difference kernel - closed form 6.4e-16
+   largest difference over the inclinations: 2.7e-11
+   dilogarithm duplication Li2(w) + Li2(-w) = Li2(w^2) / 2 at w = 0.1 ... 1: largest error 1.7e-15
+   iota =  1.0: K(z,z) / (iota^2/2 + 11 iota^4/96) = 1.00000000;  Mercator sigma / (iota^2 / (4 sqrt 2)) = 1.000051
+   iota =  3.0: K(z,z) / (iota^2/2 + 11 iota^4/96) = 1.00000039;  Mercator sigma / (iota^2 / (4 sqrt 2)) = 1.000457
+   iota = 10.0: K(z,z) / (iota^2/2 + 11 iota^4/96) = 1.00004770;  Mercator sigma / (iota^2 / (4 sqrt 2)) = 1.005106
+   K(z,z) at 90: 3.289868134, pi^2/3 = 3.289868134;  Mercator sigma at 90: 0.906899682, pi/(2 sqrt 3) = 0.906899682
+   K(z,z) = 1 at iota = 67.0614039264 deg
+   on a 0.5 deg grid of iota: smallest first difference of K(z,z) 3.81e-05, smallest second difference 7.62e-05
+
+9. exterior monotonicity: D_i(y) = K(a, a) for a cone point at latitude above the turning latitude
+   i =  0.0: latitudes 0.5 ... 89.5: D from 3.113498 to 0.000038, largest step -1.13e-02 (negative = decreasing); spread of the zonal part 0.0e+00; largest difference from 2 Li2((1 - y)/(1 + y)) 8.9e-16
+   i = 30.0: latitudes 30.5 ... 89.5: D from 1.244974 to 0.146307, largest step -6.83e-03 (negative = decreasing); spread of the zonal part 1.7e-16
+   i = 45.0: latitudes 45.5 ... 89.5: D from 1.137045 to 0.359178, largest step -5.58e-03 (negative = decreasing); spread of the zonal part 1.7e-16
+   i = 82.6: latitudes 83.1 ... 89.5: D from 2.163425 to 2.039495, largest step -2.04e-03 (negative = decreasing); spread of the zonal part 8.9e-16

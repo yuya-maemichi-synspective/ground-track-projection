@@ -1,0 +1,22 @@
+1. the elements of 2026-12-07
+   PASS  occ_mean: alpha 58.5, beta 56.6, value 0.171, as in opt4_round2.log
+   PASS  occ_max: alpha 54.9, beta 52.4, value 0.193, as in opt4_round2.log
+   PASS  occ_mean: alpha 58.505, beta 56.565, as in cone_point_land_distance_check.log
+
+2. end points: elements | satellites | F_mean: alpha, beta, value | F_max: alpha, beta, value | F_mean at M(58.6, 56.6)
+   2026-12-07 | 12 | 58.5049 56.5648 0.171478 | 54.8623 52.4321 0.192649 | 0.171482
+   2026-10-15 | 11 | 58.6148 56.5513 0.172386 | 54.8623 52.4321 0.192647 | 0.172389
+   PASS  F_mean, elements of 2026-10-15: to one decimal the end point is M(58.6, 56.6)
+   PASS  the satellite of 2026-12-07 without a counterpart in the earlier elements is at 38.0175 deg
+
+3. F_mean from alpha = beta = 50 and 60 deg: elements | start | alpha, beta, value
+   2026-12-07 | 50 | 58.4843 56.5712 0.171478
+   2026-12-07 | 60 | 59.2624 59.5706 0.171679
+   2026-10-15 | 50 | 58.6080 56.5551 0.172386
+   2026-10-15 | 60 | 59.3236 59.5666 0.172668
+
+4. the first end point for occ_mean in opt4_round1.json
+   latitudes +58.905 -0.000 -0.000 -58.905; alpha 58.9050, beta 58.0769 (sides 58.0769 and 58.0769); meridian pair 0.0000 deg apart
+   PASS  to one decimal the member M(58.9, 58.1)
+
+PASS

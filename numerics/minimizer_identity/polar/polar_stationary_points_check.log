@@ -1,0 +1,14 @@
+V - V(y0) = 0.000000  negative eigenvalues 0  latitudes (np.float64(-35.9), np.float64(-35.9), np.float64(35.9), np.float64(35.9))  longitudes (np.float64(90.0), np.float64(270.0), np.float64(0.0), np.float64(180.0))
+V - V(y0) = 0.002375  negative eigenvalues 1  latitudes (np.float64(-52.35), np.float64(-0.0), np.float64(0.0), np.float64(52.35))  longitudes (np.float64(0.0), np.float64(231.3), np.float64(128.7), np.float64(0.0))
+V - V(y0) = 0.013472  negative eigenvalues 1  latitudes (np.float64(-39.73), np.float64(-39.73), np.float64(39.73), np.float64(39.73))  longitudes (np.float64(180.0), np.float64(325.4), np.float64(145.4), np.float64(0.0))
+V - V(y0) = 0.015635  negative eigenvalues 2  latitudes (np.float64(-43.5), np.float64(-0.0), np.float64(0.0), np.float64(43.5))  longitudes (np.float64(0.0), np.float64(90.0), np.float64(270.0), np.float64(180.0))
+V - V(y0) = 0.053140  negative eigenvalues 4  latitudes (np.float64(-44.9), np.float64(0.0), np.float64(0.0), np.float64(44.9))  longitudes (np.float64(360.0), np.float64(180.0), np.float64(180.0), np.float64(0.0))
+V - V(y0) = 0.087681  negative eigenvalues 4  latitudes (np.float64(-39.19), np.float64(-39.19), np.float64(-0.25), np.float64(73.43))  longitudes (np.float64(0.0), np.float64(0.0), np.float64(180.0), np.float64(0.0))
+V - V(y0) = 0.259697  negative eigenvalues 5  latitudes (np.float64(-82.55), np.float64(-35.42), np.float64(62.32), np.float64(62.32))  longitudes (np.float64(360.0), np.float64(0.0), np.float64(0.0), np.float64(0.0))
+ratio (V - V(y0)) / (q / 2) over 400 random directions in the reduced coordinates, at levels of q:
+  q = 2e-05: min 0.957  max 1.047
+  q = 1e-04: min 0.908  max 1.103
+  q = 2e-04: min 0.880  max 1.156
+  q = 5e-04: min 0.789  max 1.283
+  q = 1e-03: min 0.725  max 1.355
+  q = 2e-03: min 0.691  max 1.608

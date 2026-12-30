@@ -1,0 +1,18 @@
+python-flint 0.9.0, 96 bits
+cap: 74 intervals of s in [31/50, 99/100], xi = 1/3: V_s(A_M) + s^2/8 - F at least 0.021174
+witness: s = 157/200, xi = 17/50: F - V_s(A_M) in [-0.0004445, -0.0003309]
+mercator: s in [1537/2000, 391/500], 0 <= xi <= 1: 4114 boxes, F - V_s(A_M) at least 8.119e-08
+mercator: s in [151/200, 1537/2000], 0 <= xi <= 1: 525 boxes, F - V_s(A_M) at least 2.590e-06
+mercator: s in [1483/2000, 151/200], 0 <= xi <= 1: 299 boxes, F - V_s(A_M) at least 7.417e-06
+mercator: s in [91/125, 1483/2000], 0 <= xi <= 1: 234 boxes, F - V_s(A_M) at least 2.133e-05
+mercator: s in [1429/2000, 91/125], 0 <= xi <= 1: 195 boxes, F - V_s(A_M) at least 3.085e-05
+mercator: s in [701/1000, 1429/2000], 0 <= xi <= 1: 114 boxes, F - V_s(A_M) at least 2.522e-05
+mercator: s in [11/16, 701/1000], 0 <= xi <= 1: 107 boxes, F - V_s(A_M) at least 1.036e-04
+mercator: s in [337/500, 11/16], 0 <= xi <= 1: 49 boxes, F - V_s(A_M) at least 6.687e-08
+mercator: s in [1321/2000, 337/500], 0 <= xi <= 1: 28 boxes, F - V_s(A_M) at least 8.976e-04
+mercator: s in [647/1000, 1321/2000], 0 <= xi <= 1: 28 boxes, F - V_s(A_M) at least 2.675e-03
+mercator: s in [1267/2000, 647/1000], 0 <= xi <= 1: 27 boxes, F - V_s(A_M) at least 2.424e-05
+mercator: s in [31/50, 1267/2000], 0 <= xi <= 1: 20 boxes, F - V_s(A_M) at least 1.307e-04
+mercator: 31/50 <= s <= 391/500: 5740 boxes, F - V_s(A_M) at least 6.687e-08
+431 s
+PASS

@@ -1,0 +1,5 @@
+a [1.2757759 +/- 7.71e-9] b [5.9895833 +/- 3.34e-8] bound of |f_2''| [10.132812 +/- 5.01e-7] second derivative in a phase [115.49301 +/- 2.20e-6]
+s=9200/10000 max_step=0/10000 leaves=5990 skipped=309 vertices=6480 band_only=3611 angular_cells=99616 min_units=140753/2^34 unresolved=0 
+runtime_seconds=1.1
+PASS
+exit=0

@@ -1,0 +1,14 @@
+minimum: xi = 0.367724 (latitude 19.774 deg, the pole point at the other pole), V_min = 0.02709429; the cap has the angular radius 23.07 deg
+cap point moved off the pole, band points at the minimum: V - V_min
+   colatitude  1.15 deg: 0.000052 to 0.000052
+   colatitude  2.31 deg: 0.000208 to 0.000208
+   colatitude  4.61 deg: 0.000836 to 0.000839
+   colatitude  9.23 deg: 0.003412 to 0.003432
+   colatitude 13.84 deg: 0.007970 to 0.008039
+   colatitude 18.46 deg: 0.015102 to 0.015269
+   colatitude 22.84 deg: 0.026047 to 0.026368
+cap point at 0.00 to 0.25 of the cap radius,   7 samples: smallest eigenvalue modulo rotation 0.0271, smallest V - V_min 0.000146
+cap point at 0.25 to 0.50 of the cap radius,  28 samples: smallest eigenvalue modulo rotation 0.0266, smallest V - V_min 0.001294
+cap point at 0.50 to 0.75 of the cap radius,  32 samples: smallest eigenvalue modulo rotation 0.0271, smallest V - V_min 0.005232
+cap point at 0.75 to 1.00 of the cap radius,  53 samples: smallest eigenvalue modulo rotation 0.0290, smallest V - V_min 0.013048
+largest |eigenvalue| along the rotation: 5.8e-03

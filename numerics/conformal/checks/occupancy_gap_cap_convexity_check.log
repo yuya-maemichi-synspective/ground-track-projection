@@ -1,0 +1,6 @@
+H: |t| <= 0.08, lam_bc in [21 pi/32, 24 pi/32]; s = 0.7775: smallest eigenvalue on 40 band points and 150 pairs of cap coefficients each 0.02419
+H: |t| <= 0.08, lam_bc in [21 pi/32, 24 pi/32]; s = 0.779: smallest eigenvalue on 40 band points and 150 pairs of cap coefficients each 0.02482
+|t| <= 0.155, lam_bc in [20 pi/32, 25 pi/32]; s = 0.7775: smallest eigenvalue on 40 band points and 150 pairs of cap coefficients each 0.02393
+|t| <= 0.155, lam_bc in [20 pi/32, 25 pi/32]; s = 0.779: smallest eigenvalue on 40 band points and 150 pairs of cap coefficients each 0.02295
+|t| <= 0.3, lam_bc in [18 pi/32, 27 pi/32]; s = 0.7775: smallest eigenvalue on 40 band points and 150 pairs of cap coefficients each 0.02029
+|t| <= 0.3, lam_bc in [18 pi/32, 27 pi/32]; s = 0.779: smallest eigenvalue on 40 band points and 150 pairs of cap coefficients each 0.02174

@@ -1,0 +1,6 @@
+a [1.2757759 +/- 7.71e-9] b [5.9895833 +/- 3.34e-8] zonal factor [13.5042 +/- 2.06e-5] second derivative in a phase [118.51770 +/- 1.34e-6]
+hole: {'PL': 1, 'PH': 0, 'XA': 39, 'XB': 46, 'YA': 82, 'YB': 89} phases -1.5693 to -1.5708 rad, angles within (1.9144, 2.2580) x (4.0252, 4.3688) rad
+ unresolved phase box
+FAIL
+runtime_seconds=1.5
+FAIL

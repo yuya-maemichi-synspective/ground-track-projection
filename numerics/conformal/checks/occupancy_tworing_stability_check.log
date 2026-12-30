@@ -1,0 +1,31 @@
+1. P_s and P_c: integrals over the phase against the expectations; C against P_c - 2 p tanh 2t + p^2 and its lower bound
+   5 values of s up to 1, 4 phases: |P_s difference| <= 2.2e-16, |P_c difference| <= 2.2e-16, |C difference| <= 2.2e-16; smallest C - [(1 - 2p) tanh 2t + p^2] on w <= 3/4: +0.0293
+
+2. 4 l = p G'(w) / t'(w) at the minimum against the difference quotient of F_s'
+   s = 0.7: 0.01154002 against 0.01154005
+   s = 0.8: 0.14997646 against 0.14997645
+   s = 0.9: 0.21240605 against 0.21240603
+   s = 0.99: 0.24072591 against 0.24072589
+
+3. along the branch of minima
+   s = 0.6944 (43.979 deg): phase 0.00665, rings at 0.2646 deg; l = 0.000008, l + C/2 = 0.33887, a/2 = 0.16111, tilt 0.058919 and 0.22004; D = 0.207436; positive eigenvalues 7 of 8
+   s = 0.695 (44.027 deg): phase 0.04262, rings at 1.6967 deg; l = 0.000322, l + C/2 = 0.33853, a/2 = 0.16055, tilt 0.058680 and 0.21991; D = 0.206471; positive eigenvalues 7 of 8
+   s = 0.7 (44.427 deg): phase 0.12800, rings at 5.1267 deg; l = 0.002885, l + C/2 = 0.33574, a/2 = 0.15602, tilt 0.056734 and 0.21881; D = 0.198622; positive eigenvalues 7 of 8
+   s = 0.72 (46.054 deg): phase 0.26687, rings at 10.9453 deg; l = 0.012170, l + C/2 = 0.32515, a/2 = 0.13918, tilt 0.049810 and 0.21383; D = 0.170410; positive eigenvalues 7 of 8
+   s = 0.75 (48.590 deg): phase 0.37895, rings at 16.1084 deg; l = 0.023592, l + C/2 = 0.31094, a/2 = 0.11745, tilt 0.041467 and 0.20515; D = 0.136114; positive eigenvalues 7 of 8
+   s = 0.8 (53.130 deg): phase 0.49003, rings at 22.1186 deg; l = 0.037494, l + C/2 = 0.29153, a/2 = 0.08887, tilt 0.031214 and 0.18900; D = 0.094394; positive eigenvalues 7 of 8
+   s = 0.829 (55.996 deg): phase 0.53259, rings at 24.8939 deg; l = 0.043355, l + C/2 = 0.28254, a/2 = 0.07581, tilt 0.026585 and 0.17922; D = 0.076234; positive eigenvalues 7 of 8
+   s = 0.85 (58.212 deg): phase 0.55676, rings at 26.6906 deg; l = 0.046828, l + C/2 = 0.27701, a/2 = 0.06768, tilt 0.023599 and 0.17209; D = 0.064979; positive eigenvalues 7 of 8
+   s = 0.9 (64.158 deg): phase 0.59729, rings at 30.4084 deg; l = 0.053102, l + C/2 = 0.26694, a/2 = 0.05203, tilt 0.017148 and 0.15517; D = 0.042573; positive eigenvalues 7 of 8
+   s = 0.95 (71.805 deg): phase 0.61926, rings at 33.4639 deg; l = 0.057439, l + C/2 = 0.26111, a/2 = 0.04064, tilt 0.010891 and 0.13848; D = 0.024130; positive eigenvalues 7 of 8
+   s = 0.99 (81.890 deg): phase 0.62620, rings at 35.4652 deg; l = 0.060181, l + C/2 = 0.25958, a/2 = 0.03397, tilt 0.005594 and 0.12528; D = 0.011212; positive eigenvalues 7 of 8
+   s = 0.999 (87.437 deg): phase 0.62661, rings at 35.8606 deg; l = 0.060766, l + C/2 = 0.25964, a/2 = 0.03272, tilt 0.004341 and 0.12232; D = 0.008496; positive eigenvalues 7 of 8
+   s = 1.0 (90.000 deg): phase 0.62663, rings at 35.9033 deg; l = 0.060831, l + C/2 = 0.25966, a/2 = 0.03259, tilt 0.004201 and 0.12199; D = 0.008199; positive eigenvalues 7 of 8
+   smallest tilt eigenvalue on these members 0.004201; certified lower bound on the whole branch 2.0776e-04
+
+4. floating values inside the enclosures of the checker, rectangles of width 1e-9 at minima, 512 panels
+   s = 7/10, 4/5, 9/10, 1: (4 l + C - S, a + b, Q) inside: True
+
+5. the polar orbit: block formulas against central differences of the kernel quadrature (h = 2e-3)
+   rings at 35.9033 deg; eigenvalues by differences: +0.000000, +0.004201, +0.004201, +0.032591, +0.060831, +0.121989, +0.121989, +0.259661
+   eigenvalues from the formulas:  +0.000000, +0.004201, +0.004201, +0.032591, +0.060831, +0.121989, +0.121989, +0.259661; largest difference 1.2e-07

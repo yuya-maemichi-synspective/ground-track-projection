@@ -1,0 +1,6 @@
+Floating-point diagnostics. Python 3.13.18 NumPy 2.5.3 SciPy 1.18.1
+pole-triangle: projected5-M=0.0116396301578 physical5-M=0.0121499959209 max_identity_error=6.66e-16 order_drift=2.08e-17
+both band edges: projected5-M=0.105784365293 physical5-M=0.243220807561 max_identity_error=4.44e-16 order_drift=5.55e-17
+southern edge pair: projected5-M=0.0386664613026 physical5-M=0.0581897348396 max_identity_error=5e-16 order_drift=1.39e-17
+interior: projected5-M=0.0588975242261 physical5-M=0.0765252360345 max_identity_error=5e-16 order_drift=0
+runtime_seconds=0.152

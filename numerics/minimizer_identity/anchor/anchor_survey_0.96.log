@@ -1,0 +1,5 @@
+s = 0.960000 (73.74 deg), Mercator 0.17287189, 120 descents
+  V = 0.03089843  latitudes [-90.0, 21.7, 21.7, 21.7]  longitudes [0.0, 174.0, 294.0, 54.0]  |grad| 5e-09  count 17
+  V = 0.03548481  latitudes [-34.0, -34.0, 34.0, 34.0]  longitudes [0.0, 180.0, 270.0, 90.0]  |grad| 8e-09  count 98
+  V = 0.04198020  latitudes [-90.0, -0.0, 0.0, 90.0]  longitudes [0.0, 149.2, 329.2, 38.2]  |grad| 3e-08  count 4
+  V = 0.13938965  latitudes [-78.29, -37.31, 85.24, 85.24]  longitudes [0.0, 180.0, 306.6, 53.4]  |grad| 7e-09  count 1

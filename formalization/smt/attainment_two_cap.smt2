@@ -1,0 +1,37 @@
+(set-logic QF_NRA)
+; mercator-limit.md, section 4, lemma on the second derivatives of the finite sum: the constants 120 and 1100
+; from the bounds on T.  ip = 1 / pi with 3.14 < pi < 3.15; y1 = x exp(-x) <= 1/2 and y2 = x^2 exp(-x) <= 1 for x >= 0;
+; l1, l2 the Lipschitz constants of dT/ds and d2T/ds2 in T; t1, t2 the bounds of |dT/ds| and |d2T/ds2|.
+(declare-const ip Real)
+(declare-const n Real)
+(declare-const y1 Real)
+(declare-const y2 Real)
+(declare-const l1 Real)
+(declare-const l2 Real)
+(declare-const t1 Real)
+(declare-const t2 Real)
+(assert (and (> ip (/ 20 63)) (< ip (/ 50 157)) (>= n 1) (>= y1 0) (<= y1 (/ 1 2)) (>= y2 0) (<= y2 1)
+  (>= l1 0) (<= l1 6) (<= l2 100) (>= t1 0) (<= t1 (/ 5 2)) (<= t2 10)))
+(define-fun h40 () Real (+ (/ 1 1) (/ 1 2) (/ 1 3) (/ 1 4) (/ 1 5) (/ 1 6) (/ 1 7) (/ 1 8) (/ 1 9) (/ 1 10) (/ 1 11) (/ 1 12) (/ 1 13) (/ 1 14) (/ 1 15) (/ 1 16) (/ 1 17) (/ 1 18) (/ 1 19) (/ 1 20) (/ 1 21) (/ 1 22) (/ 1 23) (/ 1 24) (/ 1 25) (/ 1 26) (/ 1 27) (/ 1 28) (/ 1 29) (/ 1 30) (/ 1 31) (/ 1 32) (/ 1 33) (/ 1 34) (/ 1 35) (/ 1 36) (/ 1 37) (/ 1 38) (/ 1 39) (/ 1 40)))
+(define-fun z40 () Real (+ (/ 1 1) (/ 1 4) (/ 1 9) (/ 1 16) (/ 1 25) (/ 1 36) (/ 1 49) (/ 1 64) (/ 1 81) (/ 1 100) (/ 1 121) (/ 1 144) (/ 1 169) (/ 1 196) (/ 1 225) (/ 1 256) (/ 1 289) (/ 1 324) (/ 1 361) (/ 1 400) (/ 1 441) (/ 1 484) (/ 1 529) (/ 1 576) (/ 1 625) (/ 1 676) (/ 1 729) (/ 1 784) (/ 1 841) (/ 1 900) (/ 1 961) (/ 1 1024) (/ 1 1089) (/ 1 1156) (/ 1 1225) (/ 1 1296) (/ 1 1369) (/ 1 1444) (/ 1 1521) (/ 1 1600)))
+; a band phase: the mode n, times 8 n^2, and its sum; the variance
+(define-fun phase () Real (+ 50 (* (+ 8 (* 2 ip)) h40) (/ 2 16) (* 8 (+ 2 (/ ip 2)))))
+; the inclination: derivatives of exp(-n d), of S_n, the modes, and of f_2 = |T - t_b| / 4 + |T - t_c| / 4 - ln cosh T
+(define-fun e1 () Real (* l1 y1))
+(define-fun e2 () Real (+ (* l1 l1 y2) (* l2 y1)))
+(define-fun f1 () Real (+ (* (/ 2 4) 2 t1) t1))
+(define-fun f2 () Real (+ (* (/ 2 4) 2 t2) (* t1 t1) t2))
+(check-sat-using qfnra-nlsat)
+(assert (or
+  (not (= (+ (* 2 n n) (* 8 (+ (* n n) (* 8 n))) (* 16 n ip)) (* 8 n n (+ (/ 5 4) (/ 8 n) (/ (* 2 ip) n)))))
+  (>= h40 (/ 43 10))
+  (>= (+ 50 (* (+ 8 (* 2 ip)) (/ 43 10))) 88)
+  (>= (+ (/ 2 16) (* 8 (+ 2 (/ ip 2)))) 18)
+  (> phase 120)
+  (> e1 3)
+  (> e2 86)
+  (>= (* (/ (+ (* 2 12 12) (* 8 344)) 8) z40) 760)
+  (> f1 5)
+  (>= f2 27)
+  (> (+ 760 (* 2 25) (* 8 27)) 1100)))
+(check-sat-using qfnra-nlsat)

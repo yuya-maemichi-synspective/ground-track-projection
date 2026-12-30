@@ -1,0 +1,30 @@
+s = 0.7775: y_e = [ 0.      0.      1.642  -1.642   1.1135  3.1416  3.1416]
+   eigenvalues at y_e [0.00768 0.01491 0.01678 0.03442 0.0761  0.21049 0.30731]; softest direction [ 0.231 -0.231  0.    -0.     0.     0.668 -0.668]
+   R = 0.003: smallest eigenvalue +0.00755, median +0.00766; smallest growth ratio 0.02760
+   R = 0.01: smallest eigenvalue +0.00727, median +0.00785; smallest growth ratio 0.01791
+   R = 0.02: smallest eigenvalue +0.00667, median +0.00802; smallest growth ratio 0.01287
+   R = 0.04: smallest eigenvalue +0.00601, median +0.00660; smallest growth ratio 0.02160
+   R = 0.06: smallest eigenvalue +0.00430, median +0.00796; smallest growth ratio 0.02427
+   R = 0.08: smallest eigenvalue +0.00545, median +0.00852; smallest growth ratio 0.02315
+   R = 0.1: smallest eigenvalue +0.00266, median +0.00494; smallest growth ratio 0.02298
+   R = 0.15: smallest eigenvalue +0.00072, median +0.00328; smallest growth ratio 0.01940
+s = 0.778818: y_e = [ 0.      0.      1.6473 -1.6473  1.115   3.1416  3.1416]
+   eigenvalues at y_e [0.00764 0.01481 0.01655 0.03415 0.07604 0.21052 0.30647]; softest direction [ 0.23  -0.23   0.     0.     0.     0.669 -0.669]
+   R = 0.003: smallest eigenvalue +0.00750, median +0.00762; smallest growth ratio 0.01469
+   R = 0.01: smallest eigenvalue +0.00726, median +0.00760; smallest growth ratio 0.01067
+   R = 0.02: smallest eigenvalue +0.00679, median +0.00804; smallest growth ratio 0.01915
+   R = 0.04: smallest eigenvalue +0.00577, median +0.00852; smallest growth ratio 0.01565
+   R = 0.06: smallest eigenvalue +0.00526, median +0.00845; smallest growth ratio 0.01408
+   R = 0.08: smallest eigenvalue +0.00340, median +0.00558; smallest growth ratio 0.00876
+   R = 0.1: smallest eigenvalue +0.00333, median +0.00601; smallest growth ratio 0.02456
+   R = 0.15: smallest eigenvalue -0.00153, median +0.00209; smallest growth ratio 0.02208
+s = 0.779: y_e = [ 0.      0.      1.648  -1.648   1.1152  3.1416  3.1416]
+   eigenvalues at y_e [0.00763 0.01479 0.01652 0.03411 0.07604 0.21052 0.30636]; softest direction [ 0.23  -0.23  -0.     0.    -0.     0.669 -0.669]
+   R = 0.003: smallest eigenvalue +0.00750, median +0.00753; smallest growth ratio 0.02378
+   R = 0.01: smallest eigenvalue +0.00716, median +0.00736; smallest growth ratio 0.01732
+   R = 0.02: smallest eigenvalue +0.00672, median +0.00810; smallest growth ratio 0.01777
+   R = 0.04: smallest eigenvalue +0.00554, median +0.00744; smallest growth ratio 0.01870
+   R = 0.06: smallest eigenvalue +0.00452, median +0.00864; smallest growth ratio 0.01646
+   R = 0.08: smallest eigenvalue +0.00415, median +0.00740; smallest growth ratio 0.01929
+   R = 0.1: smallest eigenvalue +0.00256, median +0.00756; smallest growth ratio 0.02653
+   R = 0.15: smallest eigenvalue -0.00097, median +0.00217; smallest growth ratio 0.02548

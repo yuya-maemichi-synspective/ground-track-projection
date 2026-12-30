@@ -1,0 +1,7 @@
+s = 0.92, V_REF = 0.0270943
+1. pole-triangle members: xi = 0.366: 0.0270955869, xi = 0.3677: 0.0270942918, xi = 0.3694: 0.0270955176
+2. four in the band: smallest of 1500 random 0.049017, smallest after 6 descents 0.037202; less V_REF: +0.010108 (statement of the note: above 2.44e-04)
+3. two in the band, one in each cap: smallest of 1500 random 0.046172, smallest after 6 descents 0.032676; less V_REF: +0.005582 (statement of the note: above 7.63e-06)
+4. three in the band, outside H: smallest of 1500 random 0.041705, smallest after 6 descents 0.027749; less V_REF: +0.000655 (statement of the note: above 0.00e+00)
+5. eigenvalues of the Hessian at the member, central differences: 0.0148 0.0163 0.0366 0.0521 0.0721 0.1374 0.2694
+   formalization/minimizer-identity-920/identity_local_920.log, midpoint of the box: 0.0147 0.01625 0.03656 0.05201 0.07201 0.13741 0.26975

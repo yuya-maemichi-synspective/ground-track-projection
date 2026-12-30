@@ -1,0 +1,6 @@
+projected phase curvature at most [110.480191985914203934883116 +/- 5.05e-25]
+phase nodes 660..897 of 2048, angle nodes (79,91) x (165,177) of 256 or transpose
+a [1.2757759 +/- 7.71e-9] b [5.9895833 +/- 3.34e-8] zonal factor [13.5042 +/- 2.06e-5] second derivative in a phase [118.51770 +/- 1.34e-6]
+s=9200/10000 max_step=0/10000 leaves=1015482 skipped=32493 vertices=1059447 independent=192177 angular_cells=26498872832 min_units=65541/2^30 unresolved=0 
+runtime_seconds=35.6
+PASS

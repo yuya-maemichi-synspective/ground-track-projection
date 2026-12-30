@@ -1,0 +1,11 @@
+Numerical only. Python 3.13.18 NumPy 2.5.3 SciPy 1.18.1
+upper parallel and pole order=64 projected5_gap=-0.0003945189 projected20_gap=+0.0028538802 physical20_gap=+0.0030491733 gram_error=4.44e-16 splitting_error=6.27e-17
+upper parallel and pole order=128 projected5_gap=-0.0003945189 projected20_gap=+0.0028538802 physical20_gap=+0.0030491733 gram_error=6.66e-16 splitting_error=2.26e-16
+fleet parallel and pole order=64 projected5_gap=-0.0002235374 projected20_gap=+0.0030287000 physical20_gap=+0.0032262543 gram_error=4.44e-16 splitting_error=4.23e-16
+fleet parallel and pole order=128 projected5_gap=-0.0002235374 projected20_gap=+0.0030287000 physical20_gap=+0.0032262543 gram_error=4.44e-16 splitting_error=2.46e-16
+upper nearby oblique order=64 projected5_gap=+0.0001562262 projected20_gap=+0.0033033805 physical20_gap=+0.0266747387 gram_error=2.46e-16 splitting_error=1.67e-16
+upper nearby oblique order=128 projected5_gap=+0.0001562262 projected20_gap=+0.0033033805 physical20_gap=+0.0266747387 gram_error=4.44e-16 splitting_error=1.42e-16
+both turning latitudes order=64 projected5_gap=+0.0631391578 projected20_gap=+0.0652823504 physical20_gap=+0.4337661160 gram_error=4.44e-16 splitting_error=1.78e-15
+both turning latitudes order=128 projected5_gap=+0.0631391578 projected20_gap=+0.0652823504 physical20_gap=+0.4337661160 gram_error=9.44e-16 splitting_error=3.55e-15
+runtime_seconds=0.088
+PASS

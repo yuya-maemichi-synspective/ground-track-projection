@@ -1,0 +1,6 @@
+Node.js v22.23.5, NumPy 2.5.3
+PASS  meridian pair at -35 deg, turn -90 deg: representative of 5000 points within 6.4e-14, unfolded track of 8640 samples within 1.9e-13 (bound 1e-10); period block 8.4131 x 4.8573
+PASS  meridian pair at -32 deg, turn +0 deg: representative of 5000 points within 1.0e-13, unfolded track of 8640 samples within 3.3e-13 (bound 1e-10); period block 4.8573 x 8.4131
+PASS  meridian pair at +10 deg, turn +30 deg: representative of 5000 points within 5.6e-14, unfolded track of 8640 samples within 2.9e-13 (bound 1e-10); period block 8.4131 x 4.8573
+PASS  meridian pair at +120 deg, turn -60 deg: representative of 5000 points within 4.8e-14, unfolded track of 8640 samples within 1.6e-12 (bound 1e-10); period block 4.8573 x 8.4131
+all checks pass

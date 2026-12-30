@@ -1,0 +1,16 @@
+s = 0.7775, t1 = 0.0, t2 = 0.0, theta = 1.1135: eigenvalues of the Schur complement [0.039  0.1442 0.1926] from the program, [0.0391 0.1442 0.1925] by differences; cap coordinates differ by 3.9e-08
+s = 0.7775, t1 = 0.02, t2 = -0.01, theta = 1.1400: eigenvalues of the Schur complement [0.0393 0.1306 0.1924] from the program, [0.0393 0.1306 0.1924] by differences; cap coordinates differ by 1.0e-07
+s = 0.7775, t1 = 0.06, t2 = -0.06, theta = 1.0500: eigenvalues of the Schur complement [0.0379 0.1706 0.1922] from the program, [0.038  0.1706 0.1922] by differences; cap coordinates differ by 5.2e-08
+s = 0.7775, t1 = 0.08, t2 = 0.08, theta = 1.1700: eigenvalues of the Schur complement [0.0381 0.1149 0.1905] from the program, [0.0382 0.1149 0.1904] by differences; cap coordinates differ by 8.8e-08
+s = 0.7775, t1 = 0.08, t2 = -0.08, theta = 1.0400: eigenvalues of the Schur complement [0.0378 0.1734 0.1918] from the program, [0.0379 0.1734 0.1917] by differences; cap coordinates differ by 5.8e-08
+s = 0.7786, t1 = 0.0, t2 = 0.0, theta = 1.1147: eigenvalues of the Schur complement [0.0389 0.1433 0.1927] from the program, [0.039  0.1433 0.1926] by differences; cap coordinates differ by 3.1e-08
+s = 0.7786, t1 = 0.02, t2 = -0.01, theta = 1.1400: eigenvalues of the Schur complement [0.0393 0.1304 0.1925] from the program, [0.0392 0.1304 0.1925] by differences; cap coordinates differ by 8.0e-08
+s = 0.7786, t1 = 0.06, t2 = -0.06, theta = 1.0500: eigenvalues of the Schur complement [0.0378 0.1703 0.1923] from the program, [0.0379 0.1703 0.1923] by differences; cap coordinates differ by 1.0e-07
+s = 0.7786, t1 = 0.08, t2 = 0.08, theta = 1.1700: eigenvalues of the Schur complement [0.038  0.1148 0.1906] from the program, [0.0381 0.1148 0.1906] by differences; cap coordinates differ by 1.0e-07
+s = 0.7786, t1 = 0.08, t2 = -0.08, theta = 1.0400: eigenvalues of the Schur complement [0.0379 0.1731 0.1917] from the program, [0.0378 0.1731 0.1918] by differences; cap coordinates differ by 3.9e-08
+s = 0.779, t1 = 0.0, t2 = 0.0, theta = 1.1152: eigenvalues of the Schur complement [0.0389 0.143  0.1928] from the program, [0.039  0.143  0.1926] by differences; cap coordinates differ by 5.0e-08
+s = 0.779, t1 = 0.02, t2 = -0.01, theta = 1.1400: eigenvalues of the Schur complement [0.0392 0.1303 0.1926] from the program, [0.0392 0.1303 0.1926] by differences; cap coordinates differ by 8.3e-08
+s = 0.779, t1 = 0.06, t2 = -0.06, theta = 1.0500: eigenvalues of the Schur complement [0.0378 0.1701 0.1924] from the program, [0.0379 0.1701 0.1923] by differences; cap coordinates differ by 1.5e-07
+s = 0.779, t1 = 0.08, t2 = 0.08, theta = 1.1700: eigenvalues of the Schur complement [0.038  0.1148 0.1907] from the program, [0.0381 0.1148 0.1906] by differences; cap coordinates differ by 5.9e-08
+s = 0.779, t1 = 0.08, t2 = -0.08, theta = 1.0400: eigenvalues of the Schur complement [0.0378 0.1729 0.1917] from the program, [0.0377 0.1729 0.1918] by differences; cap coordinates differ by 1.0e-07
+largest difference of an entry of the Schur complement 1.2e-04; of a cap coordinate 1.5e-07

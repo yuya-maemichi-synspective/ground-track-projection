@@ -1,0 +1,79 @@
+1. outside the band: gap F_s(t) - V_s(A_M) against its series, 40 terms
+   iota = 20.0: t = beta + 0.0: gap 6.618e-02, series 6.598e-02, relative difference 3.1e-03; t = beta + 0.2: gap 1.966e-02, series 1.966e-02, relative difference 7.8e-15; t = beta + 1.0: gap 6.271e-04, series 6.271e-04, relative difference 4.6e-13; smallest coefficient E cosh(4 n T) + (-1)^n, n <= 40: 0.5639; gap at beta + 3 over its leading term 1.000003
+   iota = 45.0: t = beta + 0.0: gap 5.687e-02, series 5.676e-02, relative difference 1.9e-03; t = beta + 0.2: gap 2.067e-02, series 2.067e-02, relative difference 1.5e-14; t = beta + 1.0: gap 7.652e-04, series 7.652e-04, relative difference 1.9e-13; smallest coefficient E cosh(4 n T) + (-1)^n, n <= 40: 5.6569; gap at beta + 3 over its leading term 1.000001
+   iota = 60.0: t = beta + 0.0: gap 4.071e-02, series 4.064e-02, relative difference 1.7e-03; t = beta + 0.2: gap 1.516e-02, series 1.516e-02, relative difference 1.5e-14; t = beta + 1.0: gap 5.682e-04, series 5.682e-04, relative difference 1.2e-12; smallest coefficient E cosh(4 n T) + (-1)^n, n <= 40: 24.0000; gap at beta + 3 over its leading term 1.000001
+   iota = 82.6: t = beta + 0.0: gap 1.042e-02, series 1.041e-02, relative difference 1.6e-03; t = beta + 0.2: gap 3.923e-03, series 3.923e-03, relative difference 7.4e-14; t = beta + 1.0: gap 1.479e-04, series 1.479e-04, relative difference 1.7e-11; smallest coefficient E cosh(4 n T) + (-1)^n, n <= 40: 1841.1633; gap at beta + 3 over its leading term 1.000001
+   s = 0.05: V_s(A_M) / (s^4 / 32) = 1.002506
+   s = 0.02: V_s(A_M) / (s^4 / 32) = 1.000400
+   s = 0.01: V_s(A_M) / (s^4 / 32) = 1.000100
+   V_1(A_M): 0.822467033424, pi^2/12 = 0.822467033424; V_s(A_M) increasing on s = 0.01 ... 1: True
+
+2. scaled first variation G / c: 30-digit evaluation in the distance from the turning latitude against the phase quadrature
+   iota = 60.0, beta = 1.316958: delta = 0.0: -2.50780925912 against -2.50780925912; delta = 0.01: -0.61387099585 against -0.61387099585; delta = 0.1: 0.786644593929 against 0.78664459393
+   iota = 85.0, beta = 3.131301: delta = 0.0: -2.60023670427 against -2.60023670435; delta = 0.01: 0.437297464081 against 0.43729746408; delta = 0.1: 4.42643591713 against 4.42643591713
+   iota = 89.0, beta = 4.741349: delta = 0.0: -2.60248712486 against -2.60248712509; delta = 0.01: 1.67468638593 against 1.67468638593; delta = 0.1: 8.52418263622 against 8.52418263621
+
+3. parts of G / c at t = beta - a / beta^2; limits: zonal 8 sqrt(a), same-ring -2.60258056914, cross-ring 0
+   beta = 3.0:
+      a = 0.0: zonal / (8 sqrt a) = -, same-ring - limit = 0.0027756, cross-ring = 0.000274, total = -2.59953
+      a = 0.02: zonal / (8 sqrt a) = 0.570187, same-ring - limit = 1.0173, cross-ring = 0.000275, total = -0.939866
+      a = 0.10583: zonal / (8 sqrt a) = 0.569741, same-ring - limit = 1.6434, cross-ring = 0.000285, total = 0.523917
+      a = 0.5: zonal / (8 sqrt a) = 0.567714, same-ring - limit = 2.2558, cross-ring = 0.000335, total = 2.86507
+      a = 2.0: zonal / (8 sqrt a) = 0.559241, same-ring - limit = 2.5058, cross-ring = 0.000635, total = 6.23097
+   beta = 5.0:
+      a = 0.0: zonal / (8 sqrt a) = -, same-ring - limit = 5.5023e-5, cross-ring = 6.8e-7, total = -2.60252
+      a = 0.02: zonal / (8 sqrt a) = 0.725557, same-ring - limit = 0.72225, cross-ring = 6.81e-7, total = -1.05946
+      a = 0.10583: zonal / (8 sqrt a) = 0.726117, same-ring - limit = 1.2375, cross-ring = 6.91e-7, total = 0.524726
+      a = 0.5: zonal / (8 sqrt a) = 0.728706, same-ring - limit = 1.8614, cross-ring = 7.35e-7, total = 3.38103
+      a = 2.0: zonal / (8 sqrt a) = 0.738811, same-ring - limit = 2.3617, cross-ring = 9.32e-7, total = 8.11778
+   beta = 10.0:
+      a = 0.0: zonal / (8 sqrt a) = -, same-ring - limit = 2.5286e-9, cross-ring = 2.08e-13, total = -2.60258
+      a = 0.02: zonal / (8 sqrt a) = 0.861446, same-ring - limit = 0.43878, cross-ring = 2.08e-13, total = -1.18919
+      a = 0.10583: zonal / (8 sqrt a) = 0.86173, same-ring - limit = 0.79478, cross-ring = 2.09e-13, total = 0.434917
+      a = 0.5: zonal / (8 sqrt a) = 0.863036, same-ring - limit = 1.2995, cross-ring = 2.12e-13, total = 3.579
+      a = 2.0: zonal / (8 sqrt a) = 0.868046, same-ring - limit = 1.8614, cross-ring = 2.25e-13, total = 9.0796
+   beta = 20.0:
+      a = 0.0: zonal / (8 sqrt a) = -, same-ring - limit = 1.129e-15, cross-ring = 1.95e-26, total = -2.60258
+      a = 0.02: zonal / (8 sqrt a) = 0.930706, same-ring - limit = 0.25842, cross-ring = 1.95e-26, total = -1.29118
+      a = 0.10583: zonal / (8 sqrt a) = 0.930795, same-ring - limit = 0.48659, cross-ring = 1.95e-26, total = 0.306481
+      a = 0.5: zonal / (8 sqrt a) = 0.931205, same-ring - limit = 0.8406, cross-ring = 1.95e-26, total = 3.50571
+      a = 2.0: zonal / (8 sqrt a) = 0.932766, same-ring - limit = 1.2995, cross-ring = 1.98e-26, total = 9.24998
+   beta = 50.0:
+      a = 0.0: zonal / (8 sqrt a) = -, same-ring - limit = 1.1238e-15, cross-ring = 1.59e-65, total = -2.60258
+      a = 0.02: zonal / (8 sqrt a) = 0.972278, same-ring - limit = 0.12406, cross-ring = 1.59e-65, total = -1.37851
+      a = 0.10583: zonal / (8 sqrt a) = 0.972294, same-ring - limit = 0.24211, cross-ring = 1.59e-65, total = 0.170002
+      a = 0.5: zonal / (8 sqrt a) = 0.972367, same-ring - limit = 0.43878, cross-ring = 1.6e-65, total = 3.33674
+      a = 2.0: zonal / (8 sqrt a) = 0.972647, same-ring - limit = 0.72219, cross-ring = 1.6e-65, total = 9.12386
+   beta = 100.0:
+      a = 0.0: zonal / (8 sqrt a) = -, same-ring - limit = 1.1238e-15, cross-ring = 1.14e-130, total = -2.60258
+      a = 0.02: zonal / (8 sqrt a) = 0.986138, same-ring - limit = 0.069867, cross-ring = 1.14e-130, total = -1.41703
+      a = 0.10583: zonal / (8 sqrt a) = 0.986142, same-ring - limit = 0.13906, cross-ring = 1.14e-130, total = 0.102993
+      a = 0.5: zonal / (8 sqrt a) = 0.986161, same-ring - limit = 0.25842, cross-ring = 1.14e-130, total = 3.23441
+      a = 2.0: zonal / (8 sqrt a) = 0.986234, same-ring - limit = 0.43878, cross-ring = 1.14e-130, total = 8.99416
+   beta = 1000.0:
+      a = 0.0: zonal / (8 sqrt a) = -, same-ring - limit = 1.1238e-15, cross-ring = 2.91e-1303, total = -2.60258
+      a = 0.02: zonal / (8 sqrt a) = 0.998614, same-ring - limit = 0.0095912, cross-ring = 2.91e-1303, total = -1.46319
+      a = 0.10583: zonal / (8 sqrt a) = 0.998614, same-ring - limit = 0.019895, cross-ring = 2.91e-1303, total = 0.0162877
+      a = 0.5: zonal / (8 sqrt a) = 0.998614, same-ring - limit = 0.038853, cross-ring = 2.91e-1303, total = 3.08529
+      a = 2.0: zonal / (8 sqrt a) = 0.998615, same-ring - limit = 0.069867, cross-ring = 2.91e-1303, total = 8.76532
+   beta = 10000.0:
+      a = 0.0: zonal / (8 sqrt a) = -, same-ring - limit = 1.1238e-15, cross-ring = 3.25e-13029, total = -2.60258
+      a = 0.02: zonal / (8 sqrt a) = 0.999861, same-ring - limit = 0.0012196, cross-ring = 3.25e-13029, total = -1.47015
+      a = 0.10583: zonal / (8 sqrt a) = 0.999861, same-ring - limit = 0.0025888, cross-ring = 3.25e-13029, total = 0.00222799
+      a = 0.5: zonal / (8 sqrt a) = 0.999861, same-ring - limit = 0.0051877, cross-ring = 3.25e-13029, total = 3.05868
+      a = 2.0: zonal / (8 sqrt a) = 0.999861, same-ring - limit = 0.0095912, cross-ring = 3.25e-13029, total = 8.71915
+
+4. stationary point next to the turning latitude: a = beta^2 (beta - t); a_* = pi^2 (sqrt 2 - 1)^2 / 16 = 0.105834775295; diagonal constant pi^2 / 8 = 1.23370055, ratio 0.0857864376
+   beta = 3.0: a = 0.0646525093702, residual -1.8e-31, a_* - a = 0.0411823, times beta / ln(beta) = 0.112457; derivative of G / c in t there -135.9; rings 0.0410289 deg below the turning latitude, 0.61307 of a_* cos(iota) / beta^2
+   beta = 5.0: a = 0.0684293059059, residual -1.8e-22, a_* - a = 0.0374055, times beta / ln(beta) = 0.116207; derivative of G / c in t there -401.4; rings 0.0021162 deg below the turning latitude, 0.647453 of a_* cos(iota) / beta^2
+   beta = 10.0: a = 0.0755441194184, residual 1.1e-26, a_* - a = 0.0302907, times beta / ln(beta) = 0.131551; derivative of G / c in t there -1580.0; rings 3.93163e-6 deg below the turning latitude, 0.714063 of a_* cos(iota) / beta^2
+   beta = 20.0: a = 0.0838428826068, residual -3.0e-31, a_* - a = 0.0219919, times beta / ln(beta) = 0.146821; derivative of G / c in t there -5935.0; rings 4.95125e-11 deg below the turning latitude, 0.792288 of a_* cos(iota) / beta^2
+   beta = 50.0: a = 0.0930297444769, residual 1.8e-26, a_* - a = 0.012805, times beta / ln(beta) = 0.163663; derivative of G / c in t there -3.432e+4; rings 8.22467e-25 deg below the turning latitude, 0.879026 of a_* cos(iota) / beta^2
+   beta = 100.0: a = 0.0978569076081, residual 2.1e-26, a_* - a = 0.00797787, times beta / ln(beta) = 0.173237; derivative of G / c in t there -1.317e+5; rings 4.17156e-47 deg below the turning latitude, 0.924624 of a_* cos(iota) / beta^2
+   beta = 1000.0: a = 0.104521122217, residual -3.9e-31, a_* - a = 0.00131365, times beta / ln(beta) = 0.190171; derivative of G / c in t there -1.244e+7; rings 6.0796e-440 deg below the turning latitude, 0.987588 of a_* cos(iota) / beta^2
+   beta = 10000.0: a = 0.10565378553, residual -7.9e-31, a_* - a = 0.00018099, times beta / ln(beta) = 0.196507; derivative of G / c in t there -1.232e+9; rings 1.37473e-4350 deg below the turning latitude, 0.99829 of a_* cos(iota) / beta^2
+   iota = 60.0: beta = 1.316958; phase quadrature: beta^2 (beta - t) = 0.04756904; 30-digit evaluation: 0.0475690446
+   iota = 82.6: beta = 2.738503; phase quadrature: beta^2 (beta - t) = 0.06385021; 30-digit evaluation: 0.0638502141
+   iota = 85.0: beta = 3.131301; phase quadrature: beta^2 (beta - t) = 0.06499351; 30-digit evaluation: 0.064993506
+   iota = 89.0: beta = 4.741349; phase quadrature: beta^2 (beta - t) = 0.06800710; 30-digit evaluation: 0.0680071032
+   iota = 89.9: beta = 7.043959; phase quadrature: beta^2 (beta - t) = 0.07160832; 30-digit evaluation: 0.0716083208

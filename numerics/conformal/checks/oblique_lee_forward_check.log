@@ -1,0 +1,8 @@
+1. 400 random points, [96, 117, 105, 82] of them nearest to V0, V1, V2, V3: ObliqueLee.forward against the integral from V0 by mpmath, modulo the group: largest distance 1.7e-15
+2. the same points: |dw/dzeta| |dzeta/dsigma| and ObliqueLee.scale against K0 prod chord^(-1/2), K0 = 1.240806: largest relative difference 1.4e-14
+   the integral to zeta = 1 - 1e-12: 2.428649493; L = B(1/6, 1/2) / 3 = 2.428650648
+3. fleet sigma_ls at lon0 = -35.0 deg, closed form at the midpoints and step lengths on the sphere: mean 0.1750, max 0.1963, SSO group 0.1917, 38-50 group 0.1695
+   oblique_lee_check.log, step lengths of the unfolded tracks in the plane: 0.1751, 0.1962, 0.1917, 0.1695
+4. Lee.forward in the chart of V0, scale by differences against Lee.scale, 40000 random points
+   nearest to V0: 9982 points, relative difference above 1e-6 for 0.00 %, above 1e-3 for 0.00 %, largest 3.8e-08
+   whole sphere: 40000 points, relative difference above 1e-6 for 1.11 %, above 1e-3 for 0.69 %, largest 2.6e+02

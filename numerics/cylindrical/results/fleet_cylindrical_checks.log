@@ -1,0 +1,22 @@
+(a) h/sec(phi) of the free-h optima at high latitude
+  mean: 50:1.310 55:1.213 60:1.050 65:0.868 70:0.645 72:0.525 74:0.345 76:0.001 78:0.000 80:0.000 82:0.000
+     lowest latitude at which ln h^2 is at its lower bound: 75.5
+  max: 50:2.478 55:2.156 60:1.887 65:1.601 70:1.294 72:1.159 74:1.011 76:0.830 78:0.543 80:0.000 82:0.000
+     lowest latitude at which ln h^2 is at its lower bound: 79.75
+(b) restarts
+  mean: 0.0943/0.3506  0.0943/0.3506  0.0943/0.3506  0.0943/0.3506  0.0943/0.3506
+  max: 0.1720/0.1774  0.1720/0.1774  0.1720/0.1774  0.1720/0.1774  0.1720/0.1774
+(c) floor h >= r sec(phi): mean / max / SSO / mid
+  minimize mean, r=0.25: 0.0953 / 0.3546 / 0.3515 / 0.0099
+  minimize mean, r=0.5: 0.0987 / 0.3671 / 0.3637 / 0.0103
+  minimize mean, r=1.0: 0.1132 / 0.4199 / 0.4156 / 0.0123
+  minimize max, r=0.25: 0.1728 / 0.1782 / 0.1749 / 0.1721
+  minimize max, r=0.5: 0.1752 / 0.1807 / 0.1772 / 0.1745
+  minimize max, r=1.0: 0.1863 / 0.1921 / 0.1881 / 0.1857
+(d) the metric  cos^2(phi) dlam^2 + (1 - q^2 cos^2 phi) dphi^2  (an oblate spheroid of axis ratio sqrt(1 - q^2)):
+    speed of a circular orbit of inclination i is 1 - q cos i at every point; min and max of the speed over one orbit
+    i=  20.0: [0.936382809573, 0.936382809573]   1 - q cos i = 0.936382809573
+    i=  45.0: [0.952128870914, 0.952128870914]   1 - q cos i = 0.952128870914
+    i=  82.0: [0.990577981065, 0.990577981065]   1 - q cos i = 0.990577981065
+    i=  97.5: [1.008836623213, 1.008836623213]   1 - q cos i = 1.008836623213
+    i= 140.0: [1.051861208799, 1.051861208799]   1 - q cos i = 1.051861208799

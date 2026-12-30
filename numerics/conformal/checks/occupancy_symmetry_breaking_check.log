@@ -1,0 +1,104 @@
+1. the evaluation of the variance against the general evaluation and against the formula of the family
+   s = 0.3, t = [0.1, -0.2, 0.9, -0.7]: 0.0952695195450, general evaluation 0.0952695195450
+   s = 0.6, t = [0.4, 0.4, 1.3, -1.1]: 0.0595897962136, general evaluation 0.0595897962136
+   s = 0.8, t = [0.0, 0.0, 1.9, -1.9]: 0.0284097044129, general evaluation 0.0284097044129
+   s = 0.27, rho = 0.44, c = 0.59: 0.0418677198648, general evaluation 0.0418677198648, formula of the family with its 48-node inner quadrature -1.3e-08
+   s = 0.7, rho = 0.25, c = 0.6: 0.0281554085656, general evaluation 0.0281554085656, formula of the family with its 48-node inner quadrature -5.2e-09
+2. moments of the strip: (moment - series) / b^5 stays bounded
+   b = 0.04: E u, 2 E(F u), E u^2, E v^2: +0.190, +1.374, +0.463, -1.855
+   b = 0.02: E u, 2 E(F u), E u^2, E v^2: +0.094, +1.375, +0.461, -1.845
+   b = 0.01: E u, 2 E(F u), E u^2, E v^2: +0.047, +1.378, +0.461, -1.843
+3. the quadratic forms against second differences of the variance
+   s = 0.27, tilt  (B, cap) = (1.0, +0): form +0.199688646, second difference +0.199688646
+   s = 0.27, tilt  (B, cap) = (0.0, +1): form -0.005600365, second difference -0.005600365
+   s = 0.27, tilt  (B, cap) = (0.6, +1): form +0.055439931, second difference +0.055439931
+   s = 0.27, tilt  (B, cap) = (0.6, -1): form +0.077135163, second difference +0.077135163
+   s = 0.27, shift (B, cap) = (1.0, +0): form +0.263947378, second difference +0.263947378
+   s = 0.27, shift (B, cap) = (0.0, +1): form +0.023884698, second difference +0.023884698
+   s = 0.27, shift (B, cap) = (0.6, +1): form +0.140336164, second difference +0.140336164
+   s = 0.27, shift (B, cap) = (0.6, -1): form +0.097475345, second difference +0.097475345
+   s = 0.5, tilt  (B, cap) = (1.0, +0): form +0.134434253, second difference +0.134434253
+   s = 0.5, tilt  (B, cap) = (0.0, +1): form +0.006491391, second difference +0.006491391
+   s = 0.5, tilt  (B, cap) = (0.6, +1): form +0.029206279, second difference +0.029206279
+   s = 0.5, tilt  (B, cap) = (0.6, -1): form +0.080569164, second difference +0.080569164
+   s = 0.5, shift (B, cap) = (1.0, +0): form +0.223068041, second difference +0.223068041
+   s = 0.5, shift (B, cap) = (0.0, +1): form +0.016075789, second difference +0.016075789
+   s = 0.5, shift (B, cap) = (0.6, +1): form +0.119249955, second difference +0.119249955
+   s = 0.5, shift (B, cap) = (0.6, -1): form +0.073510611, second difference +0.073510611
+   largest difference 2.8e-10
+4. the seven fourth-order terms against fourth differences of the variance
+   s = 0.27, tilt  (B, cap) = (+1.00, +0): terms -0.77952698, fourth difference -0.77952352
+   s = 0.27, tilt  (B, cap) = (+0.00, +1): terms +0.06720601, fourth difference +0.06720602
+   s = 0.27, tilt  (B, cap) = (+0.65, +1): terms -0.10640256, fourth difference -0.10640241
+   s = 0.27, tilt  (B, cap) = (+0.65, -1): terms -0.12420556, fourth difference -0.12420539
+   s = 0.27, tilt  (B, cap) = (-0.65, +1): terms -0.12420556, fourth difference -0.12420539
+   s = 0.27, tilt  (B, cap) = (+0.20, +1): terms +0.06132332, fourth difference +0.06132335
+   s = 0.27, shift (B, cap) = (+1.00, +0): terms -0.95458839, fourth difference -0.95458479
+   s = 0.27, shift (B, cap) = (+0.00, +1): terms +0.09913977, fourth difference +0.09913977
+   s = 0.27, shift (B, cap) = (+0.65, +1): terms -0.05313589, fourth difference -0.05313577
+   s = 0.27, shift (B, cap) = (+0.65, -1): terms -0.00266531, fourth difference -0.00266518
+   s = 0.27, shift (B, cap) = (-0.65, +1): terms -0.00266531, fourth difference -0.00266518
+   s = 0.27, shift (B, cap) = (+0.20, +1): terms +0.10106211, fourth difference +0.10106211
+   s = 0.5, tilt  (B, cap) = (+1.00, +0): terms -0.08391963, fourth difference -0.08391968
+   s = 0.5, tilt  (B, cap) = (+0.00, +1): terms +0.01568412, fourth difference +0.01568410
+   s = 0.5, tilt  (B, cap) = (+0.65, +1): terms +0.00022355, fourth difference +0.00022353
+   s = 0.5, tilt  (B, cap) = (+0.65, -1): terms -0.01519509, fourth difference -0.01519511
+   s = 0.5, tilt  (B, cap) = (-0.65, +1): terms -0.01519509, fourth difference -0.01519511
+   s = 0.5, tilt  (B, cap) = (+0.20, +1): terms +0.01446401, fourth difference +0.01446396
+   s = 0.5, shift (B, cap) = (+1.00, +0): terms -0.16029810, fourth difference -0.16029811
+   s = 0.5, shift (B, cap) = (+0.00, +1): terms +0.03794764, fourth difference +0.03794764
+   s = 0.5, shift (B, cap) = (+0.65, +1): terms +0.01400869, fourth difference +0.01400862
+   s = 0.5, shift (B, cap) = (+0.65, -1): terms +0.02103759, fourth difference +0.02103756
+   s = 0.5, shift (B, cap) = (-0.65, +1): terms +0.02103759, fourth difference +0.02103758
+   s = 0.5, shift (B, cap) = (+0.20, +1): terms +0.03966428, fourth difference +0.03966422
+   largest difference 3.6e-06
+5. the constants at the three degeneracies; enclosures of the note in brackets
+   s_1 = 0.11942711, p = 0.238774, eta = 1.192296, shift, null direction (B, cap) = (+1.00000, -0.34955), form on it +1.7e-12, eigenvalues of H_F 0.1746, 1.9631
+      terms: -21.934831, -1.218420, +3.831113, -0.083937, -0.010772, +4.713312, +0.001819
+      root: +0.119427 [0.11935, 0.1195]
+      ratio in the null vector: -0.349550 [-0.3516, -0.3475]
+      C_4: -14.701717 [-14.7699, -14.6354]
+      correction: +0.640437 [0.6309, 0.6502]
+      C_red: -15.342154 [-15.42, -15.2663]
+      Q': +7.335301 [7.2514, 7.4203]
+      amplitude coefficient: +0.488935 [0.4849, 0.493]
+   s_2 = 0.12307229, p = 0.237742, eta = 1.194643, tilt, null direction (B, cap) = (+1.00000, -0.18535), form on it +5.0e-13, eigenvalues of H_F 0.1733, 1.9657
+      terms: -19.835868, -1.148099, +3.841781, -0.081490, -0.005443, +4.160612, +0.000131
+      root: +0.123072 [0.12304, 0.1231]
+      ratio in the null vector: -0.185348 [-0.186, -0.1847]
+      C_4: -13.068377 [-13.0929, -13.0455]
+      correction: +0.523039 [0.5196, 0.5265]
+      C_red: -13.591416 [-13.6194, -13.5652]
+      Q': +6.444534 [6.415, 6.4749]
+      amplitude coefficient: +0.486910 [0.4852, 0.4886]
+   s_3 = 0.36077560, p = 0.166327, eta = 1.396459, tilt, null direction (B, cap) = (+0.07380, +1.00000), form on it -1.8e-13, eigenvalues of H_F 0.0959, 2.3907
+      terms: -0.000014, -0.000004, +0.000008, -0.000001, -0.006331, -0.000529, +0.055801
+      root: +0.360776 [0.3606, 0.361]
+      ratio in the null vector: +0.073804 [0.0727, 0.0749]
+      C_4: +0.048930 [0.0487, 0.04915]
+      correction: +0.043389 [0.04163, 0.04522]
+      C_red: +0.005541 [0.00348, 0.00752]
+      Q': +0.072168 [0.065, 0.0796]
+      amplitude coefficient: +2.551864 [2.08, 3.38]
+6. the branches near the degeneracies
+   branch from s_1, on the side s > s_1; amplitude coefficient of the note 0.4889
+      |s - s_1| = 0.004: amplitude / sqrt = 0.4931, ratio -0.3603, gradient 1.3e-11, V - min_Ce V_s = +1.365e-05, predicted +1.403e-05, negative eigenvalues 3: -0.07780, -0.05484, -0.02036, +0.02684, +0.13190, +0.27062, +0.40487
+      |s - s_1| = 0.002: amplitude / sqrt = 0.4910, ratio -0.3549, gradient 1.2e-11, V - min_Ce V_s = +3.459e-06, predicted +3.507e-06, negative eigenvalues 3: -0.05224, -0.02725, -0.02046, +0.02755, +0.13243, +0.27099, +0.40604
+      |s - s_1| = 0.001: amplitude / sqrt = 0.4900, ratio -0.3522, gradient 1.1e-11, V - min_Ce V_s = +8.708e-07, predicted +8.768e-07, negative eigenvalues 3: -0.03945, -0.02030, -0.01346, +0.02818, +0.13263, +0.27113, +0.40661
+   branch from s_2, on the side s > s_2; amplitude coefficient of the note 0.4869
+      |s - s_2| = 0.004: amplitude / sqrt = 0.4910, ratio -0.1956, gradient 9.5e-12, V - min_Ce V_s = +1.188e-05, predicted +1.222e-05, negative eigenvalues 3: -0.05133, -0.01980, -0.01906, +0.02767, +0.13090, +0.26982, +0.40346
+      |s - s_2| = 0.002: amplitude / sqrt = 0.4889, ratio -0.1904, gradient 6.9e-12, V - min_Ce V_s = +3.012e-06, predicted +3.056e-06, negative eigenvalues 2: -0.02814, -0.01857, +0.00189, +0.02952, +0.13146, +0.27008, +0.40460
+      |s - s_2| = 0.001: amplitude / sqrt = 0.4879, ratio -0.1879, gradient 1.1e-11, V - min_Ce V_s = +7.584e-07, predicted +7.639e-07, negative eigenvalues 2: -0.02242, -0.01182, +0.01115, +0.03189, +0.13170, +0.27014, +0.40515
+   branch from s_3, on the side s < s_3; amplitude coefficient of the note 2.5519
+      |s - s_3| = 0.004: amplitude / sqrt = 2.5024, ratio +0.0724, gradient 9.1e-12, V - min_Ce V_s = -3.747e-06, predicted -3.760e-06, negative eigenvalues 0: +0.00061, +0.02633, +0.08642, +0.17448, +0.20658, +0.25685, +0.31600
+      |s - s_3| = 0.002: amplitude / sqrt = 2.5266, ratio +0.0731, gradient 8.0e-12, V - min_Ce V_s = -9.383e-07, predicted -9.399e-07, negative eigenvalues 0: +0.00029, +0.02523, +0.08443, +0.17369, +0.20399, +0.25622, +0.31428
+      |s - s_3| = 0.001: amplitude / sqrt = 2.5390, ratio +0.0735, gradient 9.6e-12, V - min_Ce V_s = -2.347e-07, predicted -2.350e-07, negative eigenvalues 0: +0.00015, +0.02468, +0.08343, +0.17329, +0.20269, +0.25590, +0.31342
+7. the branch from s_2: bisection on the third eigenvalue modulo rotation
+   s - s_2 = 0.003000, s = 0.126072: third eigenvalue -0.008412, (b, t_c, theta, chi) = (0.02684, 0.72123, 0.94906, -0.00518)
+   s - s_2 = 0.002500, s = 0.125572: third eigenvalue -0.003191, (b, t_c, theta, chi) = (0.02447, 0.72074, 0.94905, -0.00469)
+   s - s_2 = 0.002250, s = 0.125322: third eigenvalue -0.000628, (b, t_c, theta, chi) = (0.02320, 0.72050, 0.94905, -0.00443)
+   s - s_2 = 0.002125, s = 0.125197: third eigenvalue +0.000637, (b, t_c, theta, chi) = (0.02254, 0.72038, 0.94904, -0.00430)
+   s - s_2 = 0.002188, s = 0.125260: third eigenvalue +0.000006, (b, t_c, theta, chi) = (0.02288, 0.72044, 0.94904, -0.00437)
+   s - s_2 = 0.002219, s = 0.125291: third eigenvalue -0.000311, (b, t_c, theta, chi) = (0.02304, 0.72047, 0.94905, -0.00440)
+   s - s_2 = 0.002203, s = 0.125275: third eigenvalue -0.000153, (b, t_c, theta, chi) = (0.02296, 0.72045, 0.94905, -0.00438)
+   s - s_2 = 0.002195, s = 0.125268: third eigenvalue -0.000073, (b, t_c, theta, chi) = (0.02292, 0.72044, 0.94904, -0.00438)

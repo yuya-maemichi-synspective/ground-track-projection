@@ -1,0 +1,21 @@
+1. reduction against Peirce's map at c = 0, percent: smallest, median, largest
+   35 W, 25 starts              fleet mean    16.1031  17.1666  18.3768   (25 values, the median is the middle one)
+   35 W, 25 starts              fleet maximum 12.2435  14.9543  17.6435   (25 values, the median is the middle one)
+   seven longitudes, 175 cases  fleet mean    16.0673  17.3315  19.0683   (175 values, the median is the middle one)
+   seven longitudes, 175 cases  fleet maximum 10.1947  15.3830  18.3477   (175 values, the median is the middle one)
+   PASS  the 25 rows of oblique_lee_start_scan_check.log at 35 W
+
+2. Peirce's map turned by c about the axis, over the 25 starts: fleet mean of sigma_ls, smallest and largest | fleet maximum, smallest and largest
+   c =  0: 0.2107 0.2127 | 0.2321 0.2370
+   c = 15: 0.2107 0.2128 | 0.2331 0.2376
+   c = 30: 0.2104 0.2131 | 0.2328 0.2411
+   c = 45: 0.2106 0.2130 | 0.2332 0.2367
+   c = 60: 0.2106 0.2126 | 0.2324 0.2372
+   c = 75: 0.2108 0.2132 | 0.2325 0.2416
+   all   : 0.2104 0.2132 | 0.2321 0.2416
+
+3. reduction against the lowest of the six rotations at the same start, percent: smallest over the starts and the seven longitudes
+   fleet mean 15.5919, fleet maximum 10.1947
+   PASS  at every start the oblique Lee map at each of the seven longitudes is below Peirce's map at each of the six rotations, in the mean and in the maximum
+
+PASS

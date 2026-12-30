@@ -1,0 +1,19 @@
+Python 3.13.18 python-flint 0.9.0 FLINT 3.6.0 Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39
+compiler c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0 | -std=c++17 -O2 -fno-fast-math -ffp-contract=off
+s=720/1000 slab=5/1000 constants=13,820 boxes=427534 accepted=196970 unresolved=0 vertices=221445 narrowest_side=4/256 smallest_value_after_losses=0.003906 table_error<1.1e-16
+s=725/1000 slab=5/1000 constants=13,820 boxes=439584 accepted=202573 unresolved=0 vertices=228052 narrowest_side=4/256 smallest_value_after_losses=0.003906 table_error<1.1e-16
+s=730/1000 slab=5/1000 constants=13,820 boxes=452062 accepted=208396 unresolved=0 vertices=234866 narrowest_side=4/256 smallest_value_after_losses=0.003907 table_error<1.1e-16
+s=735/1000 slab=5/1000 constants=13,820 boxes=465464 accepted=214667 unresolved=0 vertices=242231 narrowest_side=4/256 smallest_value_after_losses=0.003906 table_error<1.1e-16
+s=740/1000 slab=5/1000 constants=13,820 boxes=484002 accepted=223334 unresolved=0 vertices=252546 narrowest_side=4/256 smallest_value_after_losses=0.003906 table_error<1.1e-16
+s=745/1000 slab=5/1000 constants=13,820 boxes=507725 accepted=234447 unresolved=0 vertices=265833 narrowest_side=4/256 smallest_value_after_losses=0.003906 table_error<1.1e-16
+s=750/1000 slab=5/1000 constants=13,820 boxes=536640 accepted=247879 unresolved=0 vertices=283052 narrowest_side=4/256 smallest_value_after_losses=0.003906 table_error<1.1e-16
+s=755/1000 slab=5/1000 constants=13,820 boxes=575038 accepted=265769 unresolved=0 vertices=306550 narrowest_side=4/256 smallest_value_after_losses=0.003906 table_error<1.1e-16
+s=760/1000 slab=5/1000 constants=13,820 boxes=629660 accepted=291275 unresolved=0 vertices=340624 narrowest_side=4/256 smallest_value_after_losses=0.003906 table_error<1.1e-16
+s=765/1000 slab=5/1000 constants=13,820 boxes=701689 accepted=325105 unresolved=0 vertices=384999 narrowest_side=4/256 smallest_value_after_losses=0.003906 table_error<1.1e-16
+s=770/1000 slab=5/1000 constants=13,820 boxes=800904 accepted=371691 unresolved=0 vertices=442666 narrowest_side=2/256 smallest_value_after_losses=0.003906 table_error<1.1e-16
+s=770/1000 slab=3/1000 constants=14,830 boxes=746897 accepted=346471 unresolved=0 vertices=410112 narrowest_side=4/256 smallest_value_after_losses=0.003906 table_error<1.1e-16
+s=773/1000 slab=3/1000 constants=14,830 boxes=807773 accepted=375083 unresolved=0 vertices=445665 narrowest_side=4/256 smallest_value_after_losses=0.003906 table_error<1.1e-16
+s=776/1000 slab=3/1000 constants=14,830 boxes=881860 accepted=410007 unresolved=0 vertices=487698 narrowest_side=2/256 smallest_value_after_losses=0.003906 table_error<1.1e-16
+s=779/1000 slab=3/1000 constants=14,830 boxes=968944 accepted=451123 unresolved=0 vertices=536595 narrowest_side=2/256 smallest_value_after_losses=0.003906 table_error<1.1e-16
+covers=15 runtime_seconds=668.0
+PASS

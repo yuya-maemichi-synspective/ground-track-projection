@@ -1,0 +1,9 @@
+Python 3.13.18 NumPy 2.5.3 python-flint 0.9.0 FLINT 3.6.0 Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39
+kappa=2 modes=24 phase=4096 longitude=256 scale=131072 latitude_scale=16384 ordinate_scale=65536 radius_grid=4096 bits=96
+s=[7100/10000,7120/10000] band=21 projection=80 coupled=214 angular_boxes=75264 skipped=50 splits=364 unresolved=0 min_units=16789491 at=((7168, 8192), (-3072, -2048))
+s=[7120/10000,7140/10000] band=21 projection=84 coupled=227 angular_boxes=79616 skipped=52 splits=383 unresolved=0 min_units=16866695 at=((9728, 10240), (-7168, -6144))
+s=[7140/10000,7160/10000] band=20 projection=95 coupled=246 angular_boxes=87296 skipped=59 splits=419 unresolved=0 min_units=16805222 at=((6144, 6656), (-4096, -3072))
+s=[7160/10000,7180/10000] band=17 projection=103 coupled=275 angular_boxes=96768 skipped=63 splits=457 unresolved=0 min_units=16811045 at=((12800, 13312), (-13824, -13312))
+s=[7180/10000,7200/10000] band=16 projection=110 coupled=298 angular_boxes=104448 skipped=66 splits=489 unresolved=0 min_units=16778306 at=((7168, 7680), (-5120, -4096))
+band=95 projection=472 coupled=1260 terminal_boxes=443487 unresolved=0 covered_through=7200/10000 minimum=16778306/17179869184 runtime_seconds=3.535
+PASS

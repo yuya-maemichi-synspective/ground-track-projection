@@ -1,0 +1,8 @@
+s = 0.866025 (60.00 deg): lowest minimum of 24 descents V = 0.02634116, latitudes [-90.0, 17.8, 17.8, 17.8] longitudes [0.0, 206.4, 86.4, 326.4]
+  Hessian eigenvalues: [0.      0.02579 0.02579 0.09193 0.09193 0.27028 0.27029 0.29437]
+  V - min = +0.000000  negative eigenvalues 0  latitudes [-90.0, 17.8, 17.8, 17.8] longitudes [0.0, 220.6, 100.6, 340.6]
+  V - min = +0.013111  negative eigenvalues 0  latitudes [-27.96, -27.96, 27.96, 27.96] longitudes [0.0, 180.0, 270.0, 90.0]
+  V - min = +0.020292  negative eigenvalues 1  latitudes [-28.95, -28.95, 8.44, 57.93] longitudes [0.0, 207.0, 103.5, 283.5]
+  V - min = +0.021542  negative eigenvalues 1  latitudes [-44.67, -0.0, 0.0, 44.67] longitudes [0.0, 132.6, 227.4, 0.0]
+  V - min = +0.022912  negative eigenvalues 2  latitudes [-56.81, 5.22, 5.22, 40.09] longitudes [0.0, 130.8, 229.2, 0.0]
+  V - min = +0.027533  negative eigenvalues 2  latitudes [-58.26, -0.0, 0.0, 58.26] longitudes [0.0, 126.6, 233.4, 0.0]

@@ -1,0 +1,5 @@
+NumPy 2.5.3 order 128, full torus, binary64
+phase unit charges (2^-30) min/max 7733 24140 in core 8384 10337
+vertex comparisons 82 direct less integer min/max 3.548808305e-07 3.64843604e-07
+negative control (expected failure): UNRESOLVED 375 383 383 inner=1 difference from target in units -2210
+PASS

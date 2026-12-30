@@ -1,0 +1,40 @@
+1. comparisons with cylindrical_axis_ratio_check.log
+   PASS  R = 1.0, for the maximum, circular orbits: 0.2262 / 0.5990 / 0.5948 / 0.1033
+   PASS  R = 1.0, for the maximum, tracks: 0.2246 / 0.5968 / 0.5917 / 0.1022
+   PASS  R = 1.5, for the maximum, circular orbits: 0.1177 / 0.3996 / 0.3961 / 0.0249
+   PASS  R = 1.5, for the maximum, tracks: 0.1164 / 0.3977 / 0.3933 / 0.0240
+   PASS  R = 2.0, for the maximum, circular orbits: 0.1161 / 0.2984 / 0.2950 / 0.0565
+   PASS  R = 2.0, for the maximum, tracks: 0.1167 / 0.2967 / 0.2926 / 0.0581
+   PASS  R = 3.0, for the maximum, circular orbits: 0.1725 / 0.1845 / 0.1810 / 0.1696
+   PASS  R = 3.0, for the maximum, tracks: 0.1734 / 0.1828 / 0.1790 / 0.1716
+   PASS  R = 1.0, 97.5 deg, q = 0.0677: 0.597
+   PASS  R = 1.5, 97.5 deg, q = 0.0677: 0.398
+   PASS  R = 2.0, 97.5 deg, q = 0.0677: 0.297
+   PASS  R = 3.0, 97.5 deg, q = 0.0677: 0.183
+
+2. one orbit of the fleet alone, circular model: satellite, i, q | smallest sigma_ls for R = 1.0, 1.5, 2.0, 3.0
+   STRIX-1    97.4284 0.06459 | 0.59901492 0.39964929 0.29844669 0.18447399
+   STRIX-2    97.6519 0.06620 | 0.59310560 0.39464750 0.29363807 0.17960612
+   STRIX-3    97.6808 0.06571 | 0.59236189 0.39398705 0.29299711 0.17895911
+   STRIX-6    50.2842 0.06762 | 0.15619944 0.03818622 0.00000031 0.00000031
+   STRIX-7    44.9085 0.06771 | 0.12077506 0.01962530 0.00000025 0.00000025
+   STRIX-4    43.0173 0.06623 | 0.10975303 0.01482944 0.00000023 0.00000023
+   STRIX-8    41.9900 0.06763 | 0.10402401 0.01233385 0.00000022 0.00000022
+   STRIX-5    41.9280 0.06763 | 0.10368566 0.01219790 0.00000022 0.00000022
+   STRIX-10   38.1574 0.06775 | 0.08439332 0.00532367 0.00000018 0.00000018
+   STRIX-9    38.0495 0.06781 | 0.08387684 0.00516167 0.00000018 0.00000018
+   STRIX-13   38.0175 0.06776 | 0.08372479 0.00511869 0.00000018 0.00000018
+   STRIX-12   37.8667 0.06774 | 0.08300802 0.00490489 0.00000018 0.00000018
+   PASS  the largest of the twelve values is that of the steepest orbit, STRIX-1, for each R
+
+3. R | fleet maximum, circular orbits, its orbit | smallest value for the steepest orbit alone | their difference | fleet maximum, tracks, its satellite | tracks less circular orbits | 97.5 deg, q = 0.0677
+   1.0 | 0.59901492 STRIX-1 | 0.59901492 | +0.00000000 | 0.59683805 STRIX-1 | -0.00217687 | 0.59705937
+   1.5 | 0.39964996 STRIX-1 | 0.39964929 | +0.00000068 | 0.39771060 STRIX-1 | -0.00193936 | 0.39810887
+   2.0 | 0.29844798 STRIX-1 | 0.29844669 | +0.00000130 | 0.29666132 STRIX-1 | -0.00178666 | 0.29698780
+   3.0 | 0.18447601 STRIX-1 | 0.18447399 | +0.00000202 | 0.18284546 STRIX-1 | -0.00163055 | 0.18299161
+   PASS  on the circular orbits the fleet maximum is not below the value for the steepest orbit alone
+   PASS  the two are the same to four decimals
+   PASS  the fleet maximum on the tracks and the entry at 97.5 deg are the same to three decimals
+   PASS  and differ in the fourth
+
+PASS

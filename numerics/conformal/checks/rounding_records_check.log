@@ -1,0 +1,48 @@
+1. section 6.3, 24 h, mean over six nodes, against reeval_sweep.md
+   PASS  6.3 sigma_ls, Lee edge-up, 0 deg: 0.025400  recorded 0.025; to 2 decimals 0.03
+   PASS  6.3 CV_eps, Lee edge-up, 0 deg: 0.025421  recorded 0.025; to 2 decimals 0.03
+   PASS  6.3 sigma_ls, Lee edge-up, 5 deg: 0.035364  recorded 0.035; to 2 decimals 0.04
+   PASS  6.3 sigma_ls, Lee vertex-up, 5 deg: 0.135224  recorded 0.135; to 2 decimals 0.14
+   PASS  6.3 sigma_ls, August, 15 deg: 0.404586  recorded 0.405; to 2 decimals 0.40
+   PASS  6.3 sigma_ls, Lagrange, 30 deg: 0.204630  recorded 0.205; to 2 decimals 0.20
+   PASS  6.3 CV_eps, August, 30 deg: 0.454815  recorded 0.455; to 2 decimals 0.45
+   PASS  6.3 CV_eps, Lee edge-up, 55 deg: 0.284611  recorded 0.285; to 2 decimals 0.28
+   PASS  6.3 CV_eps, Mercator, 55 deg: 0.195007  recorded 0.195; to 2 decimals 0.20
+   PASS  6.3 CV_eps, Lee vertex-up, 65 deg: 0.204841  recorded 0.205; to 2 decimals 0.20
+   PASS  6.3 CV_eps, Mercator, 65 deg: 0.305339  recorded 0.305; to 2 decimals 0.31
+   PASS  6.3 sigma_ls, Lagrange, 75 deg: 0.384974  recorded 0.385; to 2 decimals 0.38
+   PASS  6.3 CV_eps, Lagrange, 75 deg: 0.414789  recorded 0.415; to 2 decimals 0.41
+   PASS  6.3 sigma_ls, Mercator, 82.6 deg: 0.595277  recorded 0.595; to 2 decimals 0.60
+   PASS  6.3 sigma_ls, Lagrange, 82.6 deg: 0.484707  recorded 0.485; to 2 decimals 0.48
+   PASS  6.3 sigma_ls, Peirce, 87 deg: 0.234641  recorded 0.235; to 2 decimals 0.23
+   PASS  6.3 sigma_ls, Mercator, 87 deg: 0.734764  recorded 0.735; to 2 decimals 0.73
+   PASS  6.3 sigma_ls, largest difference between 82.6 and 97.4 deg: 0.006833  recorded values 0.359 and 0.366, Kavrayskiy VII; to 3 decimals 0.007
+   PASS  6.3 CV_eps, largest difference between 82.6 and 97.4 deg: 0.009913  recorded values 0.282 and 0.272, Lee vertex-up; to 3 decimals 0.010
+
+2. section 7.2, dispersion of ln k by inclination, against opt4_check.log, part 2
+   PASS  7.2 occupancy, Lee edge-up, 0 deg: 0.025401  recorded 0.025; to 2 decimals 0.03
+   PASS  7.2 occupancy, Lee edge-up, 82.6 deg: 0.184970  recorded 0.185; to 2 decimals 0.18
+   PASS  7.2 occupancy, Peirce, 45 deg: 0.205172  recorded 0.205; to 2 decimals 0.21
+
+3. section 7.2, two-ring family, against occupancy_inclination_range_check.log, part 5
+   PASS  7.2 F_mean of the two-ring family at 45 deg: 0.212654  recorded 0.21265; to 4 decimals 0.2127
+
+4. the tracks of the fleet, against opt4_check.log, oblique_lee_variations.log and cylindrical_axis_ratio_check.log
+   PASS  7.2 std of ln v on the tracks, smallest: 0.002546  recorded 0.0025; to 3 decimals 0.003
+   PASS  7.2 std of ln v on the tracks, largest: 0.006544  recorded 0.0065; to 3 decimals 0.007
+   PASS  7.2 sigma_ls of the oblique Lee map at 30 W, maximum, steps in the plane: 0.198502  recorded 0.1985; to 3 decimals 0.199
+   PASS  8.3 cylindrical, R = 1.5, for the mean, mean: 0.113530  recorded 0.1135; to 3 decimals 0.114
+   PASS  8.3 cylindrical, R = 2, for the mean, max: 0.365507  recorded 0.3655; to 3 decimals 0.366
+
+5. section 3.2, crossings of the meridian 180 deg per orbit, against window_and_edge_crossing_check.log
+   PASS  3.2 crossings of one meridian per orbit at 97.4 deg: 1.051292  recorded 1.05; to 1 decimal 1.1
+
+6. section 8.3, Kavrayskiy VII, against cylindrical_axis_ratio_check.log, part 3
+   PASS  8.3 Kavrayskiy VII, axis ratio at the equator: 1.154701  recorded 1.155; to 2 decimals 1.15
+   PASS  8.3 Kavrayskiy VII, largest axis ratio, band 85 deg: 6.534177  recorded 6.53; to 1 decimal 6.5
+   PASS  8.3 Kavrayskiy VII, omega in degrees, band 85 deg: 94.537229  recorded axis ratio 6.53; to 0 decimals 95
+
+7. section 7.2, search for the signature 442 and F_mean, against signatures_fleet_check.log, part 3
+   PASS  7.2 smallest F_mean found for the signature 442: 0.213521  recorded 0.2135; to 3 decimals 0.214
+
+PASS

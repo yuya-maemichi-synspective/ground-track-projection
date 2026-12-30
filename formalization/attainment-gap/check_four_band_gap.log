@@ -1,0 +1,27 @@
+Python 3.13.18 NumPy 2.5.3 python-flint 0.9.0 FLINT 3.6.0 Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39
+kappa=4 modes=4 panels=256 angles=48 field_scale=16384 bits=96
+C compiler cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+  latitude_cells=8 tested=330 zonal=86 angular=6 refine=238 min_units=1110221
+  latitude_cells=16 tested=2948 zonal=500 angular=1415 refine=1033 min_units=1048746
+  latitude_cells=32 tested=14343 zonal=342 angular=14001 refine=0 min_units=1050028
+s=[650/1000,660/1000] tested=17621 zonal=928 angular=15422 unresolved=0 min_units=1048746
+  latitude_cells=8 tested=330 zonal=84 angular=5 refine=241 min_units=1067762
+  latitude_cells=16 tested=2980 zonal=510 angular=1048 refine=1422 min_units=1048790
+  latitude_cells=32 tested=19935 zonal=326 angular=19609 refine=0 min_units=1049149
+s=[660/1000,670/1000] tested=23245 zonal=920 angular=20662 unresolved=0 min_units=1048790
+  latitude_cells=8 tested=330 zonal=80 angular=4 refine=246 min_units=1066351
+  latitude_cells=16 tested=3020 zonal=526 angular=765 refine=1729 min_units=1048598
+  latitude_cells=32 tested=24308 zonal=389 angular=23919 refine=0 min_units=1048598
+s=[670/1000,680/1000] tested=27658 zonal=995 angular=24688 unresolved=0 min_units=1048598
+  latitude_cells=8 tested=330 zonal=80 angular=1 refine=249 min_units=1066288
+  latitude_cells=16 tested=3056 zonal=536 angular=633 refine=1887 min_units=1058269
+  latitude_cells=32 tested=26474 zonal=466 angular=25943 refine=65 min_units=1049083
+  latitude_cells=64 tested=875 zonal=0 angular=875 refine=0 min_units=2354085
+s=[680/1000,690/1000] tested=30735 zonal=1082 angular=27452 unresolved=0 min_units=1049083
+  latitude_cells=8 tested=330 zonal=78 angular=2 refine=250 min_units=1067444
+  latitude_cells=16 tested=3068 zonal=512 angular=550 refine=2006 min_units=1053150
+  latitude_cells=32 tested=28130 zonal=494 angular=26652 refine=984 min_units=1048862
+  latitude_cells=64 tested=14392 zonal=0 angular=14392 refine=0 min_units=2048205
+s=[690/1000,700/1000] tested=45920 zonal=1084 angular=41596 unresolved=0 min_units=1048862
+coverage=[650/1000,700/1000] slabs=5 zonal=5009 angular=129820 longitude_cells_covered=14357053440 unresolved=0 minimum=1048598/268435456 runtime_seconds=3.550
+PASS

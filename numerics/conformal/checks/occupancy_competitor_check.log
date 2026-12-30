@@ -1,0 +1,41 @@
+1. general evaluation against the closed formula
+   s = 0.62: V = 0.031155710901, difference +4.4e-15
+   s = 0.7: V = 0.027702585312, difference +4.4e-15
+   s = 0.78: V = 0.026734243459, difference +4.3e-15
+   s = 0.83: V = 0.028467840654, difference +4.1e-15
+2. V(A*) - V_s(A_M)
+   s = 0.62: +2.384498e-02   V_s(A_M) = 0.007311
+   s = 0.66: +1.905069e-02   V_s(A_M) = 0.010138
+   s = 0.70: +1.369960e-02   V_s(A_M) = 0.014003
+   s = 0.74: +7.468384e-03   V_s(A_M) = 0.019343
+   s = 0.76: +3.883272e-03   V_s(A_M) = 0.022768
+   s = 0.77: +1.941031e-03   V_s(A_M) = 0.024718
+   s = 0.78: -1.163783e-04   V_s(A_M) = 0.026851
+   s = 0.79: -2.302376e-03   V_s(A_M) = 0.029187
+   s = 0.80: -4.632205e-03   V_s(A_M) = 0.031752
+   s = 0.81: -7.123265e-03   V_s(A_M) = 0.034576
+   s = 0.82: -9.795507e-03   V_s(A_M) = 0.037691
+   s = 0.83: -1.267191e-02   V_s(A_M) = 0.041140
+   zero at s = 0.7794499559, 51.21024 deg; arcsin(39/50) = 51.26058 deg
+3. derivative: bound of the smooth part, central difference of the gap (h = 1e-5)
+   s = 0.78: bound -0.13771, difference quotient -0.21193
+   s = 0.79: bound -0.15252, difference quotient -0.22552
+   s = 0.80: bound -0.16892, difference quotient -0.24073
+   s = 0.81: bound -0.18715, difference quotient -0.25781
+   s = 0.82: bound -0.20750, difference quotient -0.27702
+   s = 0.83: bound -0.23028, difference quotient -0.29870
+4. A* against the minimum of the two-ring family
+   s = 0.80: V(A*) = 0.027120, two-ring minimum = 0.041575, V_s(A_M) = 0.031752
+   s = 0.83: V(A*) = 0.028468, two-ring minimum = 0.040736, V_s(A_M) = 0.041140
+   s = 0.85: V(A*) = 0.030090, two-ring minimum = 0.040054, V_s(A_M) = 0.049238
+   s = 0.86: V(A*) = 0.031204, two-ring minimum = 0.039684, V_s(A_M) = 0.054018
+   s = 0.87: V(A*) = 0.032576, two-ring minimum = 0.039297, V_s(A_M) = 0.059396
+   s = 0.88: V(A*) = 0.034267, two-ring minimum = 0.038896, V_s(A_M) = 0.065481
+   s = 0.90: V(A*) = 0.038983, two-ring minimum = 0.038062, V_s(A_M) = 0.080373
+   s = 0.95: V(A*) = 0.062125, two-ring minimum = 0.035908, V_s(A_M) = 0.148140
+   s = 0.99: V(A*) = 0.055803, two-ring minimum = 0.034280, V_s(A_M) = 0.338745
+   equal at s = 0.897179, 63.790 deg
+
+real	0m0.716s
+user	0m0.619s
+sys	0m0.070s

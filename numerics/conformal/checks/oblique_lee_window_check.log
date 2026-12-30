@@ -1,0 +1,20 @@
+12 satellites, 24 h, step 10 s; the epochs span 0.27 days
+
+1. window from each satellite's own epoch: fleet mean and maximum of sigma_ls, then of CV_eps
+   Peirce             0.2111 0.2336   0.2790 0.3142
+   oblique Lee, 35 W  0.1750 0.1963   0.2294 0.2639
+   oblique Lee, 32 W  0.1762 0.1973   0.2346 0.2722
+
+2. window from the newest epoch of the fleet: fleet mean and maximum of sigma_ls, then of CV_eps
+   Peirce             0.2127 0.2335   0.2825 0.3139
+   oblique Lee, 35 W  0.1770 0.2001   0.2327 0.2650
+   oblique Lee, 32 W  0.1761 0.1969   0.2342 0.2713
+   PASS  own epochs, Peirce: the row of report.md, section 7.2, 0.211 0.234 0.279 0.314
+   PASS  own epochs, oblique Lee at 32 W: the row of M regular in report.md, section 7.2, 0.176 0.197 0.235 0.272
+   PASS  own epochs, oblique Lee at 35 W: sigma_ls 0.175 0.196 as in report.md, section 7.2
+
+3. reduction of sigma_ls against Peirce, oblique Lee at 35 W: mean, maximum
+   own epochs    17.1 %  16.0 %
+   common start  16.8 %  14.3 %
+
+PASS

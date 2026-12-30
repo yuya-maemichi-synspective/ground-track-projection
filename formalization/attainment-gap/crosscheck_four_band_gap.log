@@ -1,0 +1,8 @@
+Numerical diagnostics. Python 3.13.18 NumPy 2.5.3 SciPy 1.18.1
+equatorial square s=0.650 four_mode_gap=+0.0282922685 all_mode_gap=+0.0313883713 four_mode_drift=1.9e-15 all_mode_drift=1.4e-08
+opposite band pairs s=0.700 four_mode_gap=+0.0325069469 all_mode_gap=+0.0372631974 four_mode_drift=8.8e-16 all_mode_drift=3.7e-09
+two turning latitudes s=0.700 four_mode_gap=+0.0500950844 all_mode_gap=+0.0573652877 four_mode_drift=2.2e-15 all_mode_drift=6.1e-11
+interior staggered pairs s=0.700 four_mode_gap=+0.0242339633 all_mode_gap=+0.0280924547 four_mode_drift=7.6e-16 all_mode_drift=2.8e-09
+C compiler cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Grid enumeration: full-grid Python check agrees for four kernels/tuples and five cutoffs.
+runtime_seconds=1.323

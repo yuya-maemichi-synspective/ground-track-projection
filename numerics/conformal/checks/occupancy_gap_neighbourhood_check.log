@@ -1,0 +1,23 @@
+1. 516 slabs; largest distance of the family minimizer at a slab end from the anchor 0.000509; r = 0.001465
+2. per slab: s, gradient within the family at the anchor, smallest eigenvalue over 6 points and 4 corners, smallest (V - min_Ce V_s) / |y - y_e|^2 over the same points; m = 1/1024, m/2 = 1/2048 = 0.000488
+   0.650000  gradient +2.63e-05 -1.42e-05  eigenvalue 0.010033  growth 0.030065  V(y_e) - min_Ce V_s +5.6e-09
+   0.650250  gradient -2.63e-05 +1.42e-05  eigenvalue 0.010024  growth 0.018141  V(y_e) - min_Ce V_s +5.6e-09
+   0.666000  gradient +2.60e-05 -1.41e-05  eigenvalue 0.009928  growth 0.028767  V(y_e) - min_Ce V_s +5.4e-09
+   0.666250  gradient -2.61e-05 +1.41e-05  eigenvalue 0.009881  growth 0.022631  V(y_e) - min_Ce V_s +5.4e-09
+   0.682000  gradient +2.58e-05 -1.40e-05  eigenvalue 0.009763  growth 0.023620  V(y_e) - min_Ce V_s +5.3e-09
+   0.682250  gradient -2.58e-05 +1.40e-05  eigenvalue 0.009633  growth 0.030238  V(y_e) - min_Ce V_s +5.3e-09
+   0.698000  gradient +2.54e-05 -1.38e-05  eigenvalue 0.009408  growth 0.010806  V(y_e) - min_Ce V_s +5.2e-09
+   0.698250  gradient -2.55e-05 +1.38e-05  eigenvalue 0.009399  growth 0.013646  V(y_e) - min_Ce V_s +5.2e-09
+   0.714000  gradient +2.51e-05 -1.36e-05  eigenvalue 0.009119  growth 0.016644  V(y_e) - min_Ce V_s +5.1e-09
+   0.714250  gradient -2.51e-05 +1.36e-05  eigenvalue 0.009110  growth 0.024747  V(y_e) - min_Ce V_s +5.1e-09
+   0.730000  gradient +2.46e-05 -1.34e-05  eigenvalue 0.008834  growth 0.024006  V(y_e) - min_Ce V_s +4.9e-09
+   0.730250  gradient -2.46e-05 +1.34e-05  eigenvalue 0.008773  growth 0.014522  V(y_e) - min_Ce V_s +4.9e-09
+   0.746000  gradient +2.40e-05 -1.32e-05  eigenvalue 0.008403  growth 0.027440  V(y_e) - min_Ce V_s +4.8e-09
+   0.746250  gradient -2.40e-05 +1.32e-05  eigenvalue 0.008392  growth 0.018409  V(y_e) - min_Ce V_s +4.8e-09
+   0.762000  gradient +2.33e-05 -1.29e-05  eigenvalue 0.007977  growth 0.025022  V(y_e) - min_Ce V_s +4.7e-09
+   0.762250  gradient -2.33e-05 +1.29e-05  eigenvalue 0.008041  growth 0.022242  V(y_e) - min_Ce V_s +4.7e-09
+   0.778000  gradient +2.24e-05 -1.26e-05  eigenvalue 0.007545  growth 0.024633  V(y_e) - min_Ce V_s +4.6e-09
+   0.778250  gradient -2.24e-05 +1.26e-05  eigenvalue 0.007535  growth 0.027607  V(y_e) - min_Ce V_s +4.6e-09
+   0.778750  gradient +2.24e-05 -1.26e-05  eigenvalue 0.007489  growth 0.018698  V(y_e) - min_Ce V_s +4.6e-09
+   0.779000  gradient -2.24e-05 +1.26e-05  eigenvalue 0.007545  growth 0.026528  V(y_e) - min_Ce V_s +4.6e-09
+   smallest eigenvalue 0.007489, smallest growth ratio 0.010806

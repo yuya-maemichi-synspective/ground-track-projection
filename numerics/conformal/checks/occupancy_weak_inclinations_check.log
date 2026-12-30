@@ -1,0 +1,43 @@
+1. against occupancy_kernel_check.log, part 7: Peirce, M*, M regular
+   PASS  i = 55.0: 0.2137 0.1980 0.2295, recorded 0.2137 0.1980 0.2295
+   PASS  i = 65.0: 0.2214 0.2279 0.2199, recorded 0.2214 0.2279 0.2199
+
+2. dispersion of ln k by inclination; in brackets the excess over Peirce
+   i [deg]   Peirce    M*                 M regular
+        50   0.2094    0.1747 (-16.6 %)   0.1918 ( -8.4 %)
+        51   0.2103    0.1782 (-15.2 %)   0.1974 ( -6.1 %)
+        52   0.2111    0.1823 (-13.7 %)   0.2038 ( -3.5 %)
+        53   0.2120    0.1869 (-11.9 %)   0.2112 ( -0.4 %)
+        54   0.2129    0.1921 ( -9.8 %)   0.2198 ( +3.3 %)
+        55   0.2137    0.1980 ( -7.4 %)   0.2295 ( +7.4 %)
+        56   0.2145    0.2046 ( -4.6 %)   0.2322 ( +8.2 %)
+        57   0.2154    0.2123 ( -1.4 %)   0.2326 ( +8.0 %)
+        58   0.2162    0.2213 ( +2.4 %)   0.2320 ( +7.3 %)   both above Peirce
+        59   0.2170    0.2306 ( +6.3 %)   0.2309 ( +6.4 %)   both above Peirce
+        60   0.2178    0.2328 ( +6.9 %)   0.2294 ( +5.3 %)   both above Peirce
+        61   0.2185    0.2331 ( +6.7 %)   0.2277 ( +4.2 %)   both above Peirce
+        62   0.2193    0.2324 ( +6.0 %)   0.2258 ( +3.0 %)   both above Peirce
+        63   0.2200    0.2312 ( +5.1 %)   0.2239 ( +1.8 %)   both above Peirce
+        64   0.2207    0.2296 ( +4.0 %)   0.2219 ( +0.5 %)   both above Peirce
+        65   0.2214    0.2279 ( +2.9 %)   0.2199 ( -0.7 %)
+        66   0.2220    0.2259 ( +1.8 %)   0.2179 ( -1.9 %)
+        67   0.2227    0.2240 ( +0.6 %)   0.2159 ( -3.0 %)
+        68   0.2233    0.2220 ( -0.6 %)   0.2140 ( -4.2 %)
+        69   0.2239    0.2199 ( -1.8 %)   0.2121 ( -5.2 %)
+        70   0.2244    0.2179 ( -2.9 %)   0.2103 ( -6.3 %)
+
+3. at 60 deg: kernel, quadrature 720 x 2880
+   PASS  Peirce     0.2178 0.2177
+   PASS  M*         0.2328 0.2328
+   PASS  M regular  0.2294 0.2294
+
+4. inclinations at which the value is that of Peirce, 50 to 70 deg
+   PASS  M*         above Peirce between 57.40 and 67.49 deg, below it on the rest of the scan
+   PASS  M regular  above Peirce between 53.11 and 64.44 deg, below it on the rest of the scan
+   PASS  both above Peirce between 57.40 and 64.44 deg
+
+5. effective inclinations of the fleet, deg
+   37.87 38.02 38.05 38.16 41.93 41.99 43.02 44.91 50.28 82.32 82.35 82.57
+   PASS  none of the 12 lies between 53.11 and 67.49 deg, where M* or M regular is above Peirce
+
+PASS

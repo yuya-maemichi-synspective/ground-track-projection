@@ -1,0 +1,5 @@
+phase constant [30.344208 +/- 1.95e-7] used 30.4
+V_s(A_M) at this s [0.1004124603 +/- 3.63e-11] ; entry used: V_REF + MARGIN - 1/256 with V_REF = [0.02709430000 +/- 1e-16] MARGIN = 2^-12
+s=920/1000 slab=0/1000 constants=30.4,1 boxes=2613313 accepted=1236216 unresolved=0 vertices=1434879 narrowest_side=2/256 smallest_value_after_losses=0.003906  returncode=0 table_error<2.2e-16
+runtime_seconds=308.9
+PASS

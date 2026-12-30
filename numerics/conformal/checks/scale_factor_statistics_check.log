@@ -1,0 +1,35 @@
+report.md, section 6.1
+  closed forms, equal-area grid 2000 x 4000
+   Lee conformal tetrahedral          sigma_mu_area 0.202  CV_area 0.295  quantiles 1.00 / 1.09 / 1.77
+   Peirce quincuncial                 sigma_mu_area 0.240  CV_area 0.327  quantiles 1.00 / 1.28 / 2.08
+  closed forms, equal-area grid 4000 x 8000
+   Lee conformal tetrahedral          sigma_mu_area 0.202  CV_area 0.295  quantiles 1.00 / 1.09 / 1.77
+   Peirce quincuncial                 sigma_mu_area 0.240  CV_area 0.327  quantiles 1.00 / 1.28 / 2.08
+  Mercator, by quadrature in z = sin(phi)
+   Mercator, whole sphere             sigma_mu_area 0.421  CV_area inf  quantiles 1.00 / 1.15 / 3.20
+   Mercator, latitudes below 85 deg   sigma_mu_area 0.388  CV_area 0.646  quantiles 1.00 / 1.15 / 3.09
+  PROJ, grid of 0.5 deg
+   August epicycloidal                sigma_mu_area 0.443  CV_area 0.494  quantiles 1.00 / 1.65 / 3.91
+   Lagrange                           sigma_mu_area 0.374  CV_area 0.573  quantiles 1.00 / 1.43 / 3.15
+   Adams world-in-a-square I          sigma_mu_area 0.408  CV_area 0.655  quantiles 1.00 / 1.36 / 3.62
+   Adams world-in-a-square II         sigma_mu_area 0.373  CV_area 0.621  quantiles 1.00 / 1.47 / 3.04
+   Peirce quincuncial, PROJ           sigma_mu_area 0.240  CV_area 0.324  quantiles 1.00 / 1.28 / 2.08
+  PROJ, grid of 0.25 deg
+   August epicycloidal                sigma_mu_area 0.443  CV_area 0.494  quantiles 1.00 / 1.65 / 3.91
+   Lagrange                           sigma_mu_area 0.374  CV_area 0.573  quantiles 1.00 / 1.43 / 3.15
+   Adams world-in-a-square I          sigma_mu_area 0.407  CV_area 0.656  quantiles 1.00 / 1.36 / 3.62
+   Adams world-in-a-square II         sigma_mu_area 0.373  CV_area 0.627  quantiles 1.00 / 1.47 / 3.04
+   Peirce quincuncial, PROJ           sigma_mu_area 0.240  CV_area 0.326  quantiles 1.00 / 1.28 / 2.08
+report.md, section 6.2, pole-centred regular n-gon
+  equal-area grid 2000 x 4000
+   n = 3: sigma_mu_area 0.291  CV_area 0.359  k_p95 / k_p5 2.52
+   n = 4: sigma_mu_area 0.240  CV_area 0.327  k_p95 / k_p5 2.08
+   n = 5: sigma_mu_area 0.421  CV_area 0.424  k_p95 / k_p5 4.02
+   n = 6: sigma_mu_area 0.666  CV_area 0.511  k_p95 / k_p5 8.12
+   n = 8: sigma_mu_area 1.189  CV_area 0.632  k_p95 / k_p5 33.91
+  equal-area grid 4000 x 8000
+   n = 3: sigma_mu_area 0.291  CV_area 0.361  k_p95 / k_p5 2.52
+   n = 4: sigma_mu_area 0.240  CV_area 0.327  k_p95 / k_p5 2.08
+   n = 5: sigma_mu_area 0.421  CV_area 0.424  k_p95 / k_p5 4.02
+   n = 6: sigma_mu_area 0.666  CV_area 0.511  k_p95 / k_p5 8.10
+   n = 8: sigma_mu_area 1.189  CV_area 0.633  k_p95 / k_p5 33.81

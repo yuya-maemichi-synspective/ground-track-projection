@@ -1,0 +1,6 @@
+lower zero: J(9/100) in [-0.041472994990, -0.041472994990], expected sign -: ok
+lower zero: J(10/100) in [+0.086509911305, +0.086509911305], expected sign +: ok
+lower zero: the critical form of Gamma over s in [9/100, 10/100] lies in [-1714.2493, -1222.3037], expected sign -: ok
+upper zero: J(69/100) in [+0.010058755669, +0.010058755670], expected sign +: ok
+upper zero: J(70/100) in [-0.012861347312, -0.012861347310], expected sign -: ok
+upper zero: the critical form of Gamma over s in [69/100, 70/100] lies in [+4.2542, +4.5887], expected sign +: ok

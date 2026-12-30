@@ -1,0 +1,4 @@
+Arb precision 120 phase panels 8192
+F_s(t) - V_s(A_M) lower bound: [-0.00071517627694437102385317535553122960 +/- 3.58e-39]
+F_s(t) - V_s(A_M) upper bound: [-6.0189242876626634676806642152323354e-5 +/- 4.21e-40]
+PASS: fixed competitor is strictly below Mercator.

@@ -1,0 +1,17 @@
+(set-logic QF_NRA)
+; configuration-theory.md, section 6: the premises of gamma_upper_bound.smt2 hold on the upper bracket.
+; h0 = 1 / (p s), h2 = h0 (1 / s^2 - 2), q = 2 p s - 2 s^2 - 4, r = -4 s / p + 8 s^3 / (3 p), with p = pi, 0.69 < s < 0.70.
+(declare-const s Real)
+(declare-const p Real)
+(declare-const h0 Real)
+(declare-const h2 Real)
+(declare-const q Real)
+(declare-const r Real)
+(assert (and (> p (/ 314159 100000)) (< p (/ 314160 100000)) (> s (/ 69 100)) (< s (/ 70 100))))
+(assert (= (* h0 p s) 1))
+(assert (= (* h2 s s) (* h0 (- 1 (* 2 s s)))))
+(assert (= q (- (* 2 p s) (* 2 s s) 4)))
+(assert (= (* 3 p r) (+ (- (* 12 s)) (* 8 s s s))))
+(check-sat-using qfnra-nlsat)
+(assert (not (and (> h0 (/ 45 100)) (< h0 (/ 47 100)) (> h2 0) (< h2 (/ 1 10)) (> q (- 4)) (> r (- 2)))))
+(check-sat-using qfnra-nlsat)

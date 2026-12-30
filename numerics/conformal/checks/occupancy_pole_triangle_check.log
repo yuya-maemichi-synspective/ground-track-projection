@@ -1,0 +1,55 @@
+1. F_s(t) against the general variance; 2. its derivative against central differences, and the reflection
+   s = 0.64, t / beta = -1.40: F = 0.274685353, general variance 0.274685353, F' = +0.022271327, difference quotient +0.022271327
+   s = 0.64, t / beta = -0.45: F = 0.150341692, general variance 0.150341692, F' = -0.396411721, difference quotient -0.396411721
+   s = 0.64, t / beta = +0.00: F = 0.049675023, general variance 0.049675023, F' = -0.170397671, difference quotient -0.170397671
+   s = 0.64, t / beta = +0.45: F = 0.039054911, general variance 0.039054911, F' = +0.099785712, difference quotient +0.099785712
+   s = 0.64, t / beta = +0.90: F = 0.097198388, general variance 0.097198388, F' = +0.161947034, difference quotient +0.161947034
+   s = 0.64, t / beta = +1.40: F = 0.077835654, general variance 0.077835654, F' = -0.022271327, difference quotient -0.022271327
+   s = 0.64: F' at 0.999 and 1.001 of the northern edge -0.196439, -0.295490; the southern edge +0.182900, +0.295490; F'(0) = -0.170397671 against -3 E|T| / 8 = -0.170397671; limits V_s(A_M) + Var T / 4 = 0.074232, V_s(A_M) + Var T = 0.271081, F(9) = 0.074232, F(-9) = 0.271081
+   s = 0.85, t / beta = -1.40: F = 0.676632421, general variance 0.676632421, F' = +0.003923431, difference quotient +0.003923431
+   s = 0.85, t / beta = -0.45: F = 0.325935517, general variance 0.325935517, F' = -0.611182335, difference quotient -0.611182335
+   s = 0.85, t / beta = +0.00: F = 0.065580464, general variance 0.065580464, F' = -0.257547972, difference quotient -0.257547972
+   s = 0.85, t / beta = +0.45: F = 0.051234084, general variance 0.051234084, F' = +0.182100443, difference quotient +0.182100443
+   s = 0.85, t / beta = +0.90: F = 0.203627393, general variance 0.203627393, F' = +0.247092567, difference quotient +0.247092566
+   s = 0.85, t / beta = +1.40: F = 0.206573209, general variance 0.206573209, F' = -0.003923431, difference quotient -0.003923431
+   s = 0.85: F' at 0.999 and 1.001 of the northern edge -0.090847, -0.173152; the southern edge +0.073666, +0.173152; F'(0) = -0.257547972 against -3 E|T| / 8 = -0.257547972; limits V_s(A_M) + Var T / 4 = 0.205925, V_s(A_M) + Var T = 0.675984, F(9) = 0.205925, F(-9) = 0.675984
+   s = 0.98, t / beta = -1.40: F = 1.671159543, general variance 1.671159543, F' = +0.000113685, difference quotient +0.000113685
+   s = 0.98, t / beta = -0.45: F = 0.845819271, general variance 0.845819271, F' = -0.888415555, difference quotient -0.888415555
+   s = 0.98, t / beta = +0.00: F = 0.111742191, general variance 0.111742191, F' = -0.366547432, difference quotient -0.366547432
+   s = 0.98, t / beta = +0.45: F = 0.166238028, general variance 0.166238028, F' = +0.364491337, difference quotient +0.364491337
+   s = 0.98, t / beta = +0.90: F = 0.571725376, general variance 0.571725376, F' = +0.282192074, difference quotient +0.282192074
+   s = 0.98, t / beta = +1.40: F = 0.608865369, general variance 0.608865369, F' = -0.000113685, difference quotient -0.000113685
+   s = 0.98: F' at 0.999 and 1.001 of the northern edge -0.007301, -0.059036; the southern edge -0.007659, +0.059036; F'(0) = -0.366547432 against -3 E|T| / 8 = -0.366547432; limits V_s(A_M) + Var T / 4 = 0.608846, V_s(A_M) + Var T = 1.671141, F(9) = 0.608846, F(-9) = 1.671141
+   largest differences: variance 1.5e-13, derivative 3.6e-10, reflection 2.2e-16
+3. the minimum of the family
+   s = 0.64: t = 0.206612798, latitude 11.7547 deg, inf_Ctri V_s = 0.032148553; Mercator 0.008615, equatorial-pair 0.025793, two-ring nan; V_s(A_M) + s^2/8 = 0.059815
+   s = 0.7: t = 0.232429490, latitude 13.1989 deg, inf_Ctri V_s = 0.030001439; Mercator 0.014003, equatorial-pair 0.025773, two-ring nan; V_s(A_M) + s^2/8 = 0.075253
+   s = 0.76: t = 0.259858886, latitude 14.7240 deg, inf_Ctri V_s = 0.028226346; Mercator 0.022768, equatorial-pair 0.026295, two-ring nan; V_s(A_M) + s^2/8 = 0.094968
+   s = 0.78: t = 0.269506802, latitude 15.2580 deg, inf_Ctri V_s = 0.027721562; Mercator 0.026851, equatorial-pair 0.026609, two-ring 0.041982; V_s(A_M) + s^2/8 = 0.102901
+   s = 0.8: t = 0.279486595, latitude 15.8089 deg, inf_Ctri V_s = 0.027269002; Mercator 0.031752, equatorial-pair 0.027007, two-ring 0.041575; V_s(A_M) + s^2/8 = 0.111752
+   s = 0.85: t = 0.306378178, latitude 17.2858 deg, inf_Ctri V_s = 0.026456322; Mercator 0.049238, equatorial-pair 0.028467, two-ring 0.040054; V_s(A_M) + s^2/8 = 0.139551
+   s = 0.9: t = 0.337629817, latitude 18.9874 deg, inf_Ctri V_s = 0.026523571; Mercator 0.080373, equatorial-pair 0.030950, two-ring 0.038062; V_s(A_M) + s^2/8 = 0.181623
+   s = 0.95: t = 0.377931869, latitude 21.1561 deg, inf_Ctri V_s = 0.029373278; Mercator 0.148140, equatorial-pair 0.038412, two-ring 0.035908; V_s(A_M) + s^2/8 = 0.260952
+   s = 0.98: t = 0.413802554, latitude 23.0601 deg, inf_Ctri V_s = 0.036997482; Mercator 0.254748, equatorial-pair 0.055544, two-ring 0.034668; V_s(A_M) + s^2/8 = 0.374798
+   equal to Mercator at s = 0.78347789, 51.58 deg, value 0.02763887, parallel at 15.35 deg
+   equal to the minimum of the equatorial-pair family at s = 0.80601159, 53.71 deg, value 0.02714469, parallel at 15.98 deg
+   equal to the minimum of the two-ring family at s = 0.97504887, 77.17 deg, value 0.03486600, parallel at 22.68 deg
+   zeros of F' on 400 ordinates in (0, beta)
+   s = 0.62: 2 zeros: latitude 11.29 deg, F = 0.032955; latitude 37.69 deg, F = 0.098420; turning latitude 38.32 deg, V_s(A_M) + Var T / 4 = 0.067758
+   s = 0.64: 2 zeros: latitude 11.75 deg, F = 0.032149; latitude 39.21 deg, F = 0.103779; turning latitude 39.79 deg, V_s(A_M) + Var T / 4 = 0.074232
+   s = 0.7: 2 zeros: latitude 13.20 deg, F = 0.030001; latitude 43.95 deg, F = 0.123902; turning latitude 44.43 deg, V_s(A_M) + Var T / 4 = 0.097645
+   s = 0.78: 2 zeros: latitude 15.26 deg, F = 0.027722; latitude 50.92 deg, F = 0.164455; turning latitude 51.26 deg, V_s(A_M) + Var T / 4 = 0.142631
+   s = 0.85: 2 zeros: latitude 17.29 deg, F = 0.026456; latitude 57.99 deg, F = 0.223558; turning latitude 58.21 deg, V_s(A_M) + Var T / 4 = 0.205925
+   s = 0.9: 2 zeros: latitude 18.99 deg, F = 0.026524; latitude 64.01 deg, F = 0.294581; turning latitude 64.16 deg, V_s(A_M) + Var T / 4 = 0.280377
+   s = 0.95: 2 zeros: latitude 21.16 deg, F = 0.029373; latitude 71.73 deg, F = 0.429029; turning latitude 71.81 deg, V_s(A_M) + Var T / 4 = 0.419112
+   s = 0.98: 2 zeros: latitude 23.06 deg, F = 0.036997; latitude 78.49 deg, F = 0.615069; turning latitude 78.52 deg, V_s(A_M) + Var T / 4 = 0.608846
+4. the Hessian at the minimum: F'' / 3 and the eigenvalues of the block, against the eight eigenvalues by central differences
+   s = 0.64: F''/3 = 0.265743, block entries ww, wt, wl, tt, tl, ll = 0.400724, -0.096889, -0.203502, 0.092698, 0.008577, 0.186006; block eigenvalues 0.027032, 0.111748, 0.540648; leading minors 0.4007, 0.02776, 0.001633; largest difference to the eight 7.0e-07
+   s = 0.78: F''/3 = 0.264586, block entries ww, wt, wl, tt, tl, ll = 0.549003, -0.101204, -0.183882, 0.061317, 0.006158, 0.153731; block eigenvalues 0.027484, 0.099062, 0.637507; leading minors 0.5490, 0.02342, 0.001736; largest difference to the eight 2.3e-06
+   s = 0.85: F''/3 = 0.266272, block entries ww, wt, wl, tt, tl, ll = 0.699158, -0.102798, -0.173829, 0.049153, 0.005901, 0.138498; block eigenvalues 0.027002, 0.096967, 0.762841; leading minors 0.6992, 0.02380, 0.001997; largest difference to the eight 4.7e-06
+   s = 0.95: F''/3 = 0.271226, block entries ww, wt, wl, tt, tl, ll = 1.351282, -0.104095, -0.157781, 0.036447, 0.007360, 0.117140; block eigenvalues 0.027897, 0.097752, 1.379220; leading minors 1.3513, 0.03841, 0.003761; largest difference to the eight 2.9e-05
+   s = 0.99: F''/3 = 0.274427, block entries ww, wt, wl, tt, tl, ll = 3.294406, -0.103604, -0.148782, 0.034748, 0.009082, 0.108037; block eigenvalues 0.031187, 0.101363, 3.304640; leading minors 3.2944, 0.10374, 0.010447; largest difference to the eight 3.5e-04
+5. the two-cap projection bound
+   s = 0.64, both band points on the equator, 2 modes: bound minus Mercator +0.001856, minimum over lam_bc at 114.33 deg
+   s = 0.64, both band points on the equator, 6 modes: bound minus Mercator +0.011129, minimum over lam_bc at 152.94 deg
+   60 random configurations with two cone points in the band and one in each cap: variance minus the bound with six modes at the longitude difference of the configuration between 8.71e-03 and 6.42e-01

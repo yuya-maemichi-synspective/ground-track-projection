@@ -1,0 +1,49 @@
+1. comparisons with the records
+   PASS  samples of 60 s, Peirce: 0.209 0.230, as in opt4_round1.log
+   PASS  samples of 60 s, end point, track mean: 0.170 0.195, as in opt4_round1.log
+   PASS  samples of 60 s, end point, track maximum: 0.185 0.188, as in opt4_round1.log
+   PASS  samples of 60 s, end point, track mean: the value stored in opt4_round1.json, within 1e-9
+   PASS  samples of 60 s, end point, track maximum: the value stored in opt4_round1.json, within 1e-9
+   PASS  sigma_ls, Peirce: 0.2111 0.2336, as in opt4_check.log, part 5
+   PASS  sigma_ls, M*, 32 W: 0.1719 0.2007, as in opt4_check.log, part 5
+   PASS  sigma_ls, oblique Lee at the seven longitudes, as in oblique_lee_start_scan_check.log, part 1
+   PASS  sigma_ls, oblique Lee round the circle, as in oblique_lee_longitude_check.log, part 3
+
+2. ln k on samples of 60 s, fleet mean and maximum | sigma_ls on steps of 10 s, fleet mean and maximum | sigma_ls less the first, mean and maximum
+   Peirce                    0.208862 0.229985 | 0.211135 0.233611 | +0.002273 +0.003626
+   M*, 32 W                  0.172221 0.202915 | 0.171917 0.200730 | -0.000304 -0.002184
+   end point, track mean     0.169881 0.195053 | 0.170057 0.194363 | +0.000176 -0.000690
+   end point, track maximum  0.184897 0.188183 | 0.184949 0.189892 | +0.000052 +0.001709
+   oblique Lee, 40 W         0.172197 0.194507 | 0.172132 0.192663 | -0.000065 -0.001844
+   oblique Lee, 38 W         0.172514 0.190667 | 0.172604 0.190787 | +0.000091 +0.000120
+   oblique Lee, 36 W         0.174839 0.193852 | 0.174552 0.193988 | -0.000287 +0.000136
+   oblique Lee, 35 W         0.175048 0.197470 | 0.175044 0.196280 | -0.000004 -0.001189
+   oblique Lee, 34 W         0.175167 0.195843 | 0.175336 0.196701 | +0.000169 +0.000858
+   oblique Lee, 32 W         0.176319 0.197846 | 0.176231 0.197322 | -0.000089 -0.000524
+   oblique Lee, 30 W         0.176389 0.199908 | 0.176904 0.198481 | +0.000514 -0.001427
+   oblique Lee at all 41 longitudes, largest absolute difference: mean 0.001128, maximum 0.004106
+
+3. ranges of the oblique Lee map, and the place of the other configurations: signed distance from the range, mean and maximum
+   ln k, 60 s, seven longitudes: mean 0.172197 to 0.176389, width 0.004193; maximum 0.190667 to 0.199908, width 0.009241
+      M*, 32 W                  +0.000000 +0.003007
+      end point, track mean     -0.002316 +0.000000
+      end point, track maximum  +0.008507 -0.002484
+   ln k, 60 s, circle: mean 0.171838 to 0.178764, width 0.006927; maximum 0.191919 to 0.206142, width 0.014223
+      M*, 32 W                  +0.000000 +0.000000
+      end point, track mean     -0.001957 +0.000000
+      end point, track maximum  +0.006132 -0.003736
+   sigma_ls, 10 s, seven longitudes: mean 0.172132 to 0.176904, width 0.004772; maximum 0.190787 to 0.198481, width 0.007694
+      M*, 32 W                  -0.000214 +0.002249
+      end point, track mean     -0.002074 +0.000000
+      end point, track maximum  +0.008046 -0.000895
+   sigma_ls, 10 s, circle: mean 0.172132 to 0.178546, width 0.006414; maximum 0.192049 to 0.207506, width 0.015458
+      M*, 32 W                  -0.000214 +0.000000
+      end point, track mean     -0.002074 +0.000000
+      end point, track maximum  +0.006403 -0.002156
+
+4. less the oblique Lee map at 35 W, mean and maximum: ln k on samples of 60 s | sigma_ls on steps of 10 s
+   M*, 32 W                  -0.002827 +0.005445 | -0.003127 +0.004450
+   end point, track mean     -0.005167 -0.002417 | -0.004987 -0.001917
+   end point, track maximum  +0.009849 -0.009287 | +0.009905 -0.006388
+
+PASS

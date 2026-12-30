@@ -1,0 +1,23 @@
+1. sigma_mu_area (kernel) | CV_area, singularity-adapted | CV_area, same with half the nodes | CV_area on plain midpoint grids 360x720, 720x1440, 1440x2880
+   p2 Peirce                                0.2396 | 0.3277 | 0.3277 | 0.3251  0.3263  0.3270
+   p2 Lee (regular tetrahedron)             0.2024 | 0.2951 | 0.2953 | 0.2926  0.2939  0.2947
+   p3 equator, 120 deg apart                0.2860 | 0.5047 | 0.5048 | 0.4891  0.4948  0.4985
+   p4 order 4 at poles, order 2 on equator  0.3726 | 0.6424 | 0.6424 | 0.5039  0.5257  0.5441
+   p6 order 6 at N, 3 at S, 2 on equator    0.3802 | 0.7466 | 0.7466 | 0.5365  0.5626  0.5853
+
+2. stereographic expressions against the closed form: spread of the difference of ln k over 20000 random points
+   p3 equator, 120 deg apart                max - min = 5.04e-13
+   p4 order 4 at poles, order 2 on equator  max - min = 3.48e-13
+   p6 order 6 at N, 3 at S, 2 on equator    max - min = 3.47e-13
+
+3. Mercator under the occupancy measure: std of ln sec(lat), sin(lat) = sin(i) sin(u), u uniform
+   i =    30: 0.0508
+   i =    45: 0.1218
+   i =    65: 0.2933
+   i =    75: 0.4373
+   i =  82.6: 0.6004
+   i =    87: 0.7406
+   i =    89: 0.8331
+   i =  89.9: 0.8953
+   i =    90: 0.9069
+   pi / (2 sqrt 3) = 0.9069

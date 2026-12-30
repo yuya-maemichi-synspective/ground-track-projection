@@ -1,0 +1,32 @@
+numpy 2.5.3, mpmath 1.3.0; radii at multiples of 1/8192, 4096 cells of the angle, degrees (32, 40)
+B_pair at r = 0.7, 0.8, 0.9, 1: 0.005579, 0.051145, 0.208526, 0.650960; smallest r with B_pair > 0: 0.6316
+part A, s = 59/100: upper bound of V_s(A_M) 0.005693707769006; azimuthal bound - V_s(A_M) > 0 on all 16512 cells of (xi_b, xi_c), 1024 panels; smallest lower bound 2.966814e-04, on cell (135, 121)
+part B, 8 intervals of s in [59/100, 61/100], 512 panels:
+  s in [59/100, 237/400], k = 2: 78 boxes, smallest lower bound 9.089392e-06
+  s in [59/100, 237/400], k = 3: 235 boxes, smallest lower bound 6.605038e-06
+  s in [59/100, 237/400], k = 4: 502 boxes, smallest lower bound 9.720278e-06
+  s in [237/400, 119/200], k = 2: 85 boxes, smallest lower bound 1.267259e-05
+  s in [237/400, 119/200], k = 3: 252 boxes, smallest lower bound 1.369908e-05
+  s in [237/400, 119/200], k = 4: 542 boxes, smallest lower bound 5.884760e-06
+  s in [119/200, 239/400], k = 2: 95 boxes, smallest lower bound 9.870372e-06
+  s in [119/200, 239/400], k = 3: 267 boxes, smallest lower bound 1.654120e-05
+  s in [119/200, 239/400], k = 4: 556 boxes, smallest lower bound 2.504843e-07
+  s in [239/400, 3/5], k = 2: 106 boxes, smallest lower bound 5.924040e-06
+  s in [239/400, 3/5], k = 3: 287 boxes, smallest lower bound 3.488124e-06
+  s in [239/400, 3/5], k = 4: 604 boxes, smallest lower bound 7.830434e-06
+  s in [3/5, 241/400], k = 2: 119 boxes, smallest lower bound 9.590856e-06
+  s in [3/5, 241/400], k = 3: 316 boxes, smallest lower bound 4.981539e-06
+  s in [3/5, 241/400], k = 4: 655 boxes, smallest lower bound 3.183927e-07
+  s in [241/400, 121/200], k = 2: 139 boxes, smallest lower bound 3.339026e-07
+  s in [241/400, 121/200], k = 3: 343 boxes, smallest lower bound 8.890139e-06
+  s in [241/400, 121/200], k = 4: 688 boxes, smallest lower bound 2.565635e-06
+  s in [121/200, 243/400], k = 2: 168 boxes, smallest lower bound 3.315835e-06
+  s in [121/200, 243/400], k = 3: 365 boxes, smallest lower bound 2.236946e-06
+  s in [121/200, 243/400], k = 4: 739 boxes, smallest lower bound 3.248632e-06
+  s in [243/400, 61/100], k = 2: 222 boxes, smallest lower bound 1.609608e-06
+  s in [243/400, 61/100], k = 3: 404 boxes, smallest lower bound 4.081871e-06
+  s in [243/400, 61/100], k = 4: 798 boxes, smallest lower bound 1.706846e-06
+part B: 8565 boxes, smallest lower bound 2.504843e-07
+sin 37.58 deg < 61/100 < sin 37.59 deg
+8 s
+PASS

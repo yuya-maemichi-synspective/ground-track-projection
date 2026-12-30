@@ -1,0 +1,4 @@
+s=0.650125, minimum numerical eigenvalue 0.010139544, largest distance of a finite difference from its enclosure 0.00e+00
+s=0.714375, minimum numerical eigenvalue 0.009385034, largest distance of a finite difference from its enclosure 2.17e-11
+s=0.778875, minimum numerical eigenvalue 0.007691811, largest distance of a finite difference from its enclosure 0.00e+00
+PASS (floating-point checks)

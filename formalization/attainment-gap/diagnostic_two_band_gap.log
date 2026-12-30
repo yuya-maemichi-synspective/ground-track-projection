@@ -1,0 +1,8 @@
+Numerical only. Python 3.13.18 NumPy 2.5.3 SciPy 1.18.1
+s=0.65 xi=(+0.975,-0.975) lam_bc=145 order=96 band_gap=+0.0108759211 projection24_gap=-0.0000943065 combined_gap=+0.0108759211
+s=0.65 xi=(+0.975,-0.975) lam_bc=145 order=192 band_gap=+0.0108758039 projection24_gap=-0.0000943065 combined_gap=+0.0108758039
+s=0.70 xi=(+0.947,-0.947) lam_bc=180 order=96 band_gap=+0.0086905682 projection24_gap=-0.0002516669 combined_gap=+0.0086905682
+s=0.70 xi=(+0.947,-0.947) lam_bc=180 order=192 band_gap=+0.0086908145 projection24_gap=-0.0002516669 combined_gap=+0.0086908145
+s=0.70 xi=(+0.790,-0.790) lam_bc=180 order=96 band_gap=+0.0008047507 projection24_gap=+0.0007821969 combined_gap=+0.0008047507
+s=0.70 xi=(+0.790,-0.790) lam_bc=180 order=192 band_gap=+0.0008046889 projection24_gap=+0.0007821969 combined_gap=+0.0008046889
+runtime_seconds=0.016

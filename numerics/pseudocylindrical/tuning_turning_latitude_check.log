@@ -1,0 +1,134 @@
+   PASS  tuning.md is the output of tuning.py, and it has 94 members
+
+1. i_eff = 82.6000 deg; track | highest latitude, deg | steps | both ends beyond i_eff | one end beyond | mean latitude beyond | midpoint on the sphere beyond | smallest distance of a mean latitude and of a midpoint on the sphere from i_eff, deg
+   SSO 97.4 | 82.6399 | 8639 | 45 | 60 | 68 | 75 | 0.00006 0.00335
+   LEO 51.6 | 51.7556 | 8639 | 0 | 0 | 0 | 0 | 30.84559 30.84453
+   LEO 30.0 | 30.1374 | 8639 | 0 | 0 | 0 | 0 | 52.46311 52.46265
+   PASS  every step of every member has a finite positive speed in the three ways, so the filter of tuning.py leaves none out
+
+2. sigma_ls / CV: 97.4 deg | 51.6 deg | 30 deg | mean
+   Kavrayskiy VII
+      differences   | 0.3669 / 0.5317 | 0.1362 / 0.1381 | 0.0538 / 0.0537 | 0.1856 / 0.2412
+      definition    | 0.3669 / 0.5318 | 0.1362 / 0.1381 | 0.0538 / 0.0537 | 0.1856 / 0.2412
+   Kavrayskiy VII, y linear in time
+      differences   | 0.3711 / 0.5383 | 0.1341 / 0.1360 | 0.0533 / 0.0532 | 0.1862 / 0.2425
+      definition    | 0.3713 / 0.5391 | 0.1341 / 0.1360 | 0.0533 / 0.0532 | 0.1862 / 0.2428
+      mean latitude | 0.3729 / 0.5670 | 0.1341 / 0.1360 | 0.0533 / 0.0532 | 0.1868 / 0.2521
+   g_U, y linear in time
+      differences   | 0.3332 / 0.3402 | 0.3790 / 0.3710 | 0.2300 / 0.2207 | 0.3141 / 0.3106
+      definition    | 0.3569 / 0.3447 | 0.3790 / 0.3710 | 0.2300 / 0.2207 | 0.3220 / 0.3121
+      mean latitude | 0.3533 / 0.3838 | 0.3790 / 0.3710 | 0.2300 / 0.2207 | 0.3208 / 0.3252
+   lowest mean sigma_ls: B(p=0.3), y = phi
+      differences   | 0.3576 / 0.5107 | 0.1371 / 0.1392 | 0.0535 / 0.0534 | 0.1827 / 0.2344
+      definition    | 0.3577 / 0.5108 | 0.1371 / 0.1392 | 0.0535 / 0.0534 | 0.1827 / 0.2345
+   lowest SSO sigma_ls: A(a=0.65), y linear in time
+      differences   | 0.2518 / 0.2742 | 0.2956 / 0.2939 | 0.1631 / 0.1594 | 0.2368 / 0.2425
+      definition    | 0.2523 / 0.2760 | 0.2956 / 0.2939 | 0.1631 / 0.1594 | 0.2370 / 0.2431
+      mean latitude | 0.2554 / 0.3298 | 0.2956 / 0.2939 | 0.1631 / 0.1594 | 0.2380 / 0.2610
+   lowest max sigma_ls: A(a=0.50), y = phi
+      differences   | 0.2594 / 0.2871 | 0.2608 / 0.2587 | 0.1361 / 0.1339 | 0.2188 / 0.2265
+      definition    | 0.2594 / 0.2871 | 0.2608 / 0.2587 | 0.1361 / 0.1339 | 0.2188 / 0.2266
+   PASS  by differences the six rows are those of tuning.md
+   largest difference from the values by differences, over the members, the tracks and the two measures: with y = phi, definition 2.1e-04, mean latitude 0.0e+00; with y linear in time, definition 5.5e-02, mean latitude 5.6e-02; on the tracks at 51.6 and 30 deg alone, over all members 5.7e-06
+   PASS  with y = phi, and on the tracks at 51.6 and 30 deg, the three ways agree within 0.0005
+   97.4 deg, the reparameterization alone, sigma_ls by differences with y = phi and with y linear in time: Kavrayskiy VII 0.3669 0.3711; A(0.65) 0.2581 0.2518; g_U 0.4505 0.3332
+   members with sigma_ls at 97.4 deg not above that of A(a=0.50), y = phi: 9; their smallest sigma_ls at 51.6 deg 0.2608, at 30 deg 0.1361
+   PASS  each of them has the tracks at 51.6 and 30 deg above those of Kavrayskiy VII by more than 0.08
+
+3. 97.4 deg: steps | sigma_ls / CV by differences | by the definition
+   g_U, y linear in time
+      all steps                   8639 | 0.3332 / 0.3402 | 0.3569 / 0.3447
+      inside                      8571 | 0.2960 / 0.3325 | 0.3039 / 0.3346
+      more than 0.05 deg inside   8534 | 0.2964 / 0.3331 | 0.2964 / 0.3332
+      more than 0.1 deg inside    8504 | 0.2969 / 0.3336 | 0.2969 / 0.3336
+      more than 0.2 deg inside    8459 | 0.2974 / 0.3339 | 0.2975 / 0.3339
+      more than 0.5 deg inside    8365 | 0.2981 / 0.3339 | 0.2981 / 0.3339
+      more than 1 deg inside      8249 | 0.2988 / 0.3337 | 0.2988 / 0.3337
+      more than 2 deg inside      8073 | 0.2998 / 0.3335 | 0.2998 / 0.3335
+   Kavrayskiy VII, y linear in time
+      all steps                   8639 | 0.3711 / 0.5383 | 0.3713 / 0.5391
+      inside                      8571 | 0.3573 / 0.5185 | 0.3576 / 0.5199
+      more than 0.05 deg inside   8534 | 0.3486 / 0.5040 | 0.3485 / 0.5038
+      more than 0.1 deg inside    8504 | 0.3416 / 0.4924 | 0.3416 / 0.4924
+      more than 0.2 deg inside    8459 | 0.3311 / 0.4748 | 0.3311 / 0.4748
+      more than 0.5 deg inside    8365 | 0.3093 / 0.4378 | 0.3093 / 0.4378
+      more than 1 deg inside      8249 | 0.2834 / 0.3939 | 0.2834 / 0.3938
+      more than 2 deg inside      8073 | 0.2488 / 0.3364 | 0.2487 / 0.3364
+   A(0.65), y linear in time
+      all steps                   8639 | 0.2518 / 0.2742 | 0.2523 / 0.2760
+      inside                      8571 | 0.2521 / 0.2751 | 0.2529 / 0.2771
+      more than 0.05 deg inside   8534 | 0.2505 / 0.2736 | 0.2503 / 0.2734
+      more than 0.1 deg inside    8504 | 0.2496 / 0.2729 | 0.2496 / 0.2728
+      more than 0.2 deg inside    8459 | 0.2487 / 0.2725 | 0.2487 / 0.2725
+      more than 0.5 deg inside    8365 | 0.2476 / 0.2723 | 0.2476 / 0.2723
+      more than 1 deg inside      8249 | 0.2469 / 0.2725 | 0.2469 / 0.2725
+      more than 2 deg inside      8073 | 0.2463 / 0.2728 | 0.2463 / 0.2728
+   g_U, y = phi
+      all steps                   8639 | 0.4505 / 0.3980 | 0.4505 / 0.3980
+      inside                      8571 | 0.4164 / 0.3892 | 0.4163 / 0.3892
+      more than 0.05 deg inside   8534 | 0.3993 / 0.3846 | 0.3992 / 0.3846
+      more than 0.1 deg inside    8504 | 0.3866 / 0.3811 | 0.3866 / 0.3810
+      more than 0.2 deg inside    8459 | 0.3715 / 0.3762 | 0.3715 / 0.3761
+      more than 0.5 deg inside    8365 | 0.3489 / 0.3673 | 0.3489 / 0.3673
+      more than 1 deg inside      8249 | 0.3322 / 0.3590 | 0.3321 / 0.3590
+      more than 2 deg inside      8073 | 0.3190 / 0.3506 | 0.3190 / 0.3506
+   Kavrayskiy VII, y = phi
+      all steps                   8639 | 0.3669 / 0.5317 | 0.3669 / 0.5318
+      inside                      8571 | 0.3523 / 0.5097 | 0.3523 / 0.5098
+      more than 0.05 deg inside   8534 | 0.3441 / 0.4966 | 0.3441 / 0.4967
+      more than 0.1 deg inside    8504 | 0.3374 / 0.4858 | 0.3374 / 0.4859
+      more than 0.2 deg inside    8459 | 0.3270 / 0.4687 | 0.3270 / 0.4687
+      more than 0.5 deg inside    8365 | 0.3054 / 0.4322 | 0.3054 / 0.4322
+      more than 1 deg inside      8249 | 0.2798 / 0.3887 | 0.2798 / 0.3887
+      more than 2 deg inside      8073 | 0.2459 / 0.3325 | 0.2459 / 0.3325
+   A(0.50), y = phi
+      all steps                   8639 | 0.2594 / 0.2871 | 0.2594 / 0.2871
+      inside                      8571 | 0.2561 / 0.2838 | 0.2561 / 0.2839
+      more than 0.05 deg inside   8534 | 0.2542 / 0.2820 | 0.2542 / 0.2821
+      more than 0.1 deg inside    8504 | 0.2528 / 0.2807 | 0.2528 / 0.2807
+      more than 0.2 deg inside    8459 | 0.2507 / 0.2786 | 0.2507 / 0.2786
+      more than 0.5 deg inside    8365 | 0.2467 / 0.2747 | 0.2467 / 0.2747
+      more than 1 deg inside      8249 | 0.2429 / 0.2708 | 0.2429 / 0.2708
+      more than 2 deg inside      8073 | 0.2386 / 0.2663 | 0.2386 / 0.2663
+   PASS  the members of this part are those named
+   PASS  over the steps more than 0.05 deg inside the two evaluations agree within 0.0005: largest difference 0.00021
+
+4. the members named lowest
+   lowest mean sigma_ls: differences B(p=0.3), y = phi; definition B(p=0.3), y = phi; mean latitude B(p=0.3), y = phi
+   lowest SSO sigma_ls: differences A(a=0.65), y linear in time; definition A(a=0.65), y linear in time; mean latitude A(a=0.60), y = phi
+   lowest max sigma_ls: differences A(a=0.50), y = phi; definition A(a=0.50), y = phi; mean latitude A(a=0.50), y = phi
+   PASS  by the definition the three are those of tuning.md
+   lowest SSO sigma_ls and the next, with f' at the mean latitude: 0.2553 A(a=0.60), y = phi, 0.2554 A(a=0.65), y linear in time
+
+5. 97.4 deg: first sample, s after the epoch | way | sigma_ls / CV of Kavrayskiy VII, y linear in time | of A(0.65), y linear in time | of g_U, y linear in time | lowest sigma_ls and its member
+   0 | differences | 0.3711 / 0.5383 | 0.2518 / 0.2742 | 0.3332 / 0.3402 | 0.2518 A(a=0.65), y linear in time
+   0 | definition  | 0.3713 / 0.5391 | 0.2523 / 0.2760 | 0.3569 / 0.3447 | 0.2523 A(a=0.65), y linear in time
+   1 | differences | 0.3713 / 0.5385 | 0.2519 / 0.2743 | 0.3335 / 0.3402 | 0.2519 A(a=0.65), y linear in time
+   1 | definition  | 0.3717 / 0.5404 | 0.2529 / 0.2780 | 0.3573 / 0.3459 | 0.2529 A(a=0.65), y linear in time
+   2 | differences | 0.3714 / 0.5388 | 0.2518 / 0.2742 | 0.3333 / 0.3401 | 0.2518 A(a=0.65), y linear in time
+   2 | definition  | 0.3718 / 0.5408 | 0.2529 / 0.2784 | 0.3572 / 0.3464 | 0.2529 A(a=0.65), y linear in time
+   3 | differences | 0.3713 / 0.5388 | 0.2518 / 0.2741 | 0.3324 / 0.3400 | 0.2518 A(a=0.65), y linear in time
+   3 | definition  | 0.3714 / 0.5393 | 0.2521 / 0.2755 | 0.3566 / 0.3446 | 0.2521 A(a=0.65), y linear in time
+   4 | differences | 0.3713 / 0.5389 | 0.2518 / 0.2742 | 0.3337 / 0.3402 | 0.2518 A(a=0.65), y linear in time
+   4 | definition  | 0.3735 / 0.5551 | 0.2561 / 0.3059 | 0.3574 / 0.3656 | 0.2553 A(a=0.60), y = phi
+   5 | differences | 0.3714 / 0.5390 | 0.2518 / 0.2742 | 0.3331 / 0.3401 | 0.2518 A(a=0.65), y linear in time
+   5 | definition  | 0.3716 / 0.5399 | 0.2524 / 0.2761 | 0.3551 / 0.3446 | 0.2524 A(a=0.65), y linear in time
+   6 | differences | 0.3712 / 0.5387 | 0.2518 / 0.2742 | 0.3335 / 0.3402 | 0.2518 A(a=0.65), y linear in time
+   6 | definition  | 0.3715 / 0.5402 | 0.2527 / 0.2773 | 0.3553 / 0.3454 | 0.2527 A(a=0.65), y linear in time
+   7 | differences | 0.3712 / 0.5387 | 0.2519 / 0.2743 | 0.3344 / 0.3403 | 0.2519 A(a=0.65), y linear in time
+   7 | definition  | 0.3718 / 0.5414 | 0.2532 / 0.2796 | 0.3558 / 0.3467 | 0.2532 A(a=0.65), y linear in time
+   8 | differences | 0.3714 / 0.5388 | 0.2519 / 0.2742 | 0.3336 / 0.3401 | 0.2519 A(a=0.65), y linear in time
+   8 | definition  | 0.3715 / 0.5397 | 0.2524 / 0.2760 | 0.3551 / 0.3443 | 0.2524 A(a=0.65), y linear in time
+   9 | differences | 0.3711 / 0.5385 | 0.2518 / 0.2742 | 0.3344 / 0.3404 | 0.2518 A(a=0.65), y linear in time
+   9 | definition  | 0.3733 / 0.5550 | 0.2561 / 0.3064 | 0.3565 / 0.3658 | 0.2553 A(a=0.60), y = phi
+   PASS  the start at the epoch gives the values of part 2
+   over the ten starts, differences, Kavrayskiy VII, y linear in time: sigma_ls 0.3711 to 0.3714, CV 0.5383 to 0.5390
+   over the ten starts, differences, A(0.65), y linear in time: sigma_ls 0.2518 to 0.2519, CV 0.2741 to 0.2743
+   over the ten starts, differences, g_U, y linear in time: sigma_ls 0.3324 to 0.3344, CV 0.3400 to 0.3404
+   over the ten starts, differences, lowest sigma_ls: 0.2518 to 0.2519; A(a=0.65), y linear in time at 10
+   over the ten starts, definition, Kavrayskiy VII, y linear in time: sigma_ls 0.3713 to 0.3735, CV 0.5391 to 0.5551
+   over the ten starts, definition, A(0.65), y linear in time: sigma_ls 0.2521 to 0.2561, CV 0.2755 to 0.3064
+   over the ten starts, definition, g_U, y linear in time: sigma_ls 0.3551 to 0.3574, CV 0.3443 to 0.3658
+   over the ten starts, definition, lowest sigma_ls: 0.2521 to 0.2553; A(a=0.65), y linear in time at 8, A(a=0.60), y = phi at 2
+
+PASS

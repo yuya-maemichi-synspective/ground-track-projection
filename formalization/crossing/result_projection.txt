@@ -1,0 +1,12 @@
+mpmath 1.3.0, 20 digits, panels as recorded, bisection depth at most 2, 2 processes
+variance of the member of phase 267/500 at s = 53/64: below 0.0409752528 < 411/10000
+variance of the member of phase 267/500 at s = 27/32: below 0.0404727451 < 203/5000
+variance of the member of phase 267/500 at s = 55/64: below 0.0399644635 < 401/10000
+variance of the member of phase 267/500 at s = 7/8: below 0.0394519273 < 99/2500
+variance of the member of phase 267/500 at s = 57/64: below 0.0389367646 < 391/10000
+band, s in [1/4, 53/64]: 976 leaves tile the root box; B - U > 0 on all, 0 bisected (976 boxes used); smallest lower bound 5.932957e-06; 11 s
+band, s in [53/64, 29/32]: 1877 leaves tile the root box; B - U > 0 on all, 0 bisected (1877 boxes used); smallest lower bound 4.217334e-08; 33 s
+south, s in [1/4, 53/64]: 2448 leaves tile the root box; B - U > 0 on all, 0 bisected (2448 boxes used); smallest lower bound 7.551712e-07; 62 s
+south, s in [53/64, 29/32]: 6100 leaves tile the root box; B - U > 0 on all, 0 bisected (6100 boxes used); smallest lower bound 1.146603e-07; 138 s
+11401 leaves; smallest lower bound 4.217334e-08
+PASS

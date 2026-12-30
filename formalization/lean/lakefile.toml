@@ -1,0 +1,16 @@
+name = "groundTrackProjection"
+defaultTargets = ["GroundTrackProjection"]
+# TODO: move the ten files to Lean's module system (`module`, `public import`, `@[expose] public section`) and drop
+# this setting. Without it every import of a Mathlib module prints the warning that Mathlib "is designed for use with
+# the module system". The move changes the headers only; SmtBridge.lean is generated, so the header written by
+# smt_bridge.py changes with it, and check.sh has to be run on the moved files.
+allowNonModules = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "07be4bec1b92c693dec7389c15b7f94a40bb4885"
+
+[[lean_lib]]
+name = "GroundTrackProjection"
+roots = ["PolynomialInequalities", "PowerSums", "AttainmentConstants", "AttainmentTwoCap779", "TilingSignatures", "FourPoints", "DiagonalPolynomial", "ConcaveCount", "Diagonal", "SmtBridge"]

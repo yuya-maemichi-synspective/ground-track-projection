@@ -1,0 +1,9 @@
+two-ring minimum: ring latitude 35.903252 deg, V = 0.0339079475
+N=4  V^(N) at the minimum = 0.03143184, tail = 2.48e-03
+N=8  V^(N) at the minimum = 0.03312210, tail = 7.86e-04
+N=12  V^(N) at the minimum = 0.03352885, tail = 3.79e-04
+N=20  V^(N) at the minimum = 0.03376213, tail = 1.46e-04
+N=40  V^(N) at the minimum = 0.03386963, tail = 3.83e-05
+N=80  V^(N) at the minimum = 0.03389812, tail = 9.82e-06
+Hessian eigenvalues (8 coordinates, one zero for the rotation): [-0.       0.0042   0.0042   0.03259  0.06083  0.12199  0.12199  0.25966]
+gradient max 1.050201592356359e-09

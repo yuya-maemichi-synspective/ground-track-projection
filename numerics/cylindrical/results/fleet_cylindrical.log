@@ -1,0 +1,29 @@
+one-parameter family h^2 = sec^2 + kappa (closed form)
+  kappa     mean     max      SSO mean  mid mean
+    0.00  0.2262  0.5990   0.5948   0.1033
+    1.00  0.1465  0.4897   0.4855   0.0335
+    1.60  0.1174  0.4478   0.4436   0.0086
+    2.00  0.1189  0.4250   0.4207   0.0183
+    3.00  0.1342  0.3794   0.3751   0.0539
+    5.00  0.1607  0.3160   0.3117   0.1104
+    8.00  0.1891  0.2544   0.2500   0.1688
+   12.00  0.2155  0.2247   0.1961   0.2220
+   20.00  0.2497  0.2927   0.1293   0.2899
+   60.00  0.3217  0.4309   0.0041   0.4275
+  min mean: kappa=1.6895  mean=0.1165 max=0.4424 SSO=0.4382 mid=0.0092
+  min max : kappa=10.9605  mean=0.2095 max=0.2126 SSO=0.2082 mid=0.2099
+  grid evaluation vs closed form at the family optimum: max abs diff 5.8e-06
+free h, minimizing the mean: mean=0.0943 max=0.3506 SSO=0.3476 mid=0.0098
+   on SGP4 tracks (24 h):        mean=0.0947 max=0.3492 SSO=0.3453 mid=0.0112
+free h, minimizing the max: mean=0.1720 max=0.1774 SSO=0.1741 mid=0.1713
+   on SGP4 tracks (24 h):        mean=0.1729 max=0.1756 SSO=0.1720 mid=0.1732
+SGP4, family min mean (kappa=1.689): mean=0.1171 max=0.4405 SSO=0.4354 mid=0.0110
+SGP4, family min max (kappa=10.961): mean=0.2105 max=0.2147 SSO=0.2059 mid=0.2120
+SGP4, Mercator (kappa=0.000): mean=0.2246 max=0.5968 SSO=0.5917 mid=0.1022
+one map per inclination group, family h^2 = sec^2 + kappa, kappa minimizing the group mean:
+  SSO group: kappa=57.3958  model mean=0.0024 max=0.0065  SGP4 mean=0.0055 max=0.0060  meridian/parallel scale at the equator 7.64
+  38-50 deg group: kappa=1.6248  model mean=0.0084 max=0.0306  SGP4 mean=0.0100 max=0.0287  meridian/parallel scale at the equator 1.62
+free h (mean): h / sec(phi)  [meridian scale over parallel scale] at 0,10,...,80 deg:
+   1.645 1.630 1.588 1.525 1.457 1.310 1.050 0.645 0.000
+free h (max): h / sec(phi)  [meridian scale over parallel scale] at 0,10,...,80 deg:
+   3.125 3.102 3.044 3.024 3.093 2.478 1.887 1.294 0.000

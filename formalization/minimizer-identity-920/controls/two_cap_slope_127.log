@@ -1,0 +1,10 @@
+a [1.2757759 +/- 7.71e-9] b [5.9895833 +/- 3.34e-8] bound of |f_2''| [10.132812 +/- 5.01e-7] second derivative in a phase [115.49301 +/- 2.20e-6]
+Traceback (most recent call last):
+  File "formalization/minimizer-identity-920/controls/two_cap_slope_127.py", line 71, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "formalization/minimizer-identity-920/controls/two_cap_slope_127.py", line 51, in main
+    assert a < arb(A_UP) and b < 8 and f2 < 17 and c < 120
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit=1

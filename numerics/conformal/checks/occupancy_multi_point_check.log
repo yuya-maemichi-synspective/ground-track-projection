@@ -1,0 +1,40 @@
+1. two-point inequality, 20000 random choices of four numbers, all six pairs, m = 32, 40, sum truncated at n = 300
+   smallest left side over right side 1.5338 over 184691 cases with a positive right side
+2. B_pair on 4001 values of delta
+   r = 0.6: B_pair = 0.000000, minimum at delta/pi = 0.0000; B = 0.005253
+   r = 0.65: B_pair = 0.000346, minimum at delta/pi = 1.0000; B = 0.009132
+   r = 0.7: B_pair = 0.005652, minimum at delta/pi = 1.0000; B = 0.014990
+   r = 0.8: B_pair = 0.051571, minimum at delta/pi = 1.0000; B = 0.034868
+   r = 0.9: B_pair = 0.210039, minimum at delta/pi = 1.0000; B = 0.101813
+   r = 1.0: B_pair = 0.654993, minimum at delta/pi = 0.9073; B = 0.327496
+   smallest r with B_pair > 0: 0.6315; B_pair nondecreasing: True
+3. random generalized configurations, 300 for each k and s
+   s = 0.59, k = 2: zonal part against Var f_k within 4.0e-15; smallest azimuthal part minus its bound 3.500e-02; smallest V - J 3.500e-02; V_s(A_M) = 0.005694
+   s = 0.59, k = 3: zonal part against Var f_k within 2.1e-15; smallest azimuthal part minus its bound 2.343e-02; smallest V - J 2.343e-02; V_s(A_M) = 0.005694
+   s = 0.59, k = 4: zonal part against Var f_k within 2.6e-15; smallest azimuthal part minus its bound 2.731e-02; smallest V - J 2.731e-02; V_s(A_M) = 0.005694
+   s = 0.61, k = 2: zonal part against Var f_k within 4.0e-15; smallest azimuthal part minus its bound 2.693e-02; smallest V - J 2.693e-02; V_s(A_M) = 0.006730
+   s = 0.61, k = 3: zonal part against Var f_k within 2.1e-15; smallest azimuthal part minus its bound 2.240e-02; smallest V - J 2.240e-02; V_s(A_M) = 0.006730
+   s = 0.61, k = 4: zonal part against Var f_k within 3.3e-15; smallest azimuthal part minus its bound 4.034e-02; smallest V - J 4.034e-02; V_s(A_M) = 0.006730
+   s = 0.7, k = 2: zonal part against Var f_k within 4.0e-15; smallest azimuthal part minus its bound 2.641e-02; smallest V - J 2.641e-02; V_s(A_M) = 0.014003
+   s = 0.7, k = 3: zonal part against Var f_k within 2.3e-15; smallest azimuthal part minus its bound 1.913e-02; smallest V - J 1.913e-02; V_s(A_M) = 0.014003
+   s = 0.7, k = 4: zonal part against Var f_k within 4.4e-15; smallest azimuthal part minus its bound 2.896e-02; smallest V - J 2.896e-02; V_s(A_M) = 0.014003
+4. smallest bound over the latitudes minus V_s(A_M) (k = 0: two points, azimuthal bound alone)
+   s = 0.59: k = 0: +5.165e-04 at xi = (-0.054, +0.056); k = 2: +1.727e-03 at xi = (-0.055, +0.055); k = 3: +6.324e-03 at xi = (-0.707, -0.614, +0.397); k = 4: +9.417e-03 at xi = (-0.728, -0.636, +0.636, +0.728)
+   s = 0.6: k = 0: -9.517e-05 at xi = (-0.054, +0.054); k = 2: +1.093e-03 at xi = (-0.054, +0.054); k = 3: +5.611e-03 at xi = (-0.707, -0.616, +0.398); k = 4: +8.652e-03 at xi = (-0.729, -0.639, +0.639, +0.729)
+   s = 0.61: k = 0: -7.428e-04 at xi = (-0.054, +0.053); k = 2: +4.205e-04 at xi = (-0.053, +0.053); k = 3: +4.864e-03 at xi = (-0.707, -0.618, +0.399); k = 4: +7.855e-03 at xi = (-0.728, -0.640, +0.640, +0.728)
+   s = 0.62: k = 0: -1.429e-03 at xi = (-0.052, +0.053); k = 2: -2.908e-04 at xi = (-0.052, +0.052); k = 3: +4.081e-03 at xi = (-0.706, -0.619, +0.398); k = 4: +7.022e-03 at xi = (-0.727, -0.641, +0.641, +0.727)
+   s = 0.625: k = 0: -1.787e-03 at xi = (-0.051, +0.052); k = 2: -6.627e-04 at xi = (-0.052, +0.052); k = 3: +3.674e-03 at xi = (-0.706, -0.619, +0.397); k = 4: +6.592e-03 at xi = (-0.726, -0.642, +0.642, +0.726)
+   s = 0.63: k = 0: -2.157e-03 at xi = (-0.052, +0.051); k = 2: -1.046e-03 at xi = (-0.052, +0.052); k = 3: +3.257e-03 at xi = (-0.705, -0.620, +0.397); k = 4: +6.151e-03 at xi = (-0.726, -0.642, +0.642, +0.726)
+   s = 0.64: k = 0: -2.934e-03 at xi = (-0.051, +0.050); k = 2: -1.849e-03 at xi = (-0.051, +0.051); k = 3: +2.389e-03 at xi = (-0.704, -0.621, +0.396); k = 4: +5.237e-03 at xi = (-0.725, -0.643, +0.643, +0.725)
+   s = 0.65: k = 0: -3.761e-03 at xi = (-0.049, +0.050); k = 2: -2.703e-03 at xi = (-0.050, +0.050); k = 3: +1.473e-03 at xi = (-0.702, -0.621, +0.393); k = 4: +4.275e-03 at xi = (-0.724, -0.643, +0.643, +0.724)
+5. two band points with one longitude difference, 361 values of lam_bc
+   s = 0.61: smallest (bound with one lam_bc) - (bound of 3) -1.561e-17; smallest V - bound 3.138e-02 on 200 random configurations
+   s = 0.62: smallest (bound with one lam_bc) - (bound of 3) -1.561e-17; smallest V - bound 3.077e-02 on 200 random configurations
+   s = 0.61: smallest Var f_2 + bound with one lam_bc minus V_s(A_M) +1.652e-03 at xi = (-0.130, +0.130), lam_bc/pi = 1.000; bound of 3 there minus V_s(A_M) +1.166e-03
+   s = 0.62: smallest Var f_2 + bound with one lam_bc minus V_s(A_M) +9.169e-04 at xi = (-0.128, +0.128), lam_bc/pi = 1.000; bound of 3 there minus V_s(A_M) +4.392e-04
+   s = 0.63: smallest Var f_2 + bound with one lam_bc minus V_s(A_M) +1.390e-04 at xi = (-0.126, +0.126), lam_bc/pi = 1.000; bound of 3 there minus V_s(A_M) -3.312e-04
+   s = 0.64: smallest Var f_2 + bound with one lam_bc minus V_s(A_M) -6.952e-04 at xi = (-0.349, +0.349), lam_bc/pi = 1.000; bound of 3 there minus V_s(A_M) -7.546e-04
+
+real	1m14.250s
+user	1m14.081s
+sys	0m0.115s

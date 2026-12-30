@@ -1,0 +1,323 @@
+1. D'(t) against the central difference (D(t + h) - D(t - h)) / (2 h), h = 1e-4, of the kernel quadrature
+   iota =  5.0, t = 0.0 b: D' = -0.000000000, central difference +0.000000000, difference +1.6e-16
+   iota =  5.0, t = 0.3 b: D' = -0.917944884, central difference -0.917945506, difference -6.2e-07
+   iota =  5.0, t = 0.8 b: D' = -3.460741214, central difference -3.460749718, difference -8.5e-06
+   iota =  5.0, t = 1.2 b: D' = -7.668708339, central difference -7.668711921, difference -3.6e-06
+   iota =  5.0, t = 2.0 b: D' = -5.158031174, central difference -5.158031507, difference -3.3e-07
+   iota = 45.0, t = 0.0 b: D' = -0.000000000, central difference +0.000000000, difference +2.5e-17
+   iota = 45.0, t = 0.3 b: D' = +0.268794665, central difference +0.268794661, difference -3.3e-09
+   iota = 45.0, t = 0.8 b: D' = +0.205081504, central difference +0.205081464, difference -4.0e-08
+   iota = 45.0, t = 1.2 b: D' = -1.212150699, central difference -1.212150728, difference -2.9e-08
+   iota = 45.0, t = 2.0 b: D' = -0.227983322, central difference -0.227983324, difference -1.8e-09
+   iota = 82.6, t = 0.0 b: D' = +0.000000000, central difference +0.000000000, difference -1.7e-16
+   iota = 82.6, t = 0.3 b: D' = +0.638357276, central difference +0.638357275, difference -1.4e-09
+   iota = 82.6, t = 0.8 b: D' = +0.585982006, central difference +0.585982004, difference -1.5e-09
+   iota = 82.6, t = 1.2 b: D' = -0.090012523, central difference -0.090012523, difference -8.5e-10
+   iota = 82.6, t = 2.0 b: D' = -0.001017410, central difference -0.001017410, difference -7.1e-12
+   largest difference 8.5e-06
+
+2. slope at the turning latitude and the coefficients of the two expansions
+   iota =  5.0: b = 0.087377436, D'(b) = -10.0868761055 (zonal 0.0), c_i = 0.7595062488, 8 pi c_i = 19.08847401, 16 c_i = 12.15209998
+   iota = 45.0: b = 0.881373587, D'(b) = -2.8921056128 (zonal 0.0), c_i = 0.1892681907, 8 pi c_i = 4.75682846, 16 c_i = 3.028291051
+   iota = 82.6: b = 2.73850272, D'(b) = -0.501367290432 (zonal 0.0), c_i = 0.02911067679, 8 pi c_i = 0.7316311068, 16 c_i = 0.4657708287
+
+3. outside the band: R_ext(d) = (D'(b + d) - D'(b)) / sqrt(d), and (R_ext - 8 pi c_i) / sqrt(d)
+   iota =  5.0, 8 pi c_i = 19.08847401
+      d = 1e-01: R_ext = 16.44371195, (R_ext - limit) / sqrt(d) = -8.36347
+      d = 1e-02: R_ext = 18.5402872, (R_ext - limit) / sqrt(d) = -5.48187
+      d = 1e-03: R_ext = 18.95417108, (R_ext - limit) / sqrt(d) = -4.24703
+      d = 1e-04: R_ext = 19.05006823, (R_ext - limit) / sqrt(d) = -3.84058
+      d = 1e-05: R_ext = 19.07673797, (R_ext - limit) / sqrt(d) = -3.71126
+      d = 1e-06: R_ext = 19.08480369, (R_ext - limit) / sqrt(d) = -3.67032
+      d = 1e-07: R_ext = 19.08731745, (R_ext - limit) / sqrt(d) = -3.65737
+      d = 1e-08: R_ext = 19.08810868, (R_ext - limit) / sqrt(d) = -3.65327
+      d = 1e-09: R_ext = 19.08835853, (R_ext - limit) / sqrt(d) = -3.65198
+      d = 1e-10: R_ext = 19.0884375, (R_ext - limit) / sqrt(d) = -3.65157
+   iota = 45.0, 8 pi c_i = 4.75682846
+      d = 1e-01: R_ext = 4.224798686, (R_ext - limit) / sqrt(d) = -1.68243
+      d = 1e-02: R_ext = 4.621089754, (R_ext - limit) / sqrt(d) = -1.35739
+      d = 1e-03: R_ext = 4.71785003, (R_ext - limit) / sqrt(d) = -1.23261
+      d = 1e-04: R_ext = 4.744917526, (R_ext - limit) / sqrt(d) = -1.19109
+      d = 1e-05: R_ext = 4.753104032, (R_ext - limit) / sqrt(d) = -1.17777
+      d = 1e-06: R_ext = 4.755654926, (R_ext - limit) / sqrt(d) = -1.17353
+      d = 1e-07: R_ext = 4.75645778, (R_ext - limit) / sqrt(d) = -1.17219
+      d = 1e-08: R_ext = 4.756711283, (R_ext - limit) / sqrt(d) = -1.17177
+      d = 1e-09: R_ext = 4.75679141, (R_ext - limit) / sqrt(d) = -1.17163
+      d = 1e-10: R_ext = 4.756816744, (R_ext - limit) / sqrt(d) = -1.17159
+   iota = 82.6, 8 pi c_i = 0.7316311068
+      d = 1e-01: R_ext = 0.6871518395, (R_ext - limit) / sqrt(d) = -0.140656
+      d = 1e-02: R_ext = 0.7247095405, (R_ext - limit) / sqrt(d) = -0.0692157
+      d = 1e-03: R_ext = 0.7302149921, (R_ext - limit) / sqrt(d) = -0.0447815
+      d = 1e-04: R_ext = 0.7312616091, (R_ext - limit) / sqrt(d) = -0.0369498
+      d = 1e-05: R_ext = 0.7315221176, (R_ext - limit) / sqrt(d) = -0.0344654
+      d = 1e-06: R_ext = 0.7315974277, (R_ext - limit) / sqrt(d) = -0.0336791
+      d = 1e-07: R_ext = 0.7316205352, (R_ext - limit) / sqrt(d) = -0.0334304
+      d = 1e-08: R_ext = 0.7316277717, (R_ext - limit) / sqrt(d) = -0.0333517
+      d = 1e-09: R_ext = 0.7316300529, (R_ext - limit) / sqrt(d) = -0.0333269
+      d = 1e-10: R_ext = 0.7316307736, (R_ext - limit) / sqrt(d) = -0.033319
+
+4. inside the band: R_int(d) = (D'(b - d) - D'(b)) / sqrt(d); ratio = R_int(d) / ln(1/d); slope = (R_int(d / 10) - R_int(d)) / ln 10
+   iota =  5.0, 16 c_i = 12.15209998
+      d = 1e-01: R_int = 33.250456, ratio = 14.44049, slope = 10.0814608, R_int - 16 c_i ln(1/d) = 5.2692117
+      d = 1e-02: R_int = 56.4638772, ratio = 12.260975, slope = 11.8361519, R_int - 16 c_i ln(1/d) = 0.50138869
+      d = 1e-03: R_int = 83.717624, ratio = 12.119367, slope = 12.087217, R_int - 16 c_i ln(1/d) = -0.22610874
+      d = 1e-04: R_int = 111.54947, ratio = 12.11133, slope = 12.1371334, R_int - 16 c_i ln(1/d) = -0.37550743
+      d = 1e-05: R_int = 139.496252, ratio = 12.11649, slope = 12.1481507, R_int - 16 c_i ln(1/d) = -0.40996936
+      d = 1e-06: R_int = 167.468403, ratio = 12.121767, slope = 12.1509528, R_int - 16 c_i ln(1/d) = -0.41906286
+      d = 1e-07: R_int = 195.447005, ratio = 12.125937, slope = 12.1517497, R_int - 16 c_i ln(1/d) = -0.42170436
+      d = 1e-08: R_int = 223.427443, ratio = 12.129163, slope = 12.1519907, R_int - 16 c_i ln(1/d) = -0.42251086
+      d = 1e-09: R_int = 251.408436, ratio = 12.1317, slope = 12.1520656, R_int - 16 c_i ln(1/d) = -0.42276248
+      d = 1e-10: R_int = 279.389601, ratio = 12.133736, slope = -, R_int - 16 c_i ln(1/d) = -0.42284165
+   iota = 45.0, 16 c_i = 3.028291051
+      d = 1e-01: R_int = 8.91792926, ratio = 3.8730075, slope = 2.8526754, R_int - 16 c_i ln(1/d) = 1.9450314
+      d = 1e-02: R_int = 15.4864571, ratio = 3.3628414, slope = 2.97728374, R_int - 16 c_i ln(1/d) = 1.5406614
+      d = 1e-03: R_int = 22.3419063, ratio = 3.2343222, slope = 3.01459569, R_int - 16 c_i ln(1/d) = 1.4232128
+      d = 1e-04: R_int = 29.2832693, ratio = 3.1793906, slope = 3.02443184, R_int - 16 c_i ln(1/d) = 1.391678
+      d = 1e-05: R_int = 36.247281, ratio = 3.1483988, slope = 3.02714166, R_int - 16 c_i ln(1/d) = 1.3827918
+      d = 1e-06: R_int = 43.2175323, ratio = 3.1281893, slope = 3.0279371, R_int - 16 c_i ln(1/d) = 1.3801453
+      d = 1e-07: R_int = 50.1896151, ratio = 3.1138676, slope = 3.02818032, R_int - 16 c_i ln(1/d) = 1.3793303
+      d = 1e-08: R_int = 57.162258, ratio = 3.1031567, slope = 3.02825618, R_int - 16 c_i ln(1/d) = 1.3790753
+      d = 1e-09: R_int = 64.1350755, ratio = 3.0948344, slope = 3.02828004, R_int - 16 c_i ln(1/d) = 1.378995
+      d = 1e-10: R_int = 71.107948, ratio = 3.0881789, slope = -, R_int - 16 c_i ln(1/d) = 1.3789697
+   iota = 82.6, 16 c_i = 0.4657708287
+      d = 1e-01: R_int = 2.10130647, ratio = 0.91258581, slope = 0.436111795, R_int - 16 c_i ln(1/d) = 1.0288295
+      d = 1e-02: R_int = 3.10549099, ratio = 0.6743488, slope = 0.460181135, R_int - 16 c_i ln(1/d) = 0.96053706
+      d = 1e-03: R_int = 4.16509721, ratio = 0.60295958, slope = 0.464792676, R_int - 16 c_i ln(1/d) = 0.94766631
+      d = 1e-04: R_int = 5.2353219, ratio = 0.56841785, slope = 0.465584594, R_int - 16 c_i ln(1/d) = 0.94541403
+      d = 1e-05: R_int = 6.30737004, ratio = 0.5478512, slope = 0.465728731, R_int - 16 c_i ln(1/d) = 0.94498521
+      d = 1e-06: R_int = 7.37975008, ratio = 0.53416412, slope = 0.465759646, R_int - 16 c_i ln(1/d) = 0.94488828
+      d = 1e-07: R_int = 8.45220129, ratio = 0.52439205, slope = 0.46576755, R_int - 16 c_i ln(1/d) = 0.94486253
+      d = 1e-08: R_int = 9.52467071, ratio = 0.51706399, slope = 0.465769822, R_int - 16 c_i ln(1/d) = 0.94485498
+      d = 1e-09: R_int = 10.5971454, ratio = 0.51136464, slope = 0.465770514, R_int - 16 c_i ln(1/d) = 0.94485266
+      d = 1e-10: R_int = 11.6696216, ratio = 0.50680523, slope = -, R_int - 16 c_i ln(1/d) = 0.94485194
+
+5. equatorial curvature kappa = -2 + 4 h0 (2 ln(4 s) - M), the second derivative of D at t = 0
+   iota =  5.0000: kappa = -33.5725525821 = zonal 1.215879151 + azimuthal -34.78843173; regularized azimuthal integral differs by 0.0;
+      D'(t)/t - kappa at t = 1e-2, 1e-3, 1e-4: -0.201, -0.002, -2.0e-5; second difference of the kernel, h = 4e-3, 2e-3, minus kappa: -1.6e-02, -4.0e-03
+   iota = 15.0000: kappa = -2.39741038678 = zonal 1.261494436 + azimuthal -3.658904823; regularized azimuthal integral differs by 7.9e-31;
+      D'(t)/t - kappa at t = 1e-2, 1e-3, 1e-4: -0.00502, -5.01e-5, -5.01e-7; second difference of the kernel, h = 4e-3, 2e-3, minus kappa: -4.0e-04, -1.0e-04
+   iota = 21.7936: kappa = -3.06720531231e-16 = zonal 1.287606748 + azimuthal -1.287606748; regularized azimuthal integral differs by -2.0e-30;
+      D'(t)/t - kappa at t = 1e-2, 1e-3, 1e-4: -0.00138, -1.38e-5, -1.38e-7; second difference of the kernel, h = 4e-3, 2e-3, minus kappa: -1.1e-04, -2.8e-05
+   iota = 30.0000: kappa = 0.844725386273 = zonal 1.314555784 + azimuthal -0.4698303976; regularized azimuthal integral differs by -9.9e-31;
+      D'(t)/t - kappa at t = 1e-2, 1e-3, 1e-4: -0.000449, -4.49e-6, -4.49e-8; second difference of the kernel, h = 4e-3, 2e-3, minus kappa: -3.6e-05, -9.0e-06
+   iota = 45.0000: kappa = 1.09686840079 = zonal 1.352558104 + azimuthal -0.2556897031; regularized azimuthal integral differs by -4.9e-31;
+      D'(t)/t - kappa at t = 1e-2, 1e-3, 1e-4: -0.000111, -1.11e-6, -1.11e-8; second difference of the kernel, h = 4e-3, 2e-3, minus kappa: -8.9e-06, -2.2e-06
+   iota = 60.0000: kappa = 1.03143610168 = zonal 1.378100532 + azimuthal -0.3466644308; regularized azimuthal integral differs by -4.9e-31;
+      D'(t)/t - kappa at t = 1e-2, 1e-3, 1e-4: -4.69e-5, -4.69e-7, -4.69e-9; second difference of the kernel, h = 4e-3, 2e-3, minus kappa: -3.8e-06, -9.4e-07
+   iota = 82.6000: kappa = 0.934810238108 = zonal 1.396468389 + azimuthal -0.4616581512; regularized azimuthal integral differs by -9.9e-32;
+      D'(t)/t - kappa at t = 1e-2, 1e-3, 1e-4: -2.65e-5, -2.65e-7, -2.65e-9; second difference of the kernel, h = 4e-3, 2e-3, minus kappa: -2.1e-06, -5.3e-07
+
+6. fourth derivative gamma = -24 h0^2 - 4 h0 + 4 h2 (2 ln(4 s) - M - 4) of D at t = 0
+   iota =  5.0000: gamma = -12003.8798468 = zonal -436.3919096 + azimuthal -11567.48794;
+      cutoff form of the azimuthal part minus closed form at eps = 1e-2, 1e-3, 1e-4: -18.8, -0.187, -0.00187;
+      6 (D'(t)/t - kappa) / t^2 - gamma at t = 1e-2, 1e-3, 1e-4: -85.7, -0.85, -0.0085; fourth difference of the kernel, h = 2e-2, 1e-2, minus gamma: -1.3e+03, -2.9e+02
+   iota = 15.0000: gamma = -300.75529711 = zonal -50.76800716 + azimuthal -249.9872899;
+      cutoff form of the azimuthal part minus closed form at eps = 1e-2, 1e-3, 1e-4: -0.0707, -0.000706, -7.06e-6;
+      6 (D'(t)/t - kappa) / t^2 - gamma at t = 1e-2, 1e-3, 1e-4: -0.241, -0.00241, -2.41e-5; fourth difference of the kernel, h = 2e-2, 1e-2, minus gamma: -3.3e+00, -8.1e-01
+   iota = 21.7936: gamma = -82.647834695 = zonal -24.81490118 + azimuthal -57.83293352;
+      cutoff form of the azimuthal part minus closed form at eps = 1e-2, 1e-3, 1e-4: -0.00985, -9.85e-5, -9.85e-7;
+      6 (D'(t)/t - kappa) / t^2 - gamma at t = 1e-2, 1e-3, 1e-4: -0.0303, -0.000303, -3.03e-6; fourth difference of the kernel, h = 2e-2, 1e-2, minus gamma: -4.1e-01, -1.0e-01
+   iota = 30.0000: gamma = -26.9556946624 = zonal -13.64420115 + azimuthal -13.31149351;
+      cutoff form of the azimuthal part minus closed form at eps = 1e-2, 1e-3, 1e-4: -0.0017, -1.7e-5, -1.7e-7;
+      6 (D'(t)/t - kappa) / t^2 - gamma at t = 1e-2, 1e-3, 1e-4: -0.00467, -4.67e-5, -4.67e-7; fourth difference of the kernel, h = 2e-2, 1e-2, minus gamma: -6.2e-02, -1.6e-02
+   iota = 45.0000: gamma = -6.66404944715 = zonal -6.664049447 + azimuthal -1.364027371e-30;
+      cutoff form of the azimuthal part minus closed form at eps = 1e-2, 1e-3, 1e-4: -0.00018, -1.8e-6, -1.8e-8;
+      6 (D'(t)/t - kappa) / t^2 - gamma at t = 1e-2, 1e-3, 1e-4: -0.0003, -3.0e-6, -3.0e-8; fourth difference of the kernel, h = 2e-2, 1e-2, minus gamma: -4.0e-03, -1.0e-03
+   iota = 60.0000: gamma = -2.81288463136 = zonal -4.297888619 + azimuthal 1.485003988;
+      cutoff form of the azimuthal part minus closed form at eps = 1e-2, 1e-3, 1e-4: -6.53e-5, -6.53e-7, -6.53e-9;
+      6 (D'(t)/t - kappa) / t^2 - gamma at t = 1e-2, 1e-3, 1e-4: 2.56e-6, 2.56e-8, 2.56e-10; fourth difference of the kernel, h = 2e-2, 1e-2, minus gamma: +3.4e-05, +8.5e-06
+   iota = 82.6000: gamma = -1.59286277007 = zonal -3.163308803 + azimuthal 1.570446033;
+      cutoff form of the azimuthal part minus closed form at eps = 1e-2, 1e-3, 1e-4: -5.32e-5, -5.32e-7, -5.32e-9;
+      6 (D'(t)/t - kappa) / t^2 - gamma at t = 1e-2, 1e-3, 1e-4: 3.2e-5, 3.2e-7, 3.2e-9; fourth difference of the kernel, h = 2e-2, 1e-2, minus gamma: +4.3e-04, +1.1e-04
+
+7. critical inclination: psi(s) = 2 ln(4 s) - M(s) - pi s / 2 = 0
+   s_* = 0.371264601006294
+   iota_* [deg] = 21.7936296581023
+   beta_* = 0.389889080309198
+   h0 = 0.857366647186475
+   h2 = 4.50539725475598
+   kappa(iota_*) = -1.97215226305253e-31
+   zonal part of gamma = -24.8149011796433
+   azimuthal part of gamma = -57.8329335154034
+   gamma(iota_*) = -82.6478346950467
+   -24 h0^2 - 4 h0 + (2 pi s - 16) h2 = -82.6478346950467
+   kappa'(iota_*) [per rad] = 10.5755161818528
+   kappa' by central difference, 1e-6 deg = 10.5755161818529
+   C = sqrt(-6 kappa' / gamma) = 0.876214977128395
+   C sqrt(180 / pi) [deg per sqrt(deg)] = 6.63241951522141
+   psi on s = 0.005 ... 1: sign changes 1; largest second difference -4.67e-5 (negative = concave); psi(0.5) = 0.33172288, psi(1) = 0.72869596
+   gamma at iota = 1 ... 89 deg: negative at 89 of 89 integer degrees; largest value -1.54074 at 89 deg
+
+8. stationary points next to the critical inclination; latitude phi = asin(tanh t) in degrees
+   iota = iota_* -1.0 deg: kappa = -0.200646; D'(t) at t = 0.1 beta ... 0.9 beta all negative: True
+   iota = iota_* -0.1 deg: kappa = -0.0186097; D'(t) at t = 0.1 beta ... 0.9 beta all negative: True
+   iota = iota_* + 1 deg: t = 0.1174458778, residual 2.0e-30; phi = 6.71373645, leading order 6.63241952, ratio 1.0122605; second derivative at t -0.35740468, -2 kappa = -0.34067717, ratio 1.0491007
+   iota = iota_* + 0.3 deg: t = 0.0636802123, residual 3.7e-32; phi = 3.64614395, leading order 3.63272578, ratio 1.0036937; second derivative at t -0.10966796, -2 kappa = -0.10807627, ratio 1.0147275
+   iota = iota_* + 0.1 deg: t = 0.03665908745, residual 0.0; phi = 2.0999407, leading order 2.09735521, ratio 1.0012327; second derivative at t -0.036794985, -2 kappa = -0.036615248, ratio 1.0049088
+   iota = iota_* + 0.03 deg: t = 0.02005856015, residual 3.1e-33; phi = 1.14919378, leading order 1.14876876, ratio 1.00037; second derivative at t -0.011063785, -2 kappa = -0.011047516, ratio 1.0014726
+   iota = iota_* + 0.01 deg: t = 0.0115774422, residual 7.8e-23; phi = 0.663323757, leading order 0.663241952, ratio 1.0001233; second derivative at t -0.0036903431, -2 kappa = -0.0036885326, ratio 1.0004909
+   iota = iota_* + 0.001 deg: t = 0.003660628722, residual 2.4e-24; phi = 0.209738108, leading order 0.209735521, ratio 1.0000123; second derivative at t -0.00036914307, -2 kappa = -0.00036912495, ratio 1.0000491
+
+9. near-polar orbits: slope / c_i at t = beta - a / beta^2; limits: zonal 16 sqrt(a), azimuthal -4 sqrt(2) pi = -17.7715317526
+   beta = 3 (iota = 84.29952913): largest difference between dprime_scaled and dprime / c_i at delta = 0, 0.01, 0.2: 4.5e-15
+   beta = 3.0:
+      a = 0.0: zonal / (16 sqrt a) = -, azimuthal - limit = 0.4272, total = -17.3443
+      a = 0.5: zonal / (16 sqrt a) = 0.788501, azimuthal - limit = 11.451, total = 2.60059
+      a = 1.2337: zonal / (16 sqrt a) = 0.793559, azimuthal - limit = 12.971, total = 9.30173
+      a = 2.0: zonal / (16 sqrt a) = 0.798881, azimuthal - limit = 13.337, total = 13.6421
+      a = 4.0: zonal / (16 sqrt a) = 0.812241, azimuthal - limit = 12.868, total = 21.088
+   beta = 5.0:
+      a = 0.0: zonal / (16 sqrt a) = -, azimuthal - limit = 0.059602, total = -17.7119
+      a = 0.5: zonal / (16 sqrt a) = 0.867375, azimuthal - limit = 8.8368, total = 0.878527
+      a = 1.2337: zonal / (16 sqrt a) = 0.874334, azimuthal - limit = 10.8, total = 8.56648
+      a = 2.0: zonal / (16 sqrt a) = 0.881756, azimuthal - limit = 11.723, total = 13.9036
+      a = 4.0: zonal / (16 sqrt a) = 0.901876, azimuthal - limit = 12.628, total = 23.7161
+   beta = 10.0:
+      a = 0.0: zonal / (16 sqrt a) = -, azimuthal - limit = 0.0004034, total = -17.7711
+      a = 0.5: zonal / (16 sqrt a) = 0.93252, azimuthal - limit = 5.9216, total = -1.2997
+      a = 1.2337: zonal / (16 sqrt a) = 0.935219, azimuthal - limit = 7.725, total = 6.57373
+      a = 2.0: zonal / (16 sqrt a) = 0.938055, azimuthal - limit = 8.7752, total = 12.2294
+      a = 4.0: zonal / (16 sqrt a) = 0.945536, azimuthal - limit = 10.294, total = 22.7799
+   beta = 20.0:
+      a = 0.0: zonal / (16 sqrt a) = -, azimuthal - limit = 1.8315e-8, total = -17.7715
+      a = 0.5: zonal / (16 sqrt a) = 0.965884, azimuthal - limit = 3.739, total = -3.10478
+      a = 1.2337: zonal / (16 sqrt a) = 0.966679, azimuthal - limit = 5.0754, total = 4.48324
+      a = 2.0: zonal / (16 sqrt a) = 0.96751, azimuthal - limit = 5.9212, total = 10.0419
+      a = 4.0: zonal / (16 sqrt a) = 0.969687, azimuthal - limit = 7.2829, total = 20.5413
+   beta = 50.0:
+      a = 0.0: zonal / (16 sqrt a) = -, azimuthal - limit = 4.5354e-15, total = -17.7715
+      a = 0.5: zonal / (16 sqrt a) = 0.986232, azimuthal - limit = 1.9095, total = -4.70414
+      a = 1.2337: zonal / (16 sqrt a) = 0.986371, azimuthal - limit = 2.6787, total = 2.43653
+      a = 2.0: zonal / (16 sqrt a) = 0.986516, azimuthal - limit = 3.1925, total = 7.74329
+      a = 4.0: zonal / (16 sqrt a) = 0.986894, azimuthal - limit = 4.0729, total = 17.882
+   beta = 100.0:
+      a = 0.0: zonal / (16 sqrt a) = -, azimuthal - limit = 4.5354e-15, total = -17.7715
+      a = 0.5: zonal / (16 sqrt a) = 0.993093, azimuthal - limit = 1.1115, total = -5.42448
+      a = 1.2337: zonal / (16 sqrt a) = 0.993129, azimuthal - limit = 1.5855, total = 1.46337
+      a = 2.0: zonal / (16 sqrt a) = 0.993166, azimuthal - limit = 1.9095, total = 6.6107
+      a = 4.0: zonal / (16 sqrt a) = 0.993263, azimuthal - limit = 2.4788, total = 16.4917
+   beta = 1000.0:
+      a = 0.0: zonal / (16 sqrt a) = -, azimuthal - limit = 4.5354e-15, total = -17.7715
+      a = 0.5: zonal / (16 sqrt a) = 0.999307, azimuthal - limit = 0.16325, total = -6.30241
+      a = 1.2337: zonal / (16 sqrt a) = 0.999307, azimuthal - limit = 0.24038, total = 0.228071
+      a = 2.0: zonal / (16 sqrt a) = 0.999308, azimuthal - limit = 0.29513, total = 5.13535
+      a = 4.0: zonal / (16 sqrt a) = 0.999309, azimuthal - limit = 0.39519, total = 14.6015
+   beta = 10000.0:
+      a = 0.0: zonal / (16 sqrt a) = -, azimuthal - limit = 4.5354e-15, total = -17.7715
+      a = 0.5: zonal / (16 sqrt a) = 0.999931, azimuthal - limit = 0.021535, total = -6.43707
+      a = 1.2337: zonal / (16 sqrt a) = 0.999931, azimuthal - limit = 0.032222, total = 0.0309902
+      a = 2.0: zonal / (16 sqrt a) = 0.999931, azimuthal - limit = 0.039933, total = 4.89425
+      a = 4.0: zonal / (16 sqrt a) = 0.999931, azimuthal - limit = 0.054256, total = 14.2805
+   stationary point next to the turning latitude: a = beta^2 (beta - t); gap = iota - phi in degrees; pi^2 / 8 = 1.23370055014
+   beta = 3.0: a = 0.328174168712, residual -1.6e-30, pi^2/8 - a = 0.905526, times beta / ln(beta) = 2.47274; derivative of the scaled slope in t there -159.7; gap = 0.211328 deg = 0.270892 of pi^2 cos(iota) / (8 beta^2); 90 deg - iota = 5.70047 deg
+   beta = 5.0: a = 0.441065360114, residual 0.0, pi^2/8 - a = 0.792635, times beta / ln(beta) = 2.46246; derivative of the scaled slope in t there -388.0; gap = 0.0137423 deg = 0.360686 of pi^2 cos(iota) / (8 beta^2); 90 deg - iota = 0.7721 deg
+   beta = 10.0: a = 0.595811163848, residual 2.3e-25, pi^2/8 - a = 0.637889, times beta / ln(beta) = 2.77032; derivative of the scaled slope in t there -1292.0; gap = 3.10893e-5 deg = 0.484388 of pi^2 cos(iota) / (8 beta^2); 90 deg - iota = 0.00520245 deg
+   beta = 20.0: a = 0.757769461454, residual -1.6e-30, pi^2/8 - a = 0.475931, times beta / ln(beta) = 3.17739; derivative of the scaled slope in t there -4331.0; gap = 4.4787e-10 deg = 0.614807 of pi^2 cos(iota) / (8 beta^2); 90 deg - iota = 2.36191e-7 deg
+   beta = 50.0: a = 0.945368148554, residual 3.0e-27, pi^2/8 - a = 0.288332, times beta / ln(beta) = 3.68521; derivative of the scaled slope in t there -2.268e+4; gap = 8.35933e-24 deg = 0.766431 of pi^2 cos(iota) / (8 beta^2); 90 deg - iota = 2.21018e-20 deg
+   beta = 100.0: a = 1.05001307372, residual 6.0e-28, pi^2/8 - a = 0.183687, times beta / ln(beta) = 3.98872; derivative of the scaled slope in t there -8.307e+4; gap = 4.47633e-46 deg = 0.851153 of pi^2 cos(iota) / (8 beta^2); 90 deg - iota = 4.26289e-42 deg
+   beta = 1000.0: a = 1.20257374747, residual -3.2e-30, pi^2/8 - a = 0.0311268, times beta / ln(beta) = 4.50607; derivative of the scaled slope in t there -7.374e+6; gap = 6.99492e-439 deg = 0.97477 of pi^2 cos(iota) / (8 beta^2); 90 deg - iota = 5.81662e-433 deg
+   beta = 10000.0: a = 1.22940823574, residual 1.5e-28, pi^2/8 - a = 0.00429231, times beta / ln(beta) = 4.66032; derivative of the scaled slope in t there -7.226e+8; gap = 1.59967e-4349 deg = 0.996521 of pi^2 cos(iota) / (8 beta^2); 90 deg - iota = 1.30117e-4341 deg
+
+10. sign changes of D' on t = k beta / 60, k = 1 ... 60
+   iota =   2.0: sign at k = 1: -, at k = 60: -; sign changes: 0 (none)
+   iota =   5.0: sign at k = 1: -, at k = 60: -; sign changes: 0 (none)
+   iota =  10.0: sign at k = 1: -, at k = 60: -; sign changes: 0 (none)
+   iota =  15.0: sign at k = 1: -, at k = 60: -; sign changes: 0 (none)
+   iota =  20.0: sign at k = 1: -, at k = 60: -; sign changes: 0 (none)
+   iota =  21.0: sign at k = 1: -, at k = 60: -; sign changes: 0 (none)
+   iota =  21.7: sign at k = 1: -, at k = 60: -; sign changes: 0 (none)
+   iota =  21.9: sign at k = 1: +, at k = 60: -; sign changes: 1 (between t / beta = 0.0833 and 0.1000)
+   iota =  22.0: sign at k = 1: +, at k = 60: -; sign changes: 1 (between t / beta = 0.1333 and 0.1500)
+   iota =  23.0: sign at k = 1: +, at k = 60: -; sign changes: 1 (between t / beta = 0.3000 and 0.3167)
+   iota =  25.0: sign at k = 1: +, at k = 60: -; sign changes: 1 (between t / beta = 0.4667 and 0.4833)
+   iota =  30.0: sign at k = 1: +, at k = 60: -; sign changes: 1 (between t / beta = 0.6667 and 0.6833)
+   iota =  40.0: sign at k = 1: +, at k = 60: -; sign changes: 1 (between t / beta = 0.8167 and 0.8333)
+   iota =  50.0: sign at k = 1: +, at k = 60: -; sign changes: 1 (between t / beta = 0.8833 and 0.9000)
+   iota =  60.0: sign at k = 1: +, at k = 60: -; sign changes: 1 (between t / beta = 0.9333 and 0.9500)
+   iota =  70.0: sign at k = 1: +, at k = 60: -; sign changes: 1 (between t / beta = 0.9500 and 0.9667)
+   iota =  80.0: sign at k = 1: +, at k = 60: -; sign changes: 1 (between t / beta = 0.9667 and 0.9833)
+   iota =  85.0: sign at k = 1: +, at k = 60: -; sign changes: 1 (between t / beta = 0.9833 and 1.0000)
+   iota =  88.0: sign at k = 1: +, at k = 60: -; sign changes: 1 (between t / beta = 0.9833 and 1.0000)
+   iota =  89.0: sign at k = 1: +, at k = 60: -; sign changes: 1 (between t / beta = 0.9833 and 1.0000)
+   iota =  89.9: sign at k = 1: +, at k = 60: -; sign changes: 1 (between t / beta = 0.9833 and 1.0000)
+
+11. slope in the phase coordinate: S_s(a) = D'(t) / 4, tanh(t) = s sin(a)
+   7 inclinations x 6 phases: largest |S - D'/4| = 8.5e-27; largest relative difference of the second difference of S from the formula for S'' = 1.8e-11; of the Bernstein form from S'' = 3.1e-28
+   S_s(0) at s = 0.3, 0.9: 7.4e-32, 7.4e-32;  S_s(pi/2) - D'(beta)/4 at 45 deg: -9.9e-32
+   iota = 10.0: S(a)/a at a = 1e-6 minus s kappa / 4 = -2.1e-13
+   iota = 45.0: S(a)/a at a = 1e-6 minus s kappa / 4 = -9.8e-14
+   symbolic: second derivative of the closed form minus the formula for S'' simplifies to 0; at three rational points its absolute value is at most 0.0e-136
+   symbolic: degree in s of v (1 - s^2 u^2)^2 S'' is 4; that polynomial minus the Bernstein form, reduced modulo u^2 + v^2 = 1, is 0
+
+12. signs of the Bernstein coefficients and of S''
+   B_0 on a = k pi / 4000, k = 1 ... 1999: largest value -0.001; largest of B_0 / (sin a) = -1.2732
+   B_1 on a = k pi / 4000, k = 1 ... 1999: largest value -0.001021; largest of B_1 / (sin a) = -1.2268
+   B_2 on a = k pi / 4000, k = 1 ... 1999: largest value -0.0007507; largest of B_2 / (sin a) = -0.80967
+   B_3 on a = k pi / 4000, k = 1 ... 1999: largest value -5.886e-7; largest of B_3 / (sin a cos^2 a) = -0.4901
+   B_4 on a = k pi / 4000, k = 1 ... 1999: largest value -2.42e-13; largest of B_4 / (sin a cos^3 a) = -0.00049944
+   B_1: 4 r > 1/4: margin with 3 < pi < 22/7 and sqrt 2 < 99/70 is 45/44 = +1.0227
+   B_2: 8 r / 3 > 2/3: margin with 3 < pi < 22/7 and sqrt 2 < 99/70 is 2/11 = +0.1818
+   B_3, a <= pi/4: 3 r / 2 + 3 r^2 > 5/8: margin with 3 < pi < 22/7 and sqrt 2 < 99/70 is 151/968 = +0.1560
+   B_3, a >= pi/4: (3 / (2 sqrt 2) + 3/4) r > 9/16: margin with 3 < pi < 22/7 and sqrt 2 < 99/70 is 79/5808 = +0.0136
+   B_4, a <= pi/4: r (6 r - 1) > 1/4: margin with 3 < pi < 22/7 and sqrt 2 < 99/70 is 19/484 = +0.0393
+   B_4, a >= pi/4: 6 - 2 sqrt 2 > pi: margin with 3 < pi < 22/7 and sqrt 2 < 99/70 is 1/35 = +0.0286
+   m / u at pi/4 below 3/4: sqrt 2 > 4/3: margin with 3 < pi < 22/7 and sqrt 2 < 99/70 is 2/9 = +0.2222
+   S'' on s = 0.02 ... 0.98, a = pi/200 ... 99 pi/200: largest value -0.0028325
+
+13. stationary point inside the band, from the zero of S_s; values of the diagonal at the equator and at the pole
+   iota =  22.0: phase 0.1411373331, latitude 3.020635741 deg, t / beta = 0.13394709, S' there -0.00703578, D'(t) by dprime -3.5e-30; D at the maximum 1.618482, at the equator 1.618456, at the pole 0.076293
+   iota =  23.0: phase 0.3355485853, latitude 7.39232535 deg, t / beta = 0.31352457, S' there -0.0401724, D'(t) by dprime 5.9e-25; D at the maximum 1.582557, at the equator 1.581695, at the pole 0.083658
+   iota =  25.0: phase 0.5300491522, latitude 12.3372495 deg, t / beta = 0.48130624, S' there -0.102179, D'(t) by dprime -2.5e-32; D at the maximum 1.518058, at the equator 1.512357, at the pole 0.099532
+   iota =  30.0: phase 0.7916358461, latitude 20.83953069 deg, t / beta = 0.677243, S' there -0.237997, D'(t) by dprime 1.4e-26; D at the maximum 1.392613, at the equator 1.360268, at the pole 0.146257
+   iota =  40.0: phase 1.060757547, latitude 34.12340368 deg, t / beta = 0.83136707, S' there -0.462176, D'(t) by dprime 6.5e-24; D at the maximum 1.255364, at the equator 1.126666, at the pole 0.274282
+   iota =  45.0: phase 1.148928155, latitude 40.17404374 deg, t / beta = 0.8700965, S' there -0.564748, D'(t) by dprime 1.9e-22; D at the maximum 1.230854, at the equator 1.036868, at the pole 0.359109
+   iota =  50.0: phase 1.2221003, latitude 46.04978748 deg, t / beta = 0.89793416, S' there -0.668492, D'(t) by dprime -3.6e-23; D at the maximum 1.232348, at the equator 0.961349, at the pole 0.461136
+   iota =  60.0: phase 1.341211254, latitude 57.49042906 deg, t / beta = 0.93586561, S' there -0.902735, D'(t) by dprime 5.9e-29; D at the maximum 1.316331, at the equator 0.845825, at the pole 0.732426
+   iota =  70.0: phase 1.437414306, latitude 68.64562611 deg, t / beta = 0.96141095, S' there -1.22901, D'(t) by dprime 4.3e-27; D at the maximum 1.538061, at the equator 0.769356, at the pole 1.137676
+   iota =  80.0: phase 1.515805002, latitude 79.5201942 deg, t / beta = 0.98066064, S' there -1.81194, D'(t) by dprime -2.0e-30; D at the maximum 2.001311, at the equator 0.725670, at the pole 1.792857
+   iota =  82.6: phase 1.533019859, latitude 82.29164826 deg, t / beta = 0.98504917, S' there -2.07166, D'(t) by dprime -3.1e-30; D at the maximum 2.195003, at the equator 0.719218, at the pole 2.038942
+   iota =  85.0: phase 1.547468408, latitude 84.82487306 deg, t / beta = 0.9889914, S' there -2.41128, D'(t) by dprime 1.2e-29; D at the maximum 2.422147, at the equator 0.714993, at the pole 2.315562
+   iota =  88.0: phase 1.563034983, latitude 87.95117817 deg, t / beta = 0.99404101, S' there -3.1981, D'(t) by dprime 9.7e-29; D at the maximum 2.819223, at the equator 0.712020, at the pole 2.776062
+   iota =  89.0: phase 1.56735126, latitude 88.98070711 deg, t / beta = 0.99596947, S' there -3.78005, D'(t) by dprime 8.1e-29; D at the maximum 3.006850, at the equator 0.711596, at the pole 2.985206
+   iota =  89.9: phase 1.57054333, latitude 89.89895485 deg, t / beta = 0.99852394, S' there -5.62685, D'(t) by dprime -6.1e-27; D at the maximum 3.245545, at the equator 0.711456, at the pole 3.243383
+   iota =   2.0: S(a)/a at a = 1e-6: -1.27792 (no zero of S inside the band); D at the equator 2.935970, at the pole 0.000609
+   iota =   5.0: S(a)/a at a = 1e-6: -0.73151 (no zero of S inside the band); D at the equator 2.604498, at the pole 0.003814
+   iota =  10.0: S(a)/a at a = 1e-6: -0.351828 (no zero of S inside the band); D at the equator 2.213019, at the pole 0.015338
+   iota =  15.0: S(a)/a at a = 1e-6: -0.155124 (no zero of S inside the band); D at the equator 1.923840, at the pole 0.034816
+   iota =  20.0: S(a)/a at a = 1e-6: -0.0329605 (no zero of S inside the band); D at the equator 1.696583, at the pole 0.062673
+   iota =  21.7: S(a)/a at a = 1e-6: -0.00160979 (no zero of S inside the band); D at the equator 1.629774, at the pole 0.074157
+
+14. the diagonal at the equator, D^e(s), and at the pole, D^p(s) = 2 Li2(tan^2(iota / 2)); s = sin(iota)
+   iota =  0.0: D^e = 3.289868134 = zonal 0.0 + azimuthal 3.28986813; kernel quadrature at the equator differs by +0.0e+00; D^p = 0.0
+   iota = 15.0: D^e = 1.923839944 = zonal 0.00487164901 + azimuthal 1.9189683; kernel quadrature at the equator differs by +0.0e+00; D^p = 0.03481613443
+   iota = 30.0: D^e = 1.36026806 = zonal 0.0147424045 + azimuthal 1.34552566; kernel quadrature at the equator differs by +4.4e-16; D^p = 0.1462566533
+   iota = 45.0: D^e = 1.036868073 = zonal 0.0251417731 + azimuthal 1.0117263; kernel quadrature at the equator differs by +4.4e-16; D^p = 0.3591085754
+   iota = 60.0: D^e = 0.8458249524 = zonal 0.0337189371 + azimuthal 0.812106015; kernel quadrature at the equator differs by +3.3e-16; D^p = 0.73242646
+   iota = 65.0: D^e = 0.8031821688 = zonal 0.035940216 + azimuthal 0.767241953; kernel quadrature at the equator differs by +3.3e-16; D^p = 0.9135629223
+   iota = 75.0: D^e = 0.7436808805 = zonal 0.0392505711 + azimuthal 0.704430309; kernel quadrature at the equator differs by +4.4e-16; D^p = 1.421137453
+   iota = 82.6: D^e = 0.7192182579 = zonal 0.0406867371 + azimuthal 0.678531521; kernel quadrature at the equator differs by +7.8e-16; D^p = 2.038941503
+   iota = 90.0: D^e = 0.7114547165 = zonal 0.0411520457 + azimuthal 0.670302671; kernel quadrature at the equator differs by +6.7e-16; D^p = 3.289868134
+   largest |D^e - kernel quadrature| = 7.8e-16;  D^e(0) - pi^2/3 = 0.0,  D^p(1) - pi^2/3 = 0.0,  D^e(1) = 0.7114547165185
+   derivative in s; bound -2 (1 - ln 2) / pi = -0.1953485721
+   s = 0.01: d/ds D^e = -10.76202128 = zonal 0.0018628742 + azimuthal -10.763884; central difference of D^e differs by -4.2e-13; d/ds D^e - bound = -10.5667
+   s = 0.1: d/ds D^e = -5.087035157 = zonal 0.01612261 + azimuthal -5.1031578; central difference of D^e differs by -4.3e-15; d/ds D^e - bound = -4.89169
+   s = 0.3: d/ds D^e = -2.726131354 = zonal 0.03627582 + azimuthal -2.7624072; central difference of D^e differs by -4.6e-16; d/ds D^e - bound = -2.53078
+   s = 0.5: d/ds D^e = -1.833605839 = zonal 0.04701034 + azimuthal -1.8806162; central difference of D^e differs by -1.5e-16; d/ds D^e - bound = -1.63826
+   s = 0.7: d/ds D^e = -1.346809505 = zonal 0.052607888 + azimuthal -1.3994174; central difference of D^e differs by -7.2e-17; d/ds D^e - bound = -1.15146
+   s = 0.9: d/ds D^e = -1.041039847 = zonal 0.055263036 + azimuthal -1.0963029; central difference of D^e differs by -3.9e-17; d/ds D^e - bound = -0.845691
+   s = 0.99: d/ds D^e = -0.9382270703 = zonal 0.055840027 + azimuthal -0.9940671; central difference of D^e differs by -3.1e-17; d/ds D^e - bound = -0.742878
+   s = 0.999: d/ds D^e = -0.9288384994 = zonal 0.055881553 + azimuthal -0.98472005; central difference of D^e differs by -3.0e-17; d/ds D^e - bound = -0.73349
+   d/ds D^e on s = 0.005 ... 0.995: largest value -0.93299275 at s = 0.995; bound exceeded at 0 of 199 points
+   s_g = 0.8879070729712593
+   iota_g [deg] = 62.61141751073956
+   D^e(s_g) = 0.8224048774375389
+   D^p(s_g) = 0.8224048774375389
+   D^e - D^p at s_g = 9.860761315262648e-32
+   d/ds D^e at s_g = -1.056217050601074
+   d/ds D^p at s_g by central difference = 4.522222803140595
+   iota_g - iota_* [deg] = 40.81778785263726
+   iota =  21.79363: D^e - D^p = 1.5514066
+   iota =  40.00000: D^e - D^p = 0.85238342
+   iota =  62.60142: D^e - D^p = 0.00044783221
+   iota =  62.62142: D^e - D^p = -0.00044794404
+   iota =  80.00000: D^e - D^p = -1.0671866

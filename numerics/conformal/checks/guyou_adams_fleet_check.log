@@ -1,0 +1,59 @@
+12 satellites, 24 h, step 10 s; SSO group 3, group below 90 deg 9
+
+1. per satellite, sigma_ls / CV_eps (eps = 1 deg), central meridian 0 for Guyou and Adams
+| satellite | i [deg] | Peirce | Guyou | Adams | Mercator |
+|---|---|---|---|---|---|
+| STRIX-3 | 97.7 | 0.234 / 0.314 | 0.217 / 0.273 | 0.266 / 0.296 | 0.588 / 0.763 |
+| STRIX-2 | 97.7 | 0.234 / 0.304 | 0.224 / 0.286 | 0.271 / 0.310 | 0.590 / 0.766 |
+| STRIX-1 | 97.4 | 0.232 / 0.305 | 0.221 / 0.279 | 0.272 / 0.309 | 0.597 / 0.778 |
+| STRIX-6 | 50.3 | 0.209 / 0.273 | 0.291 / 0.383 | 0.176 / 0.225 | 0.155 / 0.157 |
+| STRIX-7 | 44.9 | 0.209 / 0.279 | 0.297 / 0.403 | 0.190 / 0.249 | 0.119 / 0.121 |
+| STRIX-4 | 43.0 | 0.203 / 0.269 | 0.270 / 0.358 | 0.192 / 0.255 | 0.108 / 0.109 |
+| STRIX-8 | 42.0 | 0.204 / 0.270 | 0.254 / 0.321 | 0.196 / 0.261 | 0.103 / 0.104 |
+| STRIX-5 | 41.9 | 0.205 / 0.271 | 0.253 / 0.319 | 0.192 / 0.252 | 0.103 / 0.103 |
+| STRIX-10 | 38.2 | 0.200 / 0.259 | 0.219 / 0.253 | 0.199 / 0.252 | 0.084 / 0.084 |
+| STRIX-9 | 38.0 | 0.201 / 0.263 | 0.218 / 0.251 | 0.199 / 0.252 | 0.083 / 0.083 |
+| STRIX-13 | 38.0 | 0.202 / 0.273 | 0.218 / 0.251 | 0.201 / 0.258 | 0.083 / 0.083 |
+| STRIX-12 | 37.9 | 0.200 / 0.268 | 0.218 / 0.250 | 0.204 / 0.272 | 0.082 / 0.082 |
+
+2. sigma_ls: mean, max, mean of the SSO group, mean of the group below 90 deg
+   Peirce    0.211  0.234  0.233  0.204
+   Guyou     0.242  0.297  0.221  0.249
+   Adams     0.213  0.272  0.270  0.194
+   Mercator  0.225  0.597  0.592  0.102
+
+2. CV_eps: mean, max, mean of the SSO group, mean of the group below 90 deg
+   Peirce    0.279  0.314  0.308  0.269
+   Guyou     0.302  0.403  0.279  0.310
+   Adams     0.266  0.310  0.305  0.253
+   Mercator  0.269  0.778  0.769  0.103
+
+3. share of the steps left out of CV_eps, largest over the fleet: Peirce 0.05%, Guyou 0.15%, Adams 0.03%, Mercator 0.00%
+
+4. central meridian c: fleet mean and maximum of sigma_ls, then of CV_eps
+   Guyou c =   0: 0.242 0.297   0.302 0.403
+   Guyou c =  15: 0.242 0.296   0.304 0.398
+   Guyou c =  30: 0.241 0.297   0.302 0.401
+   Guyou c =  45: 0.241 0.295   0.300 0.400
+   Guyou c =  60: 0.241 0.293   0.303 0.390
+   Guyou c =  75: 0.242 0.294   0.302 0.393
+   Guyou c =  90: 0.242 0.294   0.303 0.391
+   Guyou c = 120: 0.242 0.293   0.302 0.395
+   Guyou c = 150: 0.242 0.295   0.303 0.397
+   Adams c =   0: 0.213 0.272   0.266 0.310
+   Adams c =  15: 0.216 0.271   0.272 0.312
+   Adams c =  30: 0.216 0.272   0.269 0.309
+   Adams c =  45: 0.213 0.272   0.263 0.308
+   Adams c =  60: 0.214 0.271   0.267 0.307
+   Adams c =  75: 0.214 0.273   0.270 0.311
+   Adams c =  90: 0.213 0.271   0.264 0.316
+   Adams c = 120: 0.214 0.271   0.268 0.312
+   Adams c = 150: 0.213 0.273   0.267 0.307
+
+5. Peirce with its cone points turned by c about the axis: fleet mean and maximum of sigma_ls, then of CV_eps
+   Peirce c =   0: 0.211 0.234   0.279 0.314
+   Peirce c =  15: 0.213 0.235   0.282 0.307
+   Peirce c =  30: 0.213 0.233   0.283 0.307
+   Peirce c =  45: 0.212 0.235   0.280 0.305
+   Peirce c =  60: 0.212 0.234   0.280 0.300
+   Peirce c =  75: 0.211 0.235   0.278 0.304

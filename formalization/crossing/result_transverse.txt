@@ -1,0 +1,8 @@
+mpmath 1.3.0, 30 digits, panels as recorded (at most 2048 for the determinant)
+56 intervals of s with disjoint interiors and total length 31/100 in [69/100, 1]; phase brackets inside [0, 3/4]
+G at the lower phase: negative on 55 intervals, largest upper bound -5.152134e-05; lower phase 0 on 1 interval(s)
+G at the upper phase: positive on all, smallest lower bound 4.260786e-05
+(4 l* + C - S)(a + b) - Q^2 > 0 on all rectangles, smallest lower bound 4.4780424444e-04
+lower bound of the smaller tilt eigenvalue on the rectangles: 2.0776476951e-04
+88.3 s
+PASS

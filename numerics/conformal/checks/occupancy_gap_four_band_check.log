@@ -1,0 +1,18 @@
+1. bound with 4 modes against the variance, 10 random configurations with four points in the band
+   s 0.769: variance 0.124751  bound 4 modes 0.120742
+   s 0.701: variance 0.169251  bound 4 modes 0.164692
+   s 0.681: variance 0.116096  bound 4 modes 0.110336
+   s 0.732: variance 0.106123  bound 4 modes 0.100709
+   s 0.681: variance 0.230373  bound 4 modes 0.224803
+   s 0.744: variance 0.261413  bound 4 modes 0.255146
+   s 0.775: variance 0.611692  bound 4 modes 0.605037
+   s 0.719: variance 0.364056  bound 4 modes 0.357575
+   s 0.718: variance 0.248385  bound 4 modes 0.242858
+   s 0.672: variance 0.126674  bound 4 modes 0.121050
+   smallest variance less bound: 0.004009
+2. smallest bound less Mercator, 60 descents for each entry; theorem: at least 1048598 / 2^28 = 0.003906 for 4 modes on [0.65, 0.70]
+   s = 0.65: 4 modes +0.028055 at xi [-0.175 -0.175  0.175  0.175], longitudes [  0. 180.  90. 270.]; 12 modes +0.030775 at xi [-0.024 -0.024  0.024  0.024], longitudes [  0. 180.  90. 270.]
+   s = 0.675: 4 modes +0.026403 at xi [-0.225 -0.225  0.225  0.225], longitudes [  0. 180. 270.  90.]; 12 modes +0.029240 at xi [-0.066 -0.066  0.066  0.066], longitudes [  0. 180.  90. 270.]
+   s = 0.7: 4 modes +0.024211 at xi [-0.281 -0.281  0.281  0.281], longitudes [  0. 180. 270.  90.]; 12 modes +0.027254 at xi [-0.162 -0.162  0.162  0.162], longitudes [  0. 180.  90. 270.]
+   s = 0.74: 4 modes +0.019134 at xi [-0.372 -0.372  0.372  0.372], longitudes [  0. 180. 270.  90.]; 12 modes +0.022359 at xi [-0.341 -0.341  0.341  0.341], longitudes [  0. 180.  90. 270.]
+   s = 0.7788: 4 modes +0.011665 at xi [-0.443 -0.443  0.443  0.443], longitudes [  0. 180. 270.  90.]; 12 modes +0.014826 at xi [-0.435 -0.435  0.435  0.435], longitudes [  0. 180. 270.  90.]

@@ -1,0 +1,39 @@
+12 satellites, 103668 steps
+
+1. sigma(ln s) - sigma(ln k) by satellite | correlation of ln k with ln v | fleet mean ; fleet maximum of sigma(ln k) -> sigma(ln s)
+   Peirce                       +0.001487 to +0.004380 | +0.27 to +0.81 | 0.208662 -> 0.211135 ; 0.229266 -> 0.233611
+   PASS  recorded +0.0015 to +0.0044 | +0.27 to +0.81 | 0.2087 -> 0.2111 ; 0.2293 -> 0.2336
+   Lee edge-up                  -0.000595 to +0.000832 | -0.24 to +0.13 | 0.239368 -> 0.239164 ; 0.271149 -> 0.270625
+   PASS  recorded -0.0006 to +0.0008 | -0.24 to +0.13 | 0.2394 -> 0.2392 ; 0.2711 -> 0.2706
+   Lee vertex-up                -0.002064 to +0.001523 | -0.33 to +0.34 | 0.201028 -> 0.201059 ; 0.232964 -> 0.232782
+   PASS  recorded -0.0021 to +0.0015 | -0.33 to +0.34 | 0.2010 -> 0.2011 ; 0.2330 -> 0.2328
+   M* = M(58.6, 56.6)           -0.000620 to +0.000516 | -0.13 to +0.12 | 0.171770 -> 0.171917 ; 0.201224 -> 0.200730
+   PASS  recorded -0.0006 to +0.0005 | -0.13 to +0.12 | 0.1718 -> 0.1719 ; 0.2012 -> 0.2007
+   M regular = M(54.74, 54.74)  +0.000069 to +0.000538 | -0.00 to +0.12 | 0.175918 -> 0.176231 ; 0.197242 -> 0.197322
+   PASS  recorded +0.0001 to +0.0005 | -0.00 to +0.12 | 0.1759 -> 0.1762 ; 0.1972 -> 0.1973
+
+2. the oblique Lee map with its meridian pair at 35 W
+   oblique Lee, 35 W            +0.000039 to +0.000531 | -0.01 to +0.12 | 0.174732 -> 0.175044 ; 0.196118 -> 0.196280
+   PASS  recorded +0.000039 to +0.000531 | 0.174732 -> 0.175044 ; 0.196118 -> 0.196280
+
+3. the other conformal maps of the tables of section 7.1
+   Mercator                     -0.004707 to -0.001964 | -1.00 to -0.38 | 0.227570 -> 0.224582 ; 0.601598 -> 0.596891
+   PASS  sigma_ls of the 12 satellites as in reeval_fleet.md
+   August                       -0.003181 to -0.000248 | -0.59 to -0.05 | 0.420019 -> 0.418943 ; 0.479150 -> 0.475968
+   PASS  sigma_ls of the 12 satellites as in reeval_fleet.md
+   Lagrange                     -0.004435 to -0.000634 | -0.82 to -0.13 | 0.283845 -> 0.282027 ; 0.491455 -> 0.487020
+   PASS  sigma_ls of the 12 satellites as in reeval_fleet.md
+
+4. the largest absolute difference on each map, and its satellite
+   Peirce                       0.004380  STRIX-2
+   Lee edge-up                  0.000832  STRIX-2
+   Lee vertex-up                0.002064  STRIX-5
+   M* = M(58.6, 56.6)           0.000620  STRIX-1
+   M regular = M(54.74, 54.74)  0.000538  STRIX-13
+   oblique Lee, 35 W            0.000531  STRIX-13
+   Mercator                     0.004707  STRIX-1
+   August                       0.003181  STRIX-1
+   Lagrange                     0.004435  STRIX-1
+   PASS  at most 0.005 on the 9 maps; the largest is 0.004707, on Mercator
+
+PASS

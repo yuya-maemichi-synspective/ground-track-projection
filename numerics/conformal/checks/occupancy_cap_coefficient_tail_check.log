@@ -1,0 +1,14 @@
+t = -0.354154  p = 0.329301  rho = 0.143248
+t = -0.352154  p = 0.329477  rho = 0.143534
+t = -0.350154  p = 0.329653  rho = 0.143822
+t = -1.000000  p = 0.259016  rho = 0.075093
+t = +0.000000  p = 0.345989  rho = 0.204124
+t = +0.500000  p = 0.314681  rho = 0.336544
+formula for c_n' against central differences, largest difference / rho^n: 1.04e-15
+formula for c_n'' against central differences, largest difference / rho^n: 1.02e-14
+largest c_n / rho^n: 0.911545
+largest |c_n'| / (n rho^n): 0.803991
+largest |c_n''| / ((n^2 + 2 n p) rho^n): 0.770976
+largest entry of a mode / rho^n, where p <= 1/2: 0.582003 (bound 3/4, the program uses 9/4)
+on the box: rho = 0.143822, (9/4) rho^11 / (1 - rho) = 1.431e-09
+PASS

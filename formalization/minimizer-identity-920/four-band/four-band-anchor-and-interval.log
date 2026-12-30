@@ -1,0 +1,14 @@
+Python 3.13.18 python-flint 0.9.0 FLINT 3.6.0 bits 128
+cell average error <= [5.101061845693834085808731733236437062e-15 +/- 9.01e-52]
+phase charges, min/max in 2^-30 units 57459 162236
+visits 229315 leaves 213762 order prunes 19534
+leaves by depth 0 0 0 10 1307 23650 166552 22243 0
+elementary ordered quadruples 183181376 unresolved 0
+separate minima 21504 unique angular scans 251968
+cutoff 31451580
+LOWER 31451597
+ceil target 29354428 scale 1073741824
+23/25 lower numerator 31451597 surplus numerator 2097169
+[18399/20000,18401/20000] lower numerator 30503258 surplus numerator 1148830
+runtime_seconds=7.680
+PASS

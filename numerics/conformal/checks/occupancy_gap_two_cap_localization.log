@@ -1,0 +1,40 @@
+The projection bound with the cap coefficients of the first M modes coupled, less V_s(A_M): smallest value over the band points, by descent from the band points of the equatorial-pair family
+   s = 0.77: min_Ce V_s - V_s(A_M) = +0.001724; M=1, 24 modes: -0.002963; M=2, 24 modes: +0.000303; M=3, 24 modes: +0.001494; M=4, 24 modes: +0.001499; M=3, 40 modes: +0.001553
+   s = 0.772: min_Ce V_s - V_s(A_M) = +0.001345; M=1, 24 modes: -0.001448; M=2, 24 modes: -0.000048; M=3, 24 modes: +0.001116; M=4, 24 modes: +0.001121; M=3, 40 modes: +0.001174
+   s = 0.775: min_Ce V_s - V_s(A_M) = +0.000763; M=1, 24 modes: -0.002023; M=2, 24 modes: -0.000586; M=3, 24 modes: +0.000535; M=4, 24 modes: +0.000541; M=3, 40 modes: +0.000593
+   s = 0.777: min_Ce V_s - V_s(A_M) = +0.000366; M=1, 24 modes: -0.003727; M=2, 24 modes: -0.000954; M=3, 24 modes: +0.000140; M=4, 24 modes: +0.000145; M=3, 40 modes: +0.000197
+   s = 0.778: min_Ce V_s - V_s(A_M) = +0.000166; M=1, 24 modes: -0.003849; M=2, 24 modes: -0.001141; M=3, 24 modes: -0.000060; M=4, 24 modes: -0.000055; M=3, 40 modes: -0.000004
+   s = 0.7788: min_Ce V_s - V_s(A_M) = +0.000004; M=1, 24 modes: -0.003949; M=2, 24 modes: -0.001292; M=3, 24 modes: -0.000222; M=4, 24 modes: -0.000217; M=3, 40 modes: -0.000165
+
+With three modes coupled and 40 modes, the larger of that bound and the bound through one cone point, less V_s(A_M)
+   s = 0.775: scan of 1183 points: 0 at or below V_s(A_M), smallest +0.000708 at xi=(-0.00,-0.00), 135 deg; at the band points of the family +0.000612
+   s = 0.778: scan of 1183 points: 0 at or below V_s(A_M), smallest +0.000096 at xi=(-0.00,-0.00), 135 deg; at the band points of the family +0.000016
+   s = 0.7788: scan of 1183 points: 1 at or below V_s(A_M), smallest -0.000070 at xi=(-0.00,-0.00), 135 deg; at the band points of the family -0.000146; half-extent of the set at or below V_s(A_M): common shift of the ordinates 0.0276, tilt 0.0618, longitude difference 0.1152 rad, against 0.0029
+
+s = 0.772: V_s(A_M) = 0.025129; equatorial-pair minimizer: longitude difference 126.95 deg, cap ordinate 1.6203 (edge of the band 1.0253), min_Ce V_s - V_s(A_M) = +0.001345
+   scan of 1183 points, xi in steps of 0.15, angle in steps of 15 deg: 0 with the larger bound at or below V_s(A_M)
+   smallest value of the larger bound: -0.000097 at xi = (-0.0000, -0.0000), 127.46 deg; there the projection bound less V_s(A_M) is -0.000363, the coupling term 0.000267, the bound through one cone point less V_s(A_M) -0.017870
+   half-extent of the set where the larger bound is at most V_s(A_M), through its smallest point: common shift of xi 0.0302 (ordinate 0.0233), tilt of xi 0.0745 (ordinate 0.0575), longitude difference 0.0856 rad (4.90 deg); half-width of the box of section 6: 0.0029
+   cap coefficients: the projection chooses moduli 0.5411, 0.5411, arguments -116.27, -116.27 deg (meridian opposite to the band points: -116.27 deg); the family has the modulus 0.5515; q_1 = 0.018440
+   V <= V_s(A_M) leaves a distance of at most 0.1404 from the chosen coefficient, which is 0.2545 in the ordinate and the longitude of a cap point at that modulus, 87 times the half-width of the box
+   at the minimizer of the family: variance less V_s(A_M) +0.001345; sum of 24 modes with its cap points less V_s(A_M) +0.001256; projection bound less V_s(A_M) -0.000334
+   what the projection gives away there, by mode 1 to 8: 0.000003 0.000442 0.001139 0.000004 0.000000 0.000002 0.000000 0.000000; modes 9 to 24 together 0.000000
+
+s = 0.775: V_s(A_M) = 0.025760; equatorial-pair minimizer: longitude difference 127.30 deg, cap ordinate 1.6320 (edge of the band 1.0327), min_Ce V_s - V_s(A_M) = +0.000763
+   scan of 1183 points, xi in steps of 0.15, angle in steps of 15 deg: 4 with the larger bound at or below V_s(A_M): xi=(-0.00,-0.00) 120 deg -0.00038; xi=(-0.00,-0.00) 135 deg -0.00045; xi=(+0.15,-0.15) 120 deg -0.00001; xi=(+0.15,-0.15) 135 deg -0.00007
+   smallest value of the larger bound: -0.000638 at xi = (+0.0000, -0.0000), 127.84 deg; there the projection bound less V_s(A_M) is -0.000916, the coupling term 0.000278, the bound through one cone point less V_s(A_M) -0.018511
+   half-extent of the set where the larger bound is at most V_s(A_M), through its smallest point: common shift of xi 0.0771 (ordinate 0.0597), tilt of xi 0.1913 (ordinate 0.1483), longitude difference 0.2306 rad (13.22 deg); half-width of the box of section 6: 0.0029
+   cap coefficients: the projection chooses moduli 0.5377, 0.5377, arguments -116.08, -116.08 deg (meridian opposite to the band points: -116.08 deg); the family has the modulus 0.5492; q_1 = 0.018456
+   V <= V_s(A_M) leaves a distance of at most 0.2228 from the chosen coefficient, which is 0.4056 in the ordinate and the longitude of a cap point at that modulus, 138 times the half-width of the box
+   at the minimizer of the family: variance less V_s(A_M) +0.000763; sum of 24 modes with its cap points less V_s(A_M) +0.000674; projection bound less V_s(A_M) -0.000885
+   what the projection gives away there, by mode 1 to 8: 0.000004 0.000454 0.001095 0.000004 0.000000 0.000002 0.000000 0.000000; modes 9 to 24 together 0.000000
+
+s = 0.7788: V_s(A_M) = 0.026584; equatorial-pair minimizer: longitude difference 127.76 deg, cap ordinate 1.6472 (edge of the band 1.0423), min_Ce V_s - V_s(A_M) = +0.000004
+   scan of 1183 points, xi in steps of 0.15, angle in steps of 15 deg: 9 with the larger bound at or below V_s(A_M): xi=(-0.00,-0.15) 120 deg -0.00036; xi=(-0.00,-0.15) 135 deg -0.00047; xi=(-0.00,-0.00) 120 deg -0.00106; xi=(-0.00,-0.00) 135 deg -0.00119; xi=(-0.00,-0.00) 150 deg -0.00004; xi=(+0.15,-0.15) 120 deg -0.00068; xi=(+0.15,-0.15) 135 deg -0.00081; xi=(+0.15,-0.00) 120 deg -0.00036
+   smallest value of the larger bound: -0.001346 at xi = (-0.0000, -0.0000), 128.34 deg; there the projection bound less V_s(A_M) is -0.001640, the coupling term 0.000294, the bound through one cone point less V_s(A_M) -0.019345
+   half-extent of the set where the larger bound is at most V_s(A_M), through its smallest point: common shift of xi 0.1111 (ordinate 0.0865), tilt of xi 0.2743 (ordinate 0.2136), longitude difference 0.3460 rad (19.83 deg); half-width of the box of section 6: 0.0029
+   cap coefficients: the projection chooses moduli 0.5333, 0.5333, arguments -115.83, -115.83 deg (meridian opposite to the band points: -115.83 deg); the family has the modulus 0.5461; q_1 = 0.018473
+   V <= V_s(A_M) leaves a distance of at most 0.2980 from the chosen coefficient, which is 0.5456 in the ordinate and the longitude of a cap point at that modulus, 186 times the half-width of the box
+   at the minimizer of the family: variance less V_s(A_M) +0.000004; sum of 24 modes with its cap points less V_s(A_M) -0.000085; projection bound less V_s(A_M) -0.001606
+   what the projection gives away there, by mode 1 to 8: 0.000005 0.000469 0.001041 0.000004 0.000000 0.000001 0.000000 0.000000; modes 9 to 24 together 0.000000
+

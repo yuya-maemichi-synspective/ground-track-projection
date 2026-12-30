@@ -1,0 +1,10 @@
+1. xi = (-0.335, -0.335, -0.335), longitudes 0, 120, 240 deg: projection bound less V_s(A_M)
+   s = 0.77: 5 modes -0.0003945189, 20 modes +0.0028538802, F_20 with the cap point at the pole +0.0030491733
+   s = 0.76922338: 5 modes -0.0002235374, 20 modes +0.0030287000, F_20 with the cap point at the pole +0.0032262543
+2. F_20 less the projection bound with 20 modes, 200 random points with the cap coefficient in the unit disk
+   smallest difference 1.01e-03
+3. second differences of F_20, step 1e-3, 300 random points
+   largest in a band phase 0.47 (constant 80); in s 7.08 (constant 1200)
+4. smallest value of the projection bound with 20 modes less V_s(A_M), 30 descents each
+   s = 0.77: +0.002854 at xi [-0.334 -0.334 -0.334], longitudes [240. 120.]
+   s = 0.76922338: +0.003029 at xi [-0.334 -0.334 -0.334], longitudes [120. 240.]

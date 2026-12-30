@@ -1,0 +1,100 @@
+Python 3.13.18 NumPy 2.5.3 python-flint 0.9.0 FLINT 3.6.0 Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39
+kappa=4 modes=4 panels=256 angles=48 field_scale=16384 bits=96
+C compiler cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+  latitude_cells=16 tested=3876 zonal=1320 angular=463 refine=2093 min_units=1049189
+  latitude_cells=32 tested=29338 zonal=600 angular=24765 refine=3973 min_units=1048980
+  latitude_cells=64 tested=58464 zonal=0 angular=58464 refine=0 min_units=1665960
+s=[720/1000,725/1000] tested=91678 zonal=1920 angular=83692 unresolved=0 min_units=1048980
+  latitude_cells=16 tested=3876 zonal=1306 angular=425 refine=2145 min_units=1048698
+  latitude_cells=32 tested=30030 zonal=629 angular=23817 refine=5584 min_units=1048687
+  latitude_cells=64 tested=82384 zonal=2 angular=82382 refine=0 min_units=1116542
+s=[725/1000,730/1000] tested=116290 zonal=1937 angular=106624 unresolved=0 min_units=1048687
+  latitude_cells=16 tested=3876 zonal=1286 angular=406 refine=2184 min_units=1055952
+  latitude_cells=32 tested=30574 zonal=640 angular=22178 refine=7756 min_units=1048677
+  latitude_cells=64 tested=114997 zonal=10 angular=114987 refine=0 min_units=1055607
+s=[730/1000,735/1000] tested=149447 zonal=1936 angular=137571 unresolved=0 min_units=1048677
+  latitude_cells=16 tested=3876 zonal=1272 angular=370 refine=2234 min_units=1054191
+  latitude_cells=32 tested=31260 zonal=767 angular=20245 refine=10248 min_units=1048610
+  latitude_cells=64 tested=152701 zonal=10 angular=152691 refine=0 min_units=1051586
+s=[735/1000,740/1000] tested=187837 zonal=2049 angular=173306 unresolved=0 min_units=1048610
+  latitude_cells=16 tested=3876 zonal=1248 angular=356 refine=2272 min_units=1048833
+  latitude_cells=32 tested=31796 zonal=769 angular=18063 refine=12964 min_units=1048602
+  latitude_cells=64 tested=193704 zonal=20 angular=190913 refine=2771 min_units=1048593
+  latitude_cells=128 tested=41369 zonal=0 angular=41369 refine=0 min_units=1684376
+s=[740/1000,745/1000] tested=270745 zonal=2037 angular=250701 unresolved=0 min_units=1048593
+  latitude_cells=16 tested=3876 zonal=1234 angular=329 refine=2313 min_units=1049730
+  latitude_cells=32 tested=32380 zonal=861 angular=15547 refine=15972 min_units=1048646
+  latitude_cells=64 tested=239321 zonal=36 angular=227035 refine=12250 min_units=1048599
+  latitude_cells=128 tested=186802 zonal=0 angular=186802 refine=0 min_units=1452762
+s=[745/1000,750/1000] tested=462379 zonal=2131 angular=429713 unresolved=0 min_units=1048599
+  latitude_cells=16 tested=3876 zonal=1270 angular=354 refine=2252 min_units=1052778
+  latitude_cells=32 tested=31524 zonal=814 angular=17418 refine=13292 min_units=1048604
+  latitude_cells=64 tested=198786 zonal=28 angular=195403 refine=3355 min_units=1048763
+  latitude_cells=128 tested=50268 zonal=0 angular=50268 refine=0 min_units=1694163
+s=[750/1000,752/1000] tested=284454 zonal=2112 angular=263443 unresolved=0 min_units=1048604
+  latitude_cells=16 tested=3876 zonal=1266 angular=344 refine=2266 min_units=1052996
+  latitude_cells=32 tested=31712 zonal=800 angular=16466 refine=14446 min_units=1048657
+  latitude_cells=64 tested=216183 zonal=20 angular=209712 refine=6451 min_units=1048625
+  latitude_cells=128 tested=97635 zonal=0 angular=97635 refine=0 min_units=1594073
+s=[752/1000,754/1000] tested=349406 zonal=2086 angular=324157 unresolved=0 min_units=1048625
+  latitude_cells=16 tested=3876 zonal=1254 angular=331 refine=2291 min_units=1052649
+  latitude_cells=32 tested=32060 zonal=913 angular=15541 refine=15606 min_units=1048701
+  latitude_cells=64 tested=233833 zonal=34 angular=222616 refine=11183 min_units=1048581
+  latitude_cells=128 tested=170527 zonal=0 angular=170527 refine=0 min_units=1496864
+s=[754/1000,756/1000] tested=440296 zonal=2201 angular=409015 unresolved=0 min_units=1048581
+  latitude_cells=16 tested=3876 zonal=1250 angular=322 refine=2304 min_units=1052424
+  latitude_cells=32 tested=32252 zonal=916 angular=14769 refine=16567 min_units=1048648
+  latitude_cells=64 tested=248295 zonal=42 angular=231127 refine=17126 min_units=1048585
+  latitude_cells=128 tested=262397 zonal=0 angular=262397 refine=0 min_units=1398932
+s=[756/1000,758/1000] tested=546820 zonal=2208 angular=508615 unresolved=0 min_units=1048585
+  latitude_cells=16 tested=3876 zonal=1242 angular=318 refine=2316 min_units=1057687
+  latitude_cells=32 tested=32416 zonal=909 angular=14141 refine=17366 min_units=1048642
+  latitude_cells=64 tested=260287 zonal=52 angular=235954 refine=24281 min_units=1048597
+  latitude_cells=128 tested=372781 zonal=0 angular=372781 refine=0 min_units=1291497
+s=[758/1000,760/1000] tested=669360 zonal=2203 angular=623194 unresolved=0 min_units=1048597
+  latitude_cells=16 tested=3876 zonal=1236 angular=301 refine=2339 min_units=1048754
+  latitude_cells=32 tested=32712 zonal=967 angular=13615 refine=18130 min_units=1048750
+  latitude_cells=64 tested=271696 zonal=36 angular=238892 refine=32768 min_units=1048657
+  latitude_cells=128 tested=502664 zonal=0 angular=502664 refine=0 min_units=1185626
+s=[760/1000,762/1000] tested=810948 zonal=2239 angular=755472 unresolved=0 min_units=1048657
+  latitude_cells=16 tested=3876 zonal=1232 angular=283 refine=2361 min_units=1050158
+  latitude_cells=32 tested=32970 zonal=1046 angular=13124 refine=18800 min_units=1048659
+  latitude_cells=64 tested=281576 zonal=39 angular=239921 refine=41616 min_units=1048583
+  latitude_cells=128 tested=638612 zonal=0 angular=638612 refine=0 min_units=1086987
+s=[762/1000,764/1000] tested=957034 zonal=2317 angular=891940 unresolved=0 min_units=1048583
+  latitude_cells=16 tested=3876 zonal=1238 angular=303 refine=2335 min_units=1049138
+  latitude_cells=32 tested=32664 zonal=966 angular=13360 refine=18338 min_units=1048670
+  latitude_cells=64 tested=274780 zonal=35 angular=237362 refine=37383 min_units=1048599
+  latitude_cells=128 tested=573718 zonal=0 angular=573718 refine=0 min_units=1137720
+s=[764/1000,765/1000] tested=885038 zonal=2239 angular=824743 unresolved=0 min_units=1048599
+  latitude_cells=16 tested=3876 zonal=1236 angular=292 refine=2348 min_units=1052276
+  latitude_cells=32 tested=32812 zonal=1009 angular=13131 refine=18672 min_units=1048637
+  latitude_cells=64 tested=279728 zonal=50 angular=237696 refine=41982 min_units=1048580
+  latitude_cells=128 tested=644320 zonal=0 angular=644320 refine=0 min_units=1083467
+s=[765/1000,766/1000] tested=960736 zonal=2295 angular=895439 unresolved=0 min_units=1048580
+  latitude_cells=16 tested=3876 zonal=1236 angular=281 refine=2359 min_units=1050740
+  latitude_cells=32 tested=32946 zonal=1053 angular=12898 refine=18995 min_units=1049504
+  latitude_cells=64 tested=284440 zonal=50 angular=237690 refine=46700 min_units=1048581
+  latitude_cells=128 tested=717020 zonal=0 angular=716694 refine=326 min_units=1048581
+  latitude_cells=256 tested=4672 zonal=0 angular=4672 refine=0 min_units=1513451
+s=[766/1000,767/1000] tested=1042954 zonal=2339 angular=972235 unresolved=0 min_units=1048581
+  latitude_cells=16 tested=3876 zonal=1228 angular=281 refine=2367 min_units=1053958
+  latitude_cells=32 tested=33062 zonal=1082 angular=12669 refine=19311 min_units=1048659
+  latitude_cells=64 tested=289200 zonal=68 angular=237439 refine=51693 min_units=1048605
+  latitude_cells=128 tested=794021 zonal=0 angular=790112 refine=3909 min_units=1048587
+  latitude_cells=256 tested=58826 zonal=0 angular=58826 refine=0 min_units=1461730
+s=[767/1000,768/1000] tested=1178985 zonal=2378 angular=1099327 unresolved=0 min_units=1048587
+  latitude_cells=16 tested=3876 zonal=1222 angular=278 refine=2376 min_units=1061587
+  latitude_cells=32 tested=33182 zonal=1112 angular=12424 refine=19646 min_units=1048891
+  latitude_cells=64 tested=294140 zonal=94 angular=236865 refine=57181 min_units=1048579
+  latitude_cells=128 tested=878531 zonal=0 angular=866667 refine=11864 min_units=1048579
+  latitude_cells=256 tested=180760 zonal=0 angular=180760 refine=0 min_units=1397658
+s=[768/1000,769/1000] tested=1390489 zonal=2428 angular=1296994 unresolved=0 min_units=1048579
+  latitude_cells=16 tested=3876 zonal=1222 angular=272 refine=2382 min_units=1048742
+  latitude_cells=32 tested=33248 zonal=1124 angular=12186 refine=19938 min_units=1048742
+  latitude_cells=64 tested=298470 zonal=92 angular=236053 refine=62325 min_units=1048587
+  latitude_cells=128 tested=957867 zonal=0 angular=935011 refine=22856 min_units=1048584
+  latitude_cells=256 tested=350898 zonal=0 angular=350898 refine=0 min_units=1341759
+s=[769/1000,770/1000] tested=1644359 zonal=2438 angular=1534420 unresolved=0 min_units=1048584
+coverage=[720/1000,770/1000] slabs=19 zonal=41493 angular=11580601 longitude_cells_covered=1280721825792 unresolved=0 minimum=1048579/268435456 runtime_seconds=272.087
+PASS

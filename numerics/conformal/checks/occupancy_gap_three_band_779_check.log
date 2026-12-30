@@ -1,0 +1,10 @@
+1. derivatives of T in the phase at s = 0.779, 20001 phases
+   largest |dT/dU| 0.7974 (bound 0.7975); largest |d2T/dU2| 1.9814 (bound 3.06)
+2. second differences of F_20, step 1e-3, 300 random points with 0.771 <= s <= 0.778
+   largest in a band phase 0.46 (constant 32); in s 8.82 (constant 860)
+3. smallest value of the projection bound with 20 modes less V_s(A_M), 30 descents each; the margin of the enclosure is 2^-12 = 0.000244
+   s = 0.77: +0.002854 at xi [-0.334 -0.334 -0.334], longitudes [240. 120.]
+   s = 0.775: +0.001703 at xi [-0.335 -0.335 -0.335], longitudes [120. 240.]
+   s = 0.778: +0.000991 at xi [-0.336 -0.336 -0.336], longitudes [120. 240.]
+   s = 0.778818: +0.000794 at xi [-0.336 -0.336 -0.336], longitudes [120. 240.]
+   s = 0.779: +0.000750 at xi [-0.336 -0.336 -0.336], longitudes [120. 240.]

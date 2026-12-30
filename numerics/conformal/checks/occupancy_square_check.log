@@ -1,0 +1,133 @@
+1. mixed derivative K_12 = E[eps_a eps_b P_R(theta)] - m_a m_b against differences of the kernel quadrature (h = 2e-3 in the Mercator ordinates)
+   i = 45.0, latitudes 20.0, -30.0, longitude difference 70.0: K_12 = +0.3867395, difference quotient +0.3867391
+   i = 45.0, latitudes 10.0, 40.0, longitude difference 150.0: K_12 = +0.2569703, difference quotient +0.2569683
+   i = 45.0, latitudes 15.0, 15.0, longitude difference 90.0: K_12 = +0.6270049, difference quotient +0.6270031
+   i = 82.6, latitudes 0.0, 0.0, longitude difference 180.0: K_12 = +0.6313175, difference quotient +0.6313169
+   i = 82.6, latitudes 60.0, 80.0, longitude difference 30.0: K_12 = +0.1298440, difference quotient +0.1298440
+   i = 82.6, latitudes -20.0, 85.0, longitude difference 100.0: K_12 = +0.0061838, difference quotient +0.0061838
+   i = 30.0, latitudes 50.0, 70.0, longitude difference 45.0: K_12 = +0.1160579, difference quotient +0.1160580
+   i = 30.0, latitudes 10.0, -10.0, longitude difference 180.0: K_12 = +0.3102728, difference quotient +0.3102719
+   largest difference 2.0e-06
+   antipodal pairs (-lat, lat) on opposite meridians, 3 inclinations x 6 latitudes: smallest K_12 = +0.000609; smallest K_12 minus the lower bound (p - tanh d)^2 + tanh d (1 - tanh d) = -2.22e-16
+
+2. two rings, points at longitudes 0 and 180 on one and psi, psi + 180 on the other: variance against the twist psi
+   i = 45.0, ring latitudes 20.0, -20.0: smallest at psi = 90 deg (0.04387455); at 45 deg 0.07417050, at 135 deg 0.07417050; largest difference between psi and 180 - psi: 7.6e-17
+   i = 82.6, ring latitudes 10.0, 55.0: smallest at psi = 90 deg (0.28511577); at 45 deg 0.29743526, at 135 deg 0.29743526; largest difference between psi and 180 - psi: 1.7e-16
+   i = 30.0, ring latitudes 0.0, 40.0: smallest at psi = 90 deg (0.06841047); at 45 deg 0.10124157, at 135 deg 0.10124157; largest difference between psi and 180 - psi: 8.3e-17
+
+3. Lambda = -2 + (2 ln(16 s) - 4 M) / (pi s) + B against second differences of the variance along the two-ring family
+   iota =  5.7392: Lambda = +0.27538737; second difference minus Lambda at h = 8e-3, 4e-3: -6.4e-03, -1.6e-03; extrapolated +4.0e-06
+   iota = 10.0000: Lambda = +1.09668291; second difference minus Lambda at h = 8e-3, 4e-3: -9.4e-04, -2.3e-04; extrapolated +2.1e-07
+   iota = 23.5780: Lambda = +0.50292115; second difference minus Lambda at h = 8e-3, 4e-3: -1.1e-05, -2.8e-06; extrapolated +2.4e-09
+   iota = 43.0000: Lambda = +0.01327528; second difference minus Lambda at h = 8e-3, 4e-3: +2.3e-05, +5.9e-06; extrapolated +6.3e-10
+   iota = 53.1300: Lambda = -0.09409431; second difference minus Lambda at h = 8e-3, 4e-3: +2.4e-05, +5.9e-06; extrapolated +3.8e-10
+   iota = 70.0000: Lambda = -0.17650101; second difference minus Lambda at h = 8e-3, 4e-3: +2.3e-05, +5.8e-06; extrapolated +3.2e-10
+   iota = 82.6000: Lambda = -0.19767399; second difference minus Lambda at h = 8e-3, 4e-3: +2.3e-05, +5.7e-06; extrapolated +3.1e-10
+   J = pi s Lambda: smallest third derivative on s = 0.005 ... 1: +3.4697, smallest of its lower bound 4/s^3 - 8/(1+s)^3: +3.0000
+   J'(1) = 6 - 2 pi - 4 M'(1) = -1.736706;  J(1) = -0.630394 <= 8 ln 2 (1 - 1/pi) - 2 pi + 2 = -0.503093;  J(1/4) = +0.745073 >= 2 ln 4 - 2/pi - pi/2 + 1/8 = +0.690173
+   roots of Lambda: s = 0.0930586369479, 0.6943850481663; iota = 5.3395928707, 43.9782337330 deg; A - B at the roots: 0.058564, 0.235702
+
+4. Hessian of the variance at the square in (t_1 ... t_4, lam_1 ... lam_4), by central differences extrapolated from h = 8e-3 and 4e-3
+   iota = 10.0: largest |gradient component| 0.0e+00; largest |H - formula| 4.7e-08 (latitude block 4.7e-08, longitude block 1.9e-11, mixed block 0.0e+00); |H (0,0,0,0,1,1,1,1)| = 3.3e-11
+      eigenvalues by differences: -0.000000 +0.274171 +0.300723 +0.300723 +0.382549 +0.391622 +0.418174 +0.418174
+      eigenvalues by formula:     +0.000000 +0.274171 +0.300723 +0.300723 +0.382549 +0.391622 +0.418174 +0.418174
+   iota = 30.0: largest |gradient component| 2.6e-15; largest |H - formula| 1.1e-10 (latitude block 1.1e-10, longitude block 1.4e-11, mixed block 0.0e+00); |H (0,0,0,0,1,1,1,1)| = 2.4e-11
+      eigenvalues by differences: -0.000000 +0.070123 +0.127549 +0.127549 +0.225993 +0.283419 +0.283419 +0.344130
+      eigenvalues by formula:     +0.000000 +0.070123 +0.127549 +0.127549 +0.225993 +0.283419 +0.283419 +0.344130
+   iota = 60.0: largest |gradient component| 2.6e-15; largest |H - formula| 2.5e-11 (latitude block 2.5e-11, longitude block 7.3e-12, mixed block 0.0e+00); |H (0,0,0,0,1,1,1,1)| = 1.7e-11
+      eigenvalues by differences: -0.034541 -0.000000 +0.016128 +0.016128 +0.122997 +0.173666 +0.173666 +0.342462
+      eigenvalues by formula:     -0.034541 +0.000000 +0.016128 +0.016128 +0.122997 +0.173666 +0.173666 +0.342462
+   iota = 82.6: largest |gradient component| 8.7e-16; largest |H - formula| 4.4e-11 (latitude block 4.4e-11, longitude block 2.0e-11, mixed block 0.0e+00); |H (0,0,0,0,1,1,1,1)| = 1.2e-11
+      eigenvalues by differences: -0.049418 -0.009375 -0.009375 +0.000000 +0.104255 +0.144298 +0.144298 +0.346327
+      eigenvalues by formula:     -0.049418 -0.009375 -0.009375 +0.000000 +0.104255 +0.144298 +0.144298 +0.346327
+
+5. roots in s of the latitude eigenvalues, and the number of negative eigenvalues of the Hessian
+   common shift, Lambda + 2A: s = 0.0885187616 (iota = 5.0783982534 deg); value at s = 1: +1.386370
+   tilt, Lambda + A - B: s = 0.0918098487 (iota = 5.2677349305 deg), s = 0.9433174330 (iota = 70.6163547450 deg); value at s = 1: -0.043765
+   alternating, Lambda: s = 0.0930586369 (iota = 5.3395928707 deg), s = 0.6943850482 (iota = 43.9782337330 deg); value at s = 1: -0.200661
+   iota =   3.0: latitude eigenvalues common -1.19674, tilt -1.22170, alternating -1.23000; longitude +0.47504, +0.46674; negative eigenvalues: 4
+   iota =   5.2: latitude eigenvalues common +0.02866, tilt -0.01446, alternating -0.02873; longitude +0.45688, +0.44262; negative eigenvalues: 3
+   iota =   5.3: latitude eigenvalues common +0.05060, tilt +0.00666, alternating -0.00787; longitude +0.45606, +0.44153; negative eigenvalues: 1
+   iota =  20.0: latitude eigenvalues common +0.36784, tilt +0.21230, alternating +0.16564; longitude +0.34447, +0.29780; negative eigenvalues: 0
+   iota =  43.0: latitude eigenvalues common +0.33880, tilt +0.06252, alternating +0.00332; longitude +0.22372, +0.16452; negative eigenvalues: 0
+   iota =  45.0: latitude eigenvalues common +0.33900, tilt +0.05532, alternating -0.00328; longitude +0.21632, +0.15772; negative eigenvalues: 1
+   iota =  60.0: latitude eigenvalues common +0.34246, tilt +0.01613, alternating -0.03454; longitude +0.17367, +0.12300; negative eigenvalues: 1
+   iota =  75.0: latitude eigenvalues common +0.34551, tilt -0.00445, alternating -0.04694; longitude +0.15004, +0.10755; negative eigenvalues: 3
+   iota =  82.6: latitude eigenvalues common +0.34633, tilt -0.00938, alternating -0.04942; longitude +0.14430, +0.10425; negative eigenvalues: 3
+   iota =  89.0: latitude eigenvalues common +0.34659, tilt -0.01091, alternating -0.05015; longitude +0.14250, +0.10326; negative eigenvalues: 3
+
+6. fleet of fleet_2026-12-07.json at the square on the equator
+   inclination  37.867 (effective 37.867): sigma = 0.200199, Lambda = +0.096325, Lambda / (2 sigma) = +0.240575
+   inclination  38.017 (effective 38.017): sigma = 0.200280, Lambda = +0.093528, Lambda / (2 sigma) = +0.233493
+   inclination  38.050 (effective 38.050): sigma = 0.200297, Lambda = +0.092938, Lambda / (2 sigma) = +0.231999
+   inclination  38.157 (effective 38.157): sigma = 0.200356, Lambda = +0.090954, Lambda / (2 sigma) = +0.226981
+   inclination  41.928 (effective 41.928): sigma = 0.202807, Lambda = +0.028691, Lambda / (2 sigma) = +0.070736
+   inclination  41.990 (effective 41.990): sigma = 0.202853, Lambda = +0.027774, Lambda / (2 sigma) = +0.068459
+   inclination  43.017 (effective 43.017): sigma = 0.203623, Lambda = +0.013034, Lambda / (2 sigma) = +0.032005
+   inclination  44.908 (effective 44.908): sigma = 0.205119, Lambda = -0.011960, Lambda / (2 sigma) = -0.029154
+   inclination  50.284 (effective 50.284): sigma = 0.209669, Lambda = -0.069933, Lambda / (2 sigma) = -0.166771
+   inclination  97.428 (effective 82.572): sigma = 0.229330, Lambda = -0.197651, Lambda / (2 sigma) = -0.430931
+   inclination  97.652 (effective 82.348): sigma = 0.229281, Lambda = -0.197464, Lambda / (2 sigma) = -0.430614
+   inclination  97.681 (effective 82.319): sigma = 0.229275, Lambda = -0.197439, Lambda / (2 sigma) = -0.430572
+   mean of sigma at the square: 0.209424; second variation of the mean along the alternating direction: Lambda_fleet = -0.031983; second differences of the mean at h = 8e-3, 4e-3: -0.031933, -0.031970, extrapolated -0.031983
+   Hessian of the mean of sigma at the square: latitude common +0.815894, tilt +0.123275, alternating -0.007996; longitude +0.504703, +0.373432
+   mean and maximum of sigma along the two-ring family, by the latitude of the rings:
+      rings at +- 0.0000 deg: mean 0.209424, max 0.229330
+      rings at +- 2.0000 deg: mean 0.209405, max 0.229068
+      rings at +- 5.0000 deg: mean 0.209324, max 0.227701
+      rings at +-10.0000 deg: mean 0.209285, max 0.222969
+      rings at +-15.0000 deg: mean 0.210041, max 0.215606
+      rings at +-20.0000 deg: mean 0.212653, max 0.220162
+      rings at +-25.0000 deg: mean 0.218230, max 0.234435
+      rings at +-30.0000 deg: mean 0.227422, max 0.252303
+      rings at +-35.2644 deg: mean 0.239625, max 0.268917
+      rings at +-40.0000 deg: mean 0.235215, max 0.271331
+      rings at +-50.0000 deg: mean 0.191581, max 0.279027
+
+7. Gamma = -24 h0^2 + 22 h0 + h2 (2 ln(16 s) - 4 - 4 M) - 4 s / pi + 8 s^3 / (3 pi) against (2 F_s(2h) - 8 F_s(h) + 6 F_s(0)) / h^4 along the family
+   iota =  5.339593: Gamma = -1538.01388866 = zonal -383.267351 + diagonal azimuthal -2319.724678 + opposite pair +544.804336 + across rings +620.173804
+      fourth differences at h = 0.008, 0.004: -1560.283010, -1543.515026; extrapolated -1537.925698; relative difference from Gamma +5.7e-05
+   iota = 10.000000: Gamma = -175.97410449 = zonal -111.665658 + diagonal azimuthal -270.135489 + opposite pair +82.641386 + across rings +123.185656
+      fourth differences at h = 0.016, 0.008: -179.116981, -176.749101; extrapolated -175.959808; relative difference from Gamma +8.1e-05
+   iota = 20.000000: Gamma = -9.08287860 = zonal -29.218526 + diagonal azimuthal -20.558380 + opposite pair +9.908823 + across rings +30.785204
+      fourth differences at h = 0.04, 0.02: -9.587167, -9.206616; extrapolated -9.079766; relative difference from Gamma +3.4e-04
+   iota = 30.000000: Gamma = +2.57969268 = zonal -13.644201 + diagonal azimuthal -3.327873 + opposite pair +2.507808 + across rings +17.043959
+      fourth differences at h = 0.04, 0.02: +2.493003, +2.558068; extrapolated +2.579757; relative difference from Gamma +2.5e-05
+   iota = 43.978234: Gamma = +4.42135741 = zonal -6.924917 + diagonal azimuthal -0.066340 + opposite pair +0.363887 + across rings +11.048728
+      fourth differences at h = 0.04, 0.02: +4.381570, +4.411374; extrapolated +4.421309; relative difference from Gamma -1.1e-05
+   iota = 60.000000: Gamma = +4.39901955 = zonal -4.297889 + diagonal azimuthal +0.371251 + opposite pair -0.155914 + across rings +8.481572
+      fourth differences at h = 0.04, 0.02: +4.367306, +4.391057; extrapolated +4.398973; relative difference from Gamma -1.1e-05
+   iota = 82.600000: Gamma = +4.26508415 = zonal -3.163309 + diagonal azimuthal +0.392612 + opposite pair -0.230346 + across rings +7.266128
+      fourth differences at h = 0.04, 0.02: +4.236448, +4.257893; extrapolated +4.265042; relative difference from Gamma -9.9e-06
+   iota = 20.0: F_s(h) - F_s(-h) at h = 1e-2: +0.0e+00
+   iota = 60.0: F_s(h) - F_s(-h) at h = 1e-2: +0.0e+00
+
+8. the two critical inclinations
+   lower: s = 0.0930586369479065, iota = 5.3395928707487 deg, Lambda = +3.7e-16, Gamma = -1538.0138886558, critical form -1538.0138886558, dLambda/diota = +44.97866256 per rad, coefficient sqrt(-6 Lambda' / Gamma) = 0.418888816 per sqrt(rad)
+   upper: s = 0.6943850481663354, iota = 43.9782337329706 deg, Lambda = -1.7e-16, Gamma = +4.4213574120, critical form +4.4213574120, dLambda/diota = -0.75621578 per rad, coefficient sqrt(-6 Lambda' / Gamma) = 1.013026206 per sqrt(rad)
+   J(0.09) = -0.041472995, J(0.10) = +0.086509911, J(0.69) = +0.010058756, J(0.70) = -0.012861347
+
+9. stationary points of the family next to the critical inclinations (t > 0)
+   upper critical inclination 43.978234 deg; the family has a local minimum at t:
+      iota = critical +  0.25 deg: t = 0.0668928, leading order 0.0669159, ratio 0.99966; latitude of the rings 3.8298 deg; F_s(t) - F_s(0) = -3.6559e-06, -3 Lambda^2 / (2 Gamma) = -3.6418e-06, ratio 1.00387; curvature +0.006504, -2 Lambda = +0.006553, ratio 0.99257
+      iota = critical +  0.50 deg: t = 0.0945667, leading order 0.0946334, ratio 0.99929; latitude of the rings 5.4102 deg; F_s(t) - F_s(0) = -1.4474e-05, -3 Lambda^2 / (2 Gamma) = -1.4363e-05, ratio 1.00775; curvature +0.012820, -2 Lambda = +0.013013, ratio 0.98518
+      iota = critical +  1.00 deg: t = 0.1336356, leading order 0.1338318, ratio 0.99853; latitude of the rings 7.6341 deg; F_s(t) - F_s(0) = -5.6723e-05, -3 Lambda^2 / (2 Gamma) = -5.5858e-05, ratio 1.01549; curvature +0.024913, -2 Lambda = +0.025663, ratio 0.97079
+      iota = critical +  2.00 deg: t = 0.1886683, leading order 0.1892668, ratio 0.99684; latitude of the rings 10.7463 deg; F_s(t) - F_s(0) = -2.1782e-04, -3 Lambda^2 / (2 Gamma) = -2.1128e-04, ratio 1.03096; curvature +0.047093, -2 Lambda = +0.049910, ratio 0.94356
+      iota = critical +  4.00 deg: t = 0.2657257, leading order 0.2676636, ratio 0.99276; latitude of the rings 15.0489 deg; F_s(t) - F_s(0) = -8.0338e-04, -3 Lambda^2 / (2 Gamma) = -7.5667e-04, ratio 1.06172; curvature +0.084509, -2 Lambda = +0.094453, ratio 0.89471
+   lower critical inclination 5.339593 deg; the family has a local maximum at t:
+      iota = critical +  0.01 deg: t = 0.0055366, leading order 0.0055340, ratio 1.00047; latitude of the rings 0.3172 deg; F_s(t) - F_s(0) = +5.9999e-08, -3 Lambda^2 / (2 Gamma) = +5.9701e-08, ratio 1.00498; curvature -0.015682, -2 Lambda = -0.015648, ratio 1.00215
+      iota = critical +  0.02 deg: t = 0.0078336, leading order 0.0078262, ratio 1.00094; latitude of the rings 0.4488 deg; F_s(t) - F_s(0) = +2.3958e-07, -3 Lambda^2 / (2 Gamma) = +2.3721e-07, ratio 1.00998; curvature -0.031322, -2 Lambda = -0.031191, ratio 1.00420
+      iota = critical +  0.05 deg: t = 0.0124033, leading order 0.0123744, ratio 1.00234; latitude of the rings 0.7106 deg; F_s(t) - F_s(0) = +1.4896e-06, -3 Lambda^2 / (2 Gamma) = +1.4532e-06, ratio 1.02508; curvature -0.077999, -2 Lambda = -0.077201, ratio 1.01034
+      iota = critical +  0.10 deg: t = 0.0175816, leading order 0.0175000, ratio 1.00467; latitude of the rings 1.0073 deg; F_s(t) - F_s(0) = +5.9073e-06, -3 Lambda^2 / (2 Gamma) = +5.6229e-06, ratio 1.05059; curvature -0.154987, -2 Lambda = -0.151860, ratio 1.02059
+   upper branch at critical + 0.5 deg, t = 0.094567: largest |gradient component| in the eight coordinates 2.1e-08; |H (rotation)| = 5.5e-07; eigenvalues +0.000001 +0.003206 +0.056493 +0.056493 +0.155446 +0.218662 +0.218662 +0.335386; negative eigenvalues: 0
+      the square at the same inclination: eigenvalues -0.001626 +0.000001 +0.057144 +0.057144 +0.159438 +0.218209 +0.218209 +0.338932; negative eigenvalues: 1
+   upper branch at critical + 2.0 deg, t = 0.188668: largest |gradient component| in the eight coordinates 5.2e-08; |H (rotation)| = 5.7e-07; eigenvalues +0.000001 +0.011773 +0.050103 +0.050103 +0.139918 +0.214073 +0.214073 +0.325613; negative eigenvalues: 0
+      the square at the same inclination: eigenvalues -0.006238 +0.000001 +0.052008 +0.052008 +0.154618 +0.212864 +0.212864 +0.339140; negative eigenvalues: 1
+   lower branch at critical + 0.01 deg, t = 0.005537: largest |gradient component| in the eight coordinates 1.6e-07; |H (rotation)| = 7.6e-09; eigenvalues -0.003934 +0.000000 +0.011065 +0.011065 +0.055478 +0.440883 +0.455779 +0.455779; negative eigenvalues: 1
+      the square at the same inclination: eigenvalues +0.000000 +0.001942 +0.016609 +0.016609 +0.060953 +0.440988 +0.455656 +0.455656; negative eigenvalues: 0
+   lower branch at critical + 0.03 deg, t = 0.009599: largest |gradient component| in the eight coordinates 8.0e-07; |H (rotation)| = 2.2e-08; eigenvalues -0.011773 +0.000000 +0.003947 +0.003947 +0.048653 +0.440457 +0.455850 +0.455850; negative eigenvalues: 1
+      the square at the same inclination: eigenvalues +0.000000 +0.005788 +0.020509 +0.020509 +0.065016 +0.440771 +0.455492 +0.455492; negative eigenvalues: 0
+   lower branch at critical + 0.05 deg, t = 0.012403: largest |gradient component| in the eight coordinates 1.6e-06; |H (rotation)| = 3.5e-08; eigenvalues -0.019567 -0.003121 -0.003121 +0.000000 +0.041862 +0.440031 +0.455908 +0.455908; negative eigenvalues: 3
+      the square at the same inclination: eigenvalues +0.000000 +0.009588 +0.024361 +0.024361 +0.069032 +0.440553 +0.455328 +0.455328; negative eigenvalues: 0
+   lower branch at critical + 0.1 deg, t = 0.017582: largest |gradient component| in the eight coordinates 4.1e-06; |H (rotation)| = 6.3e-08; eigenvalues -0.038875 -0.020594 -0.020594 +0.000000 +0.025028 +0.438969 +0.455996 +0.455996; negative eigenvalues: 3
+      the square at the same inclination: eigenvalues +0.000000 +0.018875 +0.033782 +0.033782 +0.078860 +0.440010 +0.454918 +0.454918; negative eigenvalues: 0

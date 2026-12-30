@@ -1,0 +1,67 @@
+1. fleet, track pipeline: sigma_ls mean / max ; CV_eps mean / max
+   Peirce                       0.211 / 0.234 ; 0.279 / 0.314   sigma_ls SSO group 0.233, mid-inclination group 0.204
+   Lee edge-up                  0.239 / 0.271 ; 0.325 / 0.386   sigma_ls SSO group 0.186, mid-inclination group 0.257
+   Lee vertex-up                0.201 / 0.233 ; 0.264 / 0.306   sigma_ls SSO group 0.220, mid-inclination group 0.195
+   M* = M(58.6, 56.6)           0.172 / 0.201 ; 0.227 / 0.272   sigma_ls SSO group 0.197, mid-inclination group 0.164
+   M regular = M(54.74, 54.74)  0.176 / 0.197 ; 0.235 / 0.272   sigma_ls SSO group 0.194, mid-inclination group 0.170
+
+2. dispersion of ln k by inclination, occupancy measure
+   i [deg]         Peirce    Lee edge-up  Lee vertex-up  M* = M(58.6,   M regular = M
+         0          0.453          0.025          0.127          0.413          0.404
+         5          0.326          0.035          0.135          0.327          0.317
+        15          0.232          0.082          0.199          0.243          0.233
+        30          0.199          0.192          0.231          0.177          0.171
+        38          0.200          0.269          0.204          0.162          0.163
+        45          0.205          0.247          0.186          0.163          0.172
+        50          0.209          0.230          0.176          0.175          0.192
+        55          0.214          0.216          0.168          0.198          0.229
+        65          0.221          0.197          0.163          0.228          0.220
+        75          0.227          0.188          0.182          0.209          0.202
+      82.6          0.229          0.185          0.223          0.199          0.194
+        90          0.230          0.184          0.318          0.196          0.192
+
+3. tilted Lee edge-up against M regular
+   largest distance from a tilted-Lee vertex to the nearest M-regular point: 0.000390 deg
+
+4. distance to the nearest land (Natural Earth 110m), degrees
+   Peirce                         5.1   7.3  16.0   9.1
+   Lee edge-up                    0.0  21.9  19.9  13.4
+   Lee vertex-up                  6.4  11.3   0.4  39.9
+   M* = M(58.6, 56.6)             6.0  13.1   6.3  18.9
+   M regular = M(54.74, 54.74)    8.1  15.5   5.0  19.0
+
+5. ground-speed term along the tracks: ln s = ln k + ln v
+   std(ln v) per satellite: min 0.0025  max 0.0065
+   Peirce                       sigma(ln s) - sigma(ln k): +0.0015 .. +0.0044   corr(ln k, ln v): +0.27 .. +0.81   fleet mean 0.2087 -> 0.2111   fleet max 0.2293 -> 0.2336
+   Lee edge-up                  sigma(ln s) - sigma(ln k): -0.0006 .. +0.0008   corr(ln k, ln v): -0.24 .. +0.13   fleet mean 0.2394 -> 0.2392   fleet max 0.2711 -> 0.2706
+   Lee vertex-up                sigma(ln s) - sigma(ln k): -0.0021 .. +0.0015   corr(ln k, ln v): -0.33 .. +0.34   fleet mean 0.2010 -> 0.2011   fleet max 0.2330 -> 0.2328
+   M* = M(58.6, 56.6)           sigma(ln s) - sigma(ln k): -0.0006 .. +0.0005   corr(ln k, ln v): -0.13 .. +0.12   fleet mean 0.1718 -> 0.1719   fleet max 0.2012 -> 0.2007
+   M regular = M(54.74, 54.74)  sigma(ln s) - sigma(ln k): +0.0001 .. +0.0005   corr(ln k, ln v): -0.00 .. +0.12   fleet mean 0.1759 -> 0.1762   fleet max 0.1972 -> 0.1973
+
+6. fleet aggregation, track measure, dispersion of ln k: mean of per-satellite values / max / pooled (mixture) measure
+   Peirce                       0.2087 / 0.2293 / 0.2171
+   Lee edge-up                  0.2394 / 0.2711 / 0.2426
+   Lee vertex-up                0.2010 / 0.2330 / 0.2022
+   M* = M(58.6, 56.6)           0.1718 / 0.2012 / 0.1732
+   M regular = M(54.74, 54.74)  0.1759 / 0.1972 / 0.1766
+
+7. closest approach of a track sample (step midpoint) to a cone point, degrees
+   Peirce                       0.1050
+   Lee edge-up                  0.0049
+   Lee vertex-up                0.2252
+   M* = M(58.6, 56.6)           0.2275
+   M regular = M(54.74, 54.74)  0.2872
+
+8. equatorial orbit on Peirce: ln k = -(1/2) ln|2 sin 2 lam|, dispersion pi / (4 sqrt 3) = 0.4534
+      360 longitudes, none on a cone point: 0.4324
+     3600 longitudes, none on a cone point: 0.4504
+    36000 longitudes, none on a cone point: 0.4530
+   360000 longitudes, none on a cone point: 0.4534
+   90 longitudes, one at 90 deg exactly (argument of the logarithm floored at 1e-300): 25.36
+
+9. fleet occupancy objectives, quadrature 96 x 96 -> 720 x 1440: mean ; max
+   Peirce                       0.2079 -> 0.2094 ; 0.2281 -> 0.2293
+   Lee edge-up                  0.2380 -> 0.2396 ; 0.2663 -> 0.2689
+   Lee vertex-up                0.2005 -> 0.2016 ; 0.2221 -> 0.2228
+   M* = M(58.6, 56.6)           0.1723 -> 0.1725 ; 0.1982 -> 0.1992
+   M regular = M(54.74, 54.74)  0.1739 -> 0.1748 ; 0.1935 -> 0.1945

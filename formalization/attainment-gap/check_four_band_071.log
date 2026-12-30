@@ -1,0 +1,10 @@
+Python 3.13.18 NumPy 2.5.3 python-flint 0.9.0 FLINT 3.6.0 Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39
+kappa=4 modes=4 panels=256 angles=48 field_scale=16384 bits=96
+C compiler cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+  latitude_cells=8 tested=330 zonal=76 angular=0 refine=254 min_units=1119454
+  latitude_cells=16 tested=3116 zonal=534 angular=475 refine=2107 min_units=1051537
+  latitude_cells=32 tested=29530 zonal=535 angular=25940 refine=3055 min_units=1048789
+  latitude_cells=64 tested=44699 zonal=0 angular=44699 refine=0 min_units=1725182
+s=[700/1000,710/1000] tested=77675 zonal=1145 angular=71114 unresolved=0 min_units=1048789
+coverage=[700/1000,710/1000] slabs=1 zonal=1145 angular=71114 longitude_cells_covered=7864639488 unresolved=0 minimum=1048789/268435456 runtime_seconds=1.838
+PASS

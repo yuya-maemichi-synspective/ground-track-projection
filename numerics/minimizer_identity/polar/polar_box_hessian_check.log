@@ -1,0 +1,16 @@
+eigenvalues [0.0042  0.0042  0.03259 0.06083 0.12199 0.12199 0.25966]
+  vec 0: t [ 0.022 -0.022 -0.625  0.625]  lam [ 0.33  -0.33  -0.011  0.011]
+  vec 1: t [-0.625  0.625 -0.022  0.022]  lam [ 0.011 -0.011  0.33  -0.33 ]
+  vec 2: t [-0.  0. -0.  0.]  lam [-0.5 -0.5  0.5  0.5]
+  vec 3: t [-0.5 -0.5  0.5  0.5]  lam [ 0. -0. -0. -0.]
+  vec 4: t [-0.028  0.028 -0.33   0.33 ]  lam [-0.623  0.623 -0.052  0.052]
+  vec 5: t [ 0.33  -0.33  -0.028  0.028]  lam [-0.052  0.052  0.623 -0.623]
+  vec 6: t [-0.5 -0.5 -0.5 -0.5]  lam [-0.  0.  0.  0.]
+delta 1e-04: half-widths [0.262 0.262 0.094 0.069 0.049 0.049 0.033]
+   smallest eigenvalue of the reduced Hessian over 150 points of the box: min -0.00021, median 0.00236;  V - V(y0) on corners: min 7.99e-04
+delta 3e-04: half-widths [0.454 0.454 0.163 0.119 0.084 0.084 0.058]
+   smallest eigenvalue of the reduced Hessian over 150 points of the box: min -0.00469, median 0.00095;  V - V(y0) on corners: min 2.03e-03
+delta 1e-03: half-widths [0.828 0.828 0.297 0.218 0.154 0.154 0.105]
+   smallest eigenvalue of the reduced Hessian over 150 points of the box: min -0.01702, median -0.00273;  V - V(y0) on corners: min 4.92e-03
+delta 2e-03: half-widths [1.171 1.171 0.42  0.308 0.217 0.217 0.149]
+   smallest eigenvalue of the reduced Hessian over 150 points of the box: min -0.03578, median -0.00593;  V - V(y0) on corners: min 9.79e-03

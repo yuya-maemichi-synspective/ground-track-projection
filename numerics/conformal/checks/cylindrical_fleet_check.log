@@ -1,0 +1,29 @@
+smallest distance of a track from a pole: 7.39 deg
+1. the map tuned to one orbit: sigma_ls on the circular model, stepped in time, and on the 24 h track
+   STRIX-1   i =  97.4284  q = 0.06459  kappa =  60.8251  model 2.2e-06, speed / |sec i - q| in [0.999988, 1.000000];  track 0.0042
+   STRIX-3   i =  97.6808  q = 0.06571  kappa =  56.9637  model 2.0e-06, speed / |sec i - q| in [0.999989, 1.000000];  track 0.0045
+   STRIX-4   i =  43.0173  q = 0.06623  kappa =   1.6895  model 6.5e-08, speed / |sec i - q| in [1.000000, 1.000000];  track 0.0033
+   STRIX-2   i =  97.6519  q = 0.06620  kappa =  57.3958  model 2.1e-06, speed / |sec i - q| in [0.999989, 1.000000];  track 0.0054
+   STRIX-5   i =  41.9280  q = 0.06763  kappa =   1.6248  model 6.0e-08, speed / |sec i - q| in [1.000000, 1.000000];  track 0.0062
+   STRIX-6   i =  50.2842  q = 0.06762  kappa =   2.2376  model 1.0e-07, speed / |sec i - q| in [1.000000, 1.000000];  track 0.0031
+   STRIX-7   i =  44.9085  q = 0.06771  kappa =   1.8024  model 7.3e-08, speed / |sec i - q| in [1.000000, 1.000000];  track 0.0034
+   STRIX-8   i =  41.9900  q = 0.06763  kappa =   1.6282  model 6.0e-08, speed / |sec i - q| in [1.000000, 1.000000];  track 0.0017
+   STRIX-9   i =  38.0495  q = 0.06781  kappa =   1.4404  model 4.6e-08, speed / |sec i - q| in [1.000000, 1.000000];  track 0.0041
+   STRIX-10  i =  38.1574  q = 0.06775  kappa =   1.4450  model 4.7e-08, speed / |sec i - q| in [1.000000, 1.000000];  track 0.0053
+   STRIX-12  i =  37.8667  q = 0.06774  kappa =   1.4330  model 4.6e-08, speed / |sec i - q| in [1.000000, 1.000000];  track 0.0032
+   STRIX-13  i =  38.0175  q = 0.06776  kappa =   1.4392  model 4.6e-08, speed / |sec i - q| in [1.000000, 1.000000];  track 0.0048
+2. one kappa for each group, minimizing the mean on the circular model
+   38-50 group: kappa = 1.62  model mean 0.0084  tracks mean 0.0100 max 0.0287  meridian / parallel scale at the equator 1.62
+   SSO group: kappa = 57.39  model mean 0.0024  tracks mean 0.0055 max 0.0060  meridian / parallel scale at the equator 7.64
+3. the two stored maps on the 24 h tracks
+   chosen for the mean: h / sec at the equator 1.645; ln h^2 -2.23 at 75.25 deg, below -10 at 75.50 deg, at most -9.72 from there to 82.50 deg, 3.06 at the last node; highest latitude of a track 82.61 deg, last node 82.75 deg
+      sigma_ls  mean 0.0947  SSO group 0.3453  38-50 group 0.0112  max 0.3492
+      CV        mean 0.1422  SSO group 0.5353  38-50 group 0.0112  max 0.5457
+      against the stored values on SGP4 tracks: largest difference 2.0e-05
+   chosen for the max: h / sec at the equator 3.125; ln h^2 -0.14 at 79.00 deg, below -10 at 79.25 deg, at most -12.43 from there to 82.50 deg, 2.80 at the last node; highest latitude of a track 82.61 deg, last node 82.75 deg
+      sigma_ls  mean 0.1729  SSO group 0.1720  38-50 group 0.1732  max 0.1756
+      CV        mean 0.1727  SSO group 0.2172  38-50 group 0.1578  max 0.2238
+      against the stored values on SGP4 tracks: largest difference 9.8e-06
+4. Mercator on the same tracks
+      sigma_ls  mean 0.2246  SSO group 0.5917  38-50 group 0.1022  max 0.5968
+      CV        mean 0.2694  SSO group 0.7688  38-50 group 0.1029  max 0.7775

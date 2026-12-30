@@ -1,0 +1,7 @@
+a [1.2757759 +/- 7.71e-9] b [5.9895833 +/- 3.34e-8] bound of |f_2''| [10.132812 +/- 5.01e-7] second derivative in a phase [115.49301 +/- 2.20e-6]
+ unresolved b=2175,2176 c=1919,1920 corner=-3.16224366994e-05 allowance=1.7648227932e-05
+unresolved
+FAIL
+runtime_seconds=2.3
+FAIL
+exit=1

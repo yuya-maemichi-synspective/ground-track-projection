@@ -1,0 +1,20 @@
+1. band points of the equatorial-pair family: projection bound with 40 modes less V_s(A_M); two-mode term of the earlier lemma; three-mode term; sum
+   s = 0.77: +0.000082; 0.000232; 0.001488; +0.001570; min_Ce V_s - V_s(A_M) = +0.001724; q = 0.01843, 0.00482, 0.00181
+   s = 0.775: -0.000826; 0.000248; 0.001438; +0.000612; min_Ce V_s - V_s(A_M) = +0.000763; q = 0.01846, 0.00478, 0.00179
+   s = 0.777: -0.001203; 0.000255; 0.001419; +0.000216; min_Ce V_s - V_s(A_M) = +0.000366; q = 0.01846, 0.00476, 0.00178
+   s = 0.7775: -0.001298; 0.000257; 0.001414; +0.000116; min_Ce V_s - V_s(A_M) = +0.000266; q = 0.01847, 0.00476, 0.00178
+   s = 0.778: -0.001394; 0.000258; 0.001409; +0.000016; min_Ce V_s - V_s(A_M) = +0.000166; q = 0.01847, 0.00476, 0.00177
+2. the variance less the three-mode bound, 12 random configurations with a cone point in each cap
+   smallest difference 0.013220
+3. the bound on a square and a cell of the longitude difference, against 400 sampled values each, 300 random cases
+   smallest sampled value less the bound 1.064e-05
+4. F_40 less the three-mode bound, 200 random points with the cap coefficients in the unit disk
+   smallest difference 1.09e-02
+5. second differences of F_40, step 1e-3, 300 random points with 0.771 <= s <= 0.7765
+   largest in a band phase 0.30 (constant 49); in s 2.21 (constant 740)
+6. smallest value less V_s(A_M) of the larger of the three-mode bound and L_(s,2), 12 descents each; the margin of the enclosure is 2^-15 = 0.0000305
+   s = 0.77: +0.001553 at (-0.000, +0.000, 231.2 deg)
+   s = 0.775: +0.000593 at (-0.000, +0.000, 129.5 deg)
+   s = 0.777: +0.000197 at (+0.000, -0.000, 230.3 deg)
+   s = 0.7775: +0.000097 at (+0.000, -0.000, 230.2 deg)
+   s = 0.778: -0.000004 at (-0.000, -0.000, 230.1 deg)

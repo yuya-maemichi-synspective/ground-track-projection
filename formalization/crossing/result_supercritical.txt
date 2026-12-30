@@ -1,0 +1,9 @@
+mpmath 1.3.0, 30 digits, 64 panels, bisection depth at most 3
+analytic arithmetic: bound of G' on 3/2 <= w < pi/2: -78968/814275
+rising strip: domain 69/100 1 0 3/4; 142 rectangles, exact coverage; 142 rising (smallest lower bound 1.411e-02); 0 bisected (142 rectangles used); 2.2 s
+phase [3/4,3/4]: domain 69/100 1 3/4 3/4; 26 rectangles, exact coverage; 26 positive (smallest lower bound 2.437e-02); 0 bisected (26 rectangles used); 2.5 s
+phase [3/4,1]: domain 69/100 1 3/4 1; 1129 rectangles, exact coverage; 1129 positive (smallest lower bound 1.921e-02); 0 bisected (1129 rectangles used); 23.8 s
+phase [1,5/4]: domain 69/100 1 1 5/4; 326 rectangles, exact coverage; 284 positive (smallest lower bound 2.127e-02), 42 descending (smallest lower bound 1.621e-02); 0 bisected (326 rectangles used); 6.3 s
+phase [5/4,3/2]: domain 69/100 1 5/4 3/2; 88 rectangles, exact coverage; 63 descending (smallest lower bound 2.088e-02), 25 positive (smallest lower bound 3.511e-02); 0 bisected (88 rectangles used); 1.4 s
+redundant fixed phase 1: domain 69/100 1 1 1; 27 rectangles, exact coverage; 27 positive (smallest lower bound 5.659e-02); 0 bisected (27 rectangles used); 0.5 s
+PASS

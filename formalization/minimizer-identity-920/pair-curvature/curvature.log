@@ -1,0 +1,7 @@
+Python 3.13.18 python-flint 0.9.0
+precision 96 J 1024 M 24 N 128
+angular boxes 7200 minimum lower endpoint [2.64292460714 +/- 4.28e-12]
+radial corners 131072 maximum error in grid units 23/16
+Hessian cells 32640 signed matrices 131584
+Schur minima of lower endpoints [0.0461515361520 +/- 1.17e-14] [0.00879454650586 +/- 1.32e-15]
+PASS

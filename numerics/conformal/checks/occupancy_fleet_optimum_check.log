@@ -1,0 +1,16 @@
+1. F_mean at alpha 58.46544, beta 57.60720
+   F_mean 0.17236352  standard deviations {'STRIX-1': np.float64(0.199354), 'STRIX-3': np.float64(0.199579), 'STRIX-4': np.float64(0.161479), 'STRIX-2': np.float64(0.199553), 'STRIX-5': np.float64(0.160881), 'STRIX-6': np.float64(0.176447), 'STRIX-7': np.float64(0.163454), 'STRIX-8': np.float64(0.160905), 'STRIX-9': np.float64(0.161656), 'STRIX-10': np.float64(0.161577), 'STRIX-12': np.float64(0.161797), 'STRIX-13': np.float64(0.16168)}
+   gradient, eight coordinates [ 0.  0. -0.  0.  0. -0. -0. -0.]
+   eigenvalues of the Hessian [0.000001 0.023681 0.090812 0.123338 0.228724 0.329539 0.56262  0.64771 ]
+   with the last longitude fixed [0.008273 0.090812 0.123338 0.201413 0.267825 0.56262  0.64771 ]
+2. F_max at alpha 54.61413, beta 52.31149
+   standard deviations, descending [('STRIX-3', 0.1938336), ('STRIX-6', 0.19383359), ('STRIX-2', 0.19381312), ('STRIX-1', 0.19365734)]
+   gradients on the family [-0.073354 -0.00502 ] [0.009146 0.000626]  weight from each component [np.float64(0.110862351172148), np.float64(0.11086278640399842)]
+   weighted gradient, eight coordinates [-0. -0.  0.  0.  0. -0. -0. -0.]
+   STRIX-6: first derivative along p 0.00e+00; second derivative on the line 0.007827, on the curve -0.006844, line + g.d -0.006844
+   STRIX-3: first derivative along p 0.00e+00; second derivative on the line -0.006028, on the curve -0.004199, line + g.d -0.004199
+   weighted Hessian on the family, eigenvalues [0.120371 0.286515]  in eight coordinates [-0.001665  0.        0.031454  0.042786  0.060185  0.106503  0.143257  0.265809]
+   z = +0.020: F_max changes by -2.157e-06
+   z = +0.010: F_max changes by -5.410e-07
+   z = -0.010: F_max changes by -5.410e-07
+   z = +0.005: F_max changes by -1.354e-07

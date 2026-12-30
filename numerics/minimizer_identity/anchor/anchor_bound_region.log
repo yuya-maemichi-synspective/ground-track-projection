@@ -1,0 +1,12 @@
+N = 20: smallest bound less V_REF -0.000168 at xi [-0.3676 -0.3676 -0.3676], longitudes [120. 240.] deg
+   xi_1        bound = V_REF at +0.0536 and -0.0523
+   xi_2        bound = V_REF at +0.0536 and -0.0523
+   xi_3        bound = V_REF at +0.0536 and -0.0523
+   longitude 2 bound = V_REF at +0.0703 and -0.0703
+   longitude 3 bound = V_REF at +0.0703 and -0.0703
+N = 40: smallest bound less V_REF -0.000044 at xi [-0.3677 -0.3677 -0.3677], longitudes [120. 240.] deg
+   xi_1        bound = V_REF at +0.0276 and -0.0272
+   xi_2        bound = V_REF at +0.0276 and -0.0272
+   xi_3        bound = V_REF at +0.0276 and -0.0272
+   longitude 2 bound = V_REF at +0.0370 and -0.0370
+   longitude 3 bound = V_REF at +0.0370 and -0.0370

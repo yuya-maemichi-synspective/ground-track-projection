@@ -1,0 +1,122 @@
+1. E[sgn(y - X) ln(4 |X - y|)]: quadrature minus p ln(2 s) + (2 / pi) Cl2(pi - 2 w)
+   largest |difference| over s in (0.05, 0.2, 0.7, 0.99), w in [0.02, 0.2, 0.6, 1.0, 1.3, 1.5, 1.56] : 3.3e-14
+
+2. G(w) against F_s'(t(w)) / p
+   s = 0.050000: largest |difference| 5.0e-14; G(1e-4) = -0.44016940, pi s Lambda / 2 = -0.44016940; G(pi/2 - 1e-7) = -1.80084999, F_s'(beta) = -1.80085208
+   s = 0.093059: largest |difference| 6.8e-14; G(1e-4) = -0.00000000, pi s Lambda / 2 = -0.00000000; G(pi/2 - 1e-7) = -1.33120050, F_s'(beta) = -1.33120258
+   s = 0.150000: largest |difference| 7.7e-14; G(1e-4) = +0.24612464, pi s Lambda / 2 = +0.24612465; G(pi/2 - 1e-7) = -1.03640117, F_s'(beta) = -1.03640324
+   s = 0.200000: largest |difference| 9.9e-14; G(1e-4) = +0.33818312, pi s Lambda / 2 = +0.33818313; G(pi/2 - 1e-7) = -0.89330039, F_s'(beta) = -0.89330233
+   s = 0.500000: largest |difference| 1.4e-14; G(1e-4) = +0.22029859, pi s Lambda / 2 = +0.22029859; G(pi/2 - 1e-7) = -0.58289921, F_s'(beta) = -0.58290124
+   s = 0.694385: largest |difference| 9.4e-15; G(1e-4) = +0.00000000, pi s Lambda / 2 = +0.00000000; G(pi/2 - 1e-7) = -0.45606151, F_s'(beta) = -0.45606353
+   s = 0.900000: largest |difference| 2.1e-13; G(1e-4) = -0.22216452, pi s Lambda / 2 = -0.22216452; G(pi/2 - 1e-7) = -0.26208913, F_s'(beta) = -0.26209113
+   s = 0.990000: largest |difference| 4.8e-15; G(1e-4) = -0.30644844, pi s Lambda / 2 = -0.30644845; G(pi/2 - 1e-7) = -0.08285181, F_s'(beta) = -0.08285378
+
+3. G'(w): sum of the five parts against a central difference (step 1e-5); largest part minus its bound (negative: bound holds)
+   s = 0.05: largest |sum - difference quotient| 4.0e-09; Clausen -1.07e-06, regular -6.67e-05, ordinate -7.90e-06, zonal -1.27e-03, hyperbolic -1.59e-06
+   s = 0.2: largest |sum - difference quotient| 3.9e-09; Clausen -1.07e-06, regular -1.08e-03, ordinate -5.10e-04, zonal -5.09e-03, hyperbolic -4.10e-04
+   s = 0.5: largest |sum - difference quotient| 3.9e-09; Clausen -1.07e-06, regular -7.60e-03, ordinate -8.73e-03, zonal -1.27e-02, hyperbolic -2.33e-02
+   s = 0.9: largest |sum - difference quotient| 3.9e-09; Clausen -1.07e-06, regular -1.31e-01, ordinate -1.11e-01, zonal -2.29e-02, hyperbolic -2.60e+00
+
+4. the coefficient in G'(w) <= w (-2/3 + bound(s))
+   bound(1/5) = 0.4794891593930321; 2/3 - bound(1/5) = 0.187178; increasing on s = 0.001 ... 0.999: True
+   with pi < 4, exact rationals at s = 1/5: 5/18 = 5/18: True; 25/96 = 25/96: True; 337/292032 < 1/500: True; 5/18 + 25/96 + 1/500 = 19447/36000 < 2/3: True
+   s = 0.020000: G'(w) / w on 40 phases between -2.2485 and -0.6695; certificate -2/3 + bound = -0.6433
+   s = 0.050000: G'(w) / w on 40 phases between -2.2259 and -0.6667; certificate -2/3 + bound = -0.5991
+   s = 0.093059: G'(w) / w on 40 phases between -2.1943 and -0.6491; certificate -2/3 + bound = -0.5155
+   s = 0.150000: G'(w) / w on 40 phases between -2.1538 and -0.6028; certificate -2/3 + bound = -0.3644
+   s = 0.200000: G'(w) / w on 40 phases between -2.1194 and -0.5422; certificate -2/3 + bound = -0.1872
+
+5. stationary members, s <= 1/5
+   s = 0.030000 (1.719 deg): G(0) = -0.865072, sign changes 0; largest G on the grid -0.865563
+   s = 0.060000 (3.440 deg): G(0) = -0.300371, sign changes 0; largest G on the grid -0.300858
+   s = 0.090000 (5.164 deg): G(0) = -0.020736, sign changes 0; largest G on the grid -0.021214
+   s = 0.092959 (5.334 deg): G(0) = -0.000661, sign changes 0; largest G on the grid -0.001137
+   s = 0.093159 (5.345 deg): G(0) = +0.000660, sign changes 1; root w = 0.04509024, t = 0.00419915, rings at 0.2406 deg; F_s'' = p G' / t' = -0.009028, difference quotient of F_s' -0.009031; scan of occupancy_tworing: 1 root(s), |t difference| 8.7e-16
+   s = 0.094000 (5.394 deg): G(0) = +0.006167, sign changes 1; root w = 0.13780101, t = 0.01291306, rings at 0.7398 deg; F_s'' = p G' / t' = -0.084455, difference quotient of F_s' -0.084457; scan of occupancy_tworing: 1 root(s), |t difference| 1.4e-15
+   s = 0.100000 (5.739 deg): G(0) = +0.043255, sign changes 1; root w = 0.36412856, t = 0.03562858, rings at 2.0409 deg; F_s'' = p G' / t' = -0.595843, difference quotient of F_s' -0.595847; scan of occupancy_tworing: 1 root(s), |t difference| 5.0e-16
+   s = 0.120000 (6.892 deg): G(0) = +0.143692, sign changes 1; root w = 0.66070767, t = 0.07377464, rings at 4.2231 deg; F_s'' = p G' / t' = -2.010575, difference quotient of F_s' -2.010584; scan of occupancy_tworing: 1 root(s), |t difference| 5.7e-16
+   s = 0.150000 (8.627 deg): G(0) = +0.246125, sign changes 1; root w = 0.86511401, t = 0.11467543, rings at 6.5561 deg; F_s'' = p G' / t' = -3.490109, difference quotient of F_s' -3.490125; scan of occupancy_tworing: 1 root(s), |t difference| 1.7e-16
+   s = 0.180000 (10.370 deg): G(0) = +0.310245, sign changes 1; root w = 0.97831523, t = 0.15044526, rings at 8.5875 deg; F_s'' = p G' / t' = -4.412726, difference quotient of F_s' -4.412748; scan of occupancy_tworing: 1 root(s), |t difference| 1.4e-14
+   s = 0.200000 (11.537 deg): G(0) = +0.338183, sign changes 1; root w = 1.02957521, t = 0.17312521, rings at 9.8702 deg; F_s'' = p G' / t' = -4.798088, difference quotient of F_s' -4.798113; scan of occupancy_tworing: 1 root(s), |t difference| 5.6e-16
+
+6. outside the certified range (observations)
+   s = 0.250000: largest G'(w) / w on 40 phases -0.4644, sign changes of G'  0, sign changes of G 1; -2/3 + bound = +0.0416
+   s = 0.300000: largest G'(w) / w on 40 phases -0.3711, sign changes of G'  0, sign changes of G 1; -2/3 + bound = +0.3357
+   s = 0.400000: largest G'(w) / w on 40 phases -0.1432, sign changes of G'  0, sign changes of G 1; -2/3 + bound = +1.2108
+   s = 0.500000: largest G'(w) / w on 40 phases +0.1312, sign changes of G'  1, sign changes of G 1; -2/3 + bound = +2.7517
+   s = 0.600000: largest G'(w) / w on 40 phases +0.4447, sign changes of G'  1, sign changes of G 1; -2/3 + bound = +5.7310
+   s = 0.650000: largest G'(w) / w on 40 phases +0.6148, sign changes of G'  1, sign changes of G 1; -2/3 + bound = +8.3439
+   s = 0.694385: largest G'(w) / w on 40 phases +0.7732, sign changes of G'  1, sign changes of G 1; -2/3 + bound = +11.8844
+   s = 0.720000: largest G'(w) / w on 40 phases +0.8679, sign changes of G'  1, sign changes of G 2; -2/3 + bound = +14.7746
+   s = 0.800000: largest G'(w) / w on 40 phases +1.1806, sign changes of G'  1, sign changes of G 2; -2/3 + bound = +32.4409
+   s = 0.900000: largest G'(w) / w on 40 phases +1.6155, sign changes of G'  1, sign changes of G 2; -2/3 + bound = +144.6244
+   on s = 0.20 ... 0.69 (50 values), G' > 0 at some grid phase first at s = 0.460
+
+7. F_s(0) against V_s(A_M), s_- < s <= s_+; bounds F_s(0) >= ((1 - s) / (1 + s))^4 / 8 and V_s(A_M) <= pi^2 tan^4(iota/2) / 12
+   s = 0.0931: F_s(0) = 1.029906e-01, V_s(A_M) = 2.368241e-06, ratio 43488.21; lower bound of F_s(0) 5.922541e-02, upper bound of V_s(A_M) 3.895595e-06
+   s = 0.1: F_s(0) = 9.934205e-02, V_s(A_M) = 3.156531e-06, ratio 31471.91; lower bound of F_s(0) 5.601564e-02, upper bound of V_s(A_M) 5.192277e-06
+   s = 0.15: F_s(0) = 7.860427e-02, V_s(A_M) = 1.618355e-05, ratio 4857.05; lower bound of F_s(0) 3.730735e-02, upper bound of V_s(A_M) 2.662065e-05
+   s = 0.2: F_s(0) = 6.479511e-02, V_s(A_M) = 5.207384e-05, ratio 1244.29; lower bound of F_s(0) 2.469136e-02, upper bound of V_s(A_M) 8.565581e-05
+   s = 0.3: F_s(0) = 4.894983e-02, V_s(A_M) = 2.778889e-04, ratio 176.15; lower bound of F_s(0) 1.050821e-02, upper bound of V_s(A_M) 4.570454e-04
+   s = 0.4: F_s(0) = 4.186785e-02, V_s(A_M) = 9.492205e-04, ratio 44.11; lower bound of F_s(0) 4.216993e-03, upper bound of V_s(A_M) 1.560664e-03
+   s = 0.45: F_s(0) = 4.025072e-02, V_s(A_M) = 1.597859e-03, ratio 25.19; lower bound of F_s(0) 2.587550e-03, upper bound of V_s(A_M) 2.626273e-03
+   s = 0.5: F_s(0) = 3.950641e-02, V_s(A_M) = 2.580717e-03, ratio 15.31; lower bound of F_s(0) 1.543210e-03, upper bound of V_s(A_M) 4.239633e-03
+   s = 0.6: F_s(0) = 3.987964e-02, V_s(A_M) = 6.191997e-03, ratio 6.44; lower bound of F_s(0) 4.882812e-04, upper bound of V_s(A_M) 1.015391e-02
+   s = 0.6943850481663: F_s(0) = 4.176800e-02, V_s(A_M) = 1.338350e-02, ratio 3.12; lower bound of F_s(0) 1.323000e-04, upper bound of V_s(A_M) 2.186787e-02
+
+8. s <= 1/3: G'(w) / w on 40 phases against bound1(s) - 2/3
+   bound1(1/3) = 0.6429701730, 2/3 - bound1(1/3) = 0.023696; nondecreasing on s = 0.001 ... 0.707: True
+   s = 0.200000: G'(w) / w between -2.1194 and -0.5422; bound1 - 2/3 = -0.4476; largest zonal + hyperbolic part minus its bound -5.63e-04
+   s = 0.250000: G'(w) / w between -2.0858 and -0.4644; bound1 - 2/3 = -0.3284; largest zonal + hyperbolic part minus its bound -5.78e-06
+   s = 0.300000: G'(w) / w between -2.0531 and -0.3711; bound1 - 2/3 = -0.1584; largest zonal + hyperbolic part minus its bound -1.05e-05
+   s = 0.333333: G'(w) / w between -2.0316 and -0.3009; bound1 - 2/3 = -0.0237; largest zonal + hyperbolic part minus its bound -1.43e-05
+
+9. interval functions of the certificate checker on rectangles of width 1e-9 against the floating-point formulas
+   4 values of s, 5 phases: |G0 - pi s Lambda / 2| <= 1.5e-12; floating values of G(w) - G(0) and of G'(w) inside their enclosures: True; largest enclosure widths 2.1e-01 and 5.9e-01
+
+10. analytic bounds of the certificate on grids
+   s in [1/3, 1/2]: smallest (G(w) - G(0) - C w^2) / w^2 on 5 x 6 points +0.3438, C = -0.498740
+   s in [1/2, 3/5]: smallest (G(w) - G(0) - C w^2) / w^2 on 5 x 6 points +0.3062, C = -0.249875
+   s in [3/5, 13/20]: smallest (G(w) - G(0) - C w^2) / w^2 on 5 x 6 points +0.2277, C = -0.018834
+   s in [13/20, 7/10]: smallest (G(w) - G(0) - C w^2) / w^2 on 5 x 6 points +0.2590, C = +0.032272
+   largest G'(w) on s in (1/3, 0.5, 0.6, 0.65, 0.7), w in 1.5 ... 1.5707: -2.0863; bound -0.024953
+
+11. stationary members, 1/5 < s <= s_+
+   s = 0.250000 (14.478 deg): sign changes 1; root w = 1.113111, rings at 12.9599 deg; G' there -0.8534; smallest G on the grid up to w = 9/8: +0.001754
+   s = 0.300000 (17.458 deg): sign changes 1; root w = 1.162200, rings at 15.9801 deg; G' there -0.8874; smallest G on the grid up to w = 9/8: +0.043048
+   s = 0.333333 (19.471 deg): sign changes 1; root w = 1.184747, rings at 17.9870 deg; G' there -0.8951; smallest G on the grid up to w = 9/8: +0.060853
+   s = 0.400000 (23.578 deg): sign changes 1; root w = 1.216908, rings at 22.0375 deg; G' there -0.8889; smallest G on the grid up to w = 9/8: +0.082623
+   s = 0.500000 (30.000 deg): sign changes 1; root w = 1.252185, rings at 28.3487 deg; G' there -0.8588; smallest G on the grid up to w = 9/8: +0.098354
+   s = 0.600000 (36.870 deg): sign changes 1; root w = 1.288633, rings at 35.1888 deg; G' there -0.8456; smallest G on the grid up to w = 9/8: +0.108785
+   s = 0.650000 (40.542 deg): sign changes 1; root w = 1.310592, rings at 38.9115 deg; G' there -0.8591; smallest G on the grid up to w = 9/8: +0.051116
+   s = 0.690000 (43.630 deg): sign changes 1; root w = 1.330555, rings at 42.0812 deg; G' there -0.8850; smallest G on the grid up to w = 9/8: +0.005030
+   s = 0.694385 (43.978 deg): sign changes 1; root w = 1.332879, rings at 42.4406 deg; G' there -0.8889; smallest G on the grid up to w = 9/8: +0.000000
+
+12. interval functions of the two-root checker on rectangles of width 1e-9 against the floating-point formulas
+   3 values of s, 5 phases: lower bound of G below the floating value, floating G' and G'/w inside their enclosures: True
+
+13. s > s_+
+   s = 0.7 (44.427 deg): G(0) = -0.006431; smallest G'(w) / w on 30 phases up to 3/4: +0.2264; G(3/4) = +0.13070; first root w = 0.128005, rings at 5.12673 deg, G' = +0.0991; scan of occupancy_tworing: 2 roots, |t difference| at the first 5.1e-14; second root w = 1.3358940, pi/2 - w = 2.35e-01, G' = -0.894
+   s = 0.72 (46.054 deg): G(0) = -0.029237; smallest G'(w) / w on 30 phases up to 3/4: +0.2686; G(3/4) = +0.12352; first root w = 0.266867, rings at 10.94530 deg, G' = +0.2064; scan of occupancy_tworing: 2 roots, |t difference| at the first 2.2e-16; second root w = 1.3469898, pi/2 - w = 2.24e-01, G' = -0.916
+   s = 0.8 (53.130 deg): G(0) = -0.118243; smallest G'(w) / w on 30 phases up to 3/4: +0.4401; G(3/4) = +0.09899; first root w = 0.490035, rings at 22.11860 deg, G' = +0.3954; scan of occupancy_tworing: 2 roots, |t difference| at the first 5.6e-16; second root w = 1.3966674, pi/2 - w = 1.74e-01, G' = -1.061
+   s = 0.9 (64.158 deg): G(0) = -0.222165; smallest G'(w) / w on 30 phases up to 3/4: +0.6674; G(3/4) = +0.08196; first root w = 0.597286, rings at 30.40841 deg, G' = +0.5589; scan of occupancy_tworing: 2 roots, |t difference| at the first 3.9e-15; second root w = 1.4693212, pi/2 - w = 1.01e-01, G' = -1.473
+   s = 0.95 (71.805 deg): G(0) = -0.270189; smallest G'(w) / w on 30 phases up to 3/4: +0.7968; G(3/4) = +0.08210; first root w = 0.619260, rings at 33.46388 deg, G' = +0.6478; scan of occupancy_tworing: 2 roots, |t difference| at the first 1.6e-15; second root w = 1.5108256, pi/2 - w = 6.00e-02, G' = -1.947
+   s = 0.99 (81.890 deg): G(0) = -0.306448; smallest G'(w) / w on 30 phases up to 3/4: +0.9196; G(3/4) = +0.08846; first root w = 0.626199, rings at 35.46521 deg, G' = +0.7302; scan of occupancy_tworing: 2 roots, |t difference| at the first 8.9e-16; second root w = 1.5516173, pi/2 - w = 1.92e-02, G' = -3.126
+   s = 0.999 (87.437 deg): G(0) = -0.314328; smallest G'(w) / w on 30 phases up to 3/4: +0.9511; G(3/4) = +0.09088; first root w = 0.626609, rings at 35.86059 deg, G' = +0.7507; scan of occupancy_tworing: 2 roots, |t difference| at the first 3.0e-15; second root w = 1.5664971, pi/2 - w = 4.30e-03, G' = -4.864
+   largest G'(w) on s in (0.7, 0.8, 0.9, 0.99, 0.999), w in 1.5 ... 1.57: -1.6035; bound -0.096980
+
+14. bounds of the transition checker on rectangles of width 1e-9 against floating values of F_hat(s, w) - V_s(A_M)
+   4 values of s, 4 phases, 256 panels: floating value between the lower and the upper bound: True
+
+15. the gap of the finite candidate
+   s = 0.4: +0.040919; s = 0.5: +0.036926; s = 0.6: +0.033688; s = 0.69: +0.028737; s = 0.7: +0.027900; s = 0.75: +0.021327; s = 0.8: +0.009823; s = 0.815: +0.005092; s = 0.82: +0.003352; s = 0.83: -0.000403; s = 0.9: -0.042311; s = 0.99: -0.304466
+   smallest gap of the square on 60 values of s in [2/5, s_+]: +0.028385
+   zero: s = 0.8289730342, iota = 55.99338787 deg, phase 0.53255606, rings at 24.891443 deg, variance 0.040768944, sigma 0.20191321
+   s = 0.815: d/ds of the gap -0.33945 (bound -0.01); at fixed phase d/ds F_hat = -0.02806 (bound 0.29599), along the branch -0.02806; d/ds V_s(A_M) = 0.31140, formula 0.31140, lower bound 0.31014
+   s = 0.83: d/ds of the gap -0.39492 (bound -0.01); at fixed phase d/ds F_hat = -0.03190 (bound 0.29377), along the branch -0.03190; d/ds V_s(A_M) = 0.36302, formula 0.36302, lower bound 0.31014
+   s = 0.9: d/ds of the gap -0.89716 (bound -0.01); at fixed phase d/ds F_hat = -0.04250 (bound 0.28440), along the branch -0.04250; d/ds V_s(A_M) = 0.85465, formula 0.85465, lower bound 0.31014
+   s = 0.95: d/ds of the gap -2.20785 (bound -0.01); at fixed phase d/ds F_hat = -0.04263 (bound 0.27855), along the branch -0.04263; d/ds V_s(A_M) = 2.16523, formula 2.16523, lower bound 0.31014
+   s = 0.99: d/ds of the gap -12.01245 (bound -0.01); at fixed phase d/ds F_hat = -0.03806 (bound 0.27430), along the branch -0.03806; d/ds V_s(A_M) = 11.97439, formula 11.97439, lower bound 0.31014
+   s = 0.999: d/ds of the gap -81.02864 (bound -0.01); at fixed phase d/ds F_hat = -0.03645 (bound 0.27339), along the branch -0.03645; d/ds V_s(A_M) = 80.99218, formula 80.99048, lower bound 0.31014
+   parts at fixed phase, s = 0.83, w = w_min:
+   d/ds of the total, the variance part, the same-ring part, the cross part: -0.03190, +0.00472, -0.10321, +0.06659 ; bounds: variance part <= 0.17329, same-ring part <= 0, cross part <= 0.12048

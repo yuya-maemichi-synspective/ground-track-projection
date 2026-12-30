@@ -1,0 +1,8 @@
+Binary64 diagnostic. Python 3.13.18 NumPy 2.5.3 SciPy 1.18.1
+order=64 parallel variance=0.027094291568436
+order=128 parallel variance=0.027094291568523
+order=256 parallel variance=0.027094291568523
+pair comparisons=91 max_abs_difference=9.581e-14
+100 mixed geometries, smallest sampled support slack=0.0001516187
+runtime_seconds=1.482
+PASS

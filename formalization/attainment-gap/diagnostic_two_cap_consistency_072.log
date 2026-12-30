@@ -1,0 +1,11 @@
+Binary64 point checks only. Python 3.13.18 NumPy 2.5.3 SciPy 1.18.1
+endpoint order=96 band_gap=-0.0000954004 projection_gap=-0.0000973989 correction=0.0187507136 corrected_gap=+0.0186533147 physical_24_gap=+0.0431461606 identity_error=4.44e-16
+endpoint order=192 band_gap=-0.0000953946 projection_gap=-0.0000973989 correction=0.0187507136 corrected_gap=+0.0186533147 physical_24_gap=+0.0431461606 identity_error=5.55e-16
+mode=1 cancellation targets: -0.933127262-0.000000000i +0.933127262-0.000000000i
+mode=2 cancellation targets: -1.072689305+0.000000000i -1.072689305+0.000000000i
+oblique order=96 band_gap=+0.0022521211 projection_gap=+0.0084975014 correction=0.0150056692 corrected_gap=+0.0235031706 physical_24_gap=+0.1852623684 identity_error=3.05e-16
+oblique order=192 band_gap=+0.0022524269 projection_gap=+0.0084975014 correction=0.0150056692 corrected_gap=+0.0235031706 physical_24_gap=+0.1852623684 identity_error=1.11e-15
+turning-edge-and-poles order=96 band_gap=+0.0072578516 projection_gap=+0.0132021567 correction=0.0199190860 corrected_gap=+0.0331212427 physical_24_gap=+0.1569123199 identity_error=6.94e-17
+turning-edge-and-poles order=192 band_gap=+0.0072577643 projection_gap=+0.0132021567 correction=0.0199190860 corrected_gap=+0.0331212427 physical_24_gap=+0.1569123199 identity_error=6.66e-16
+runtime_seconds=0.052
+PASS

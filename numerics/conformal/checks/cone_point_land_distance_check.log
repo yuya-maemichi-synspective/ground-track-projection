@@ -1,0 +1,30 @@
+1. cone point | distance to land, deg, by landdist.py | to the edges | km | nearest point of the coast (latitude, longitude)
+   M(58.6, 56.6), meridian pair at 32 W
+      (58.60, -32.00) | 5.9607 | 5.9607 | 662.8 | (60.57, -43.13)
+      (-58.60, -32.00) | 13.0531 | 13.0531 | 1451.4 | (-63.53, -57.22)
+      (0.00, 91.40) | 6.3061 | 6.3050 | 701.1 | (4.34, 95.98)
+      (0.00, -155.40) | 18.9183 | 18.9183 | 2103.6 | (18.92, -155.69)
+      smallest: 5.9607 | 5.9607 | 662.8
+   PASS  the samples of landdist.py are not nearer than the edges
+   oblique Lee, meridian pair at 35 W
+      (54.74, -35.00) | 6.9972 | 6.9972 | 778.1 | (60.10, -43.38)
+      (-54.74, -35.00) | 13.9459 | 13.9459 | 1550.7 | (-51.55, -57.75)
+      (0.00, 90.26) | 7.1289 | 7.1283 | 792.6 | (4.90, 95.44)
+      (0.00, -160.26) | 19.4422 | 19.4422 | 2161.9 | (18.92, -155.69)
+      smallest: 6.9972 | 6.9972 | 778.1
+   PASS  the samples of landdist.py are not nearer than the edges
+
+2. configurations of opt4_round2.py
+   PASS  the run prints opt4_round2.log
+   configuration | smallest distance to land, deg, by landdist.py | to the edges | km | F_mean on the 96 by 96 quadrature
+   M*, alpha 58.505, beta 56.565, rotated 328 deg | 6.0002 | 5.9995 | 667.1 | 0.1723
+   Peirce, rotated 163 deg | 8.5743 | 8.5743 | 953.4 | 0.2094
+   remote-4 | 14.7793 | 14.7793 | 1643.4 | 0.2530
+   d0 = 12 deg, end point 1 | 12.0000 | 12.0000 | 1334.3 | 0.1826
+   d0 = 12 deg, end point 2 | 12.0000 | 12.0000 | 1334.3 | 0.1827
+   d0 = 8 deg, end point 1 | 8.0000 | 7.9991 | 889.5 | 0.1743
+   d0 = 8 deg, end point 2 | 8.0000 | 8.0000 | 889.6 | 0.1749
+   PASS  the distances by landdist.py round to those of opt4_round2.log: 6.0, 8.6, 14.8, 12.0, 12.0, 8.0, 8.0
+   PASS  the samples of landdist.py are farther than the edges by at most 0.05 deg: largest difference 0.0011
+
+PASS

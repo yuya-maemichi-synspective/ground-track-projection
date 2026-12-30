@@ -1,0 +1,22 @@
+1. bound with 5 and 20 modes against the variance, 12 random configurations with the fourth point in the northern cap
+   s 0.769 cap latitude  70.7: variance 0.371995  bound 5 modes 0.195428  20 modes 0.197708
+   s 0.701 cap latitude  73.6: variance 0.123268  bound 5 modes 0.089998  20 modes 0.092425
+   s 0.681 cap latitude  76.8: variance 0.376098  bound 5 modes 0.162123  20 modes 0.164286
+   s 0.732 cap latitude  81.0: variance 0.103925  bound 5 modes 0.088193  20 modes 0.090814
+   s 0.681 cap latitude  67.9: variance 0.178325  bound 5 modes 0.066209  20 modes 0.068845
+   s 0.744 cap latitude  89.7: variance 0.361258  bound 5 modes 0.209812  20 modes 0.211876
+   s 0.775 cap latitude  89.9: variance 0.314478  bound 5 modes 0.178849  20 modes 0.181605
+   s 0.719 cap latitude  61.2: variance 0.295899  bound 5 modes 0.074538  20 modes 0.077288
+   s 0.718 cap latitude  80.2: variance 0.176604  bound 5 modes 0.093235  20 modes 0.095910
+   s 0.672 cap latitude  64.5: variance 0.264720  bound 5 modes 0.100425  20 modes 0.103172
+   s 0.708 cap latitude  79.2: variance 0.193955  bound 5 modes 0.060022  20 modes 0.062685
+   s 0.740 cap latitude  77.0: variance 0.208832  bound 5 modes 0.165312  20 modes 0.166995
+   smallest variance less bound: 0.013111
+2. smallest bound less Mercator, 40 descents for each entry; theorem: at least 73325 / 2^28 = 0.000273 for 5 modes on [0.65, 0.70]
+   s = 0.65: 5 modes +0.017274 at xi [-0.313 -0.313 -0.313], longitudes [120. 240.]; 20 modes +0.021216 at xi [-0.312 -0.312 -0.312], longitudes [240. 120.]
+   s = 0.675: 5 modes +0.014680 at xi [-0.318 -0.318 -0.318], longitudes [120. 240.]; 20 modes +0.018459 at xi [-0.317 -0.317 -0.317], longitudes [240. 120.]
+   s = 0.7: 5 modes +0.011628 at xi [-0.322 -0.322 -0.322], longitudes [240. 120.]; 20 modes +0.015254 at xi [-0.322 -0.322 -0.322], longitudes [120. 240.]
+   s = 0.72: 5 modes +0.008787 at xi [-0.326 -0.326 -0.326], longitudes [240. 120.]; 20 modes +0.012298 at xi [-0.326 -0.326 -0.326], longitudes [120. 240.]
+   s = 0.74: 5 modes +0.005517 at xi [-0.329 -0.329 -0.329], longitudes [120. 240.]; 20 modes +0.008919 at xi [-0.329 -0.329 -0.329], longitudes [240. 120.]
+   s = 0.76: 5 modes +0.001728 at xi [-0.333 -0.333 -0.333], longitudes [120. 240.]; 20 modes +0.005027 at xi [-0.333 -0.333 -0.333], longitudes [240. 120.]
+   s = 0.7788: 5 modes -0.002407 at xi [-0.336 -0.336 -0.336], longitudes [240. 120.]; 20 modes +0.000798 at xi [-0.336 -0.336 -0.336], longitudes [240. 120.]

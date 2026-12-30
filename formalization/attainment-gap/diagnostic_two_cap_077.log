@@ -1,0 +1,16 @@
+Binary64 point checks only. Python 3.13.18 NumPy 2.5.3 SciPy 1.18.1
+upper-equator order=96 band_gap=-0.0203356232 projection_gap=-0.0000035345 correction=0.0002586930 corrected_gap=+0.0002551585 physical_24_gap=+0.0465011218 identity_error=5.55e-17 moment_error=5.55e-17
+upper-equator order=192 band_gap=-0.0203358942 projection_gap=-0.0000035345 correction=0.0002586930 corrected_gap=+0.0002551585 physical_24_gap=+0.0465011218 identity_error=1.67e-16 moment_error=2.78e-17
+rotated discrepancy at equator: -0.208724048+0.000000000i -0.208724048-0.000000000i
+mode=1 cancellation targets: -0.241595278-0.486690531i -0.241595278-0.486690531i
+mode=2 cancellation targets: -0.304693770+0.401419217i -0.304693770+0.401419217i
+fleet-equator order=96 band_gap=-0.0201777427 projection_gap=+0.0001287734 correction=0.0002611634 corrected_gap=+0.0003899368 physical_24_gap=+0.0467164664 identity_error=5.55e-17 moment_error=6.94e-18
+fleet-equator order=192 band_gap=-0.0201780195 projection_gap=+0.0001287734 correction=0.0002611634 corrected_gap=+0.0003899368 physical_24_gap=+0.0467164664 identity_error=1.11e-16 moment_error=6.94e-18
+old-obstruction order=96 band_gap=-0.0000954004 projection_gap=-0.0000973989 correction=0.0187507136 corrected_gap=+0.0186533147 physical_24_gap=+0.0431461606 identity_error=4.44e-16 moment_error=6.94e-18
+old-obstruction order=192 band_gap=-0.0000953946 projection_gap=-0.0000973989 correction=0.0187507136 corrected_gap=+0.0186533147 physical_24_gap=+0.0431461606 identity_error=5.55e-16 moment_error=2.78e-17
+oblique order=96 band_gap=-0.0016841072 projection_gap=+0.0070640070 correction=0.0148456725 corrected_gap=+0.0219096795 physical_24_gap=+0.1662313407 identity_error=4.44e-16 moment_error=5.55e-17
+oblique order=192 band_gap=-0.0016841875 projection_gap=+0.0070640070 correction=0.0148456725 corrected_gap=+0.0219096795 physical_24_gap=+0.1662313407 identity_error=8.88e-16 moment_error=2.78e-17
+turning-edge-and-poles order=96 band_gap=+0.0037959351 projection_gap=+0.0126140387 correction=0.0194091649 corrected_gap=+0.0320232036 physical_24_gap=+0.1365756249 identity_error=2.50e-16 moment_error=5.55e-17
+turning-edge-and-poles order=192 band_gap=+0.0037958644 projection_gap=+0.0126140387 correction=0.0194091649 corrected_gap=+0.0320232036 physical_24_gap=+0.1365756249 identity_error=8.88e-16 moment_error=2.78e-17
+runtime_seconds=0.038
+PASS

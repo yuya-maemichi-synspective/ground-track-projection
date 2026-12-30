@@ -1,0 +1,10 @@
+python-flint 0.9.0 precision 128
+V' at the ring latitude 35.9032529 deg: [-2.30205953643e-10 +/- 4.76e-22]
+V' at the ring latitude 35.9032530 deg: [2.94087116189e-10 +/- 1.45e-22]
+V at the middle: [0.033907947486996119535 +/- 5.54e-22]
+V' on a ball that contains the bracket: [+/- 6.08e-9]
+bracket width in the ordinate: 2.155e-09, |V'| on it at most 6.071e-09
+minimum of the family between 0.033907947486996106455 and 0.033907947486996119536
+ring ordinate between [0.67218958656406 +/- 4.01e-15] and [0.67218958871877 +/- 7.33e-16]
+time 0 s
+PASS

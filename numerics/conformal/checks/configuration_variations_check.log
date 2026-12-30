@@ -1,0 +1,18 @@
+1. the two sides of (1), 2000 random (s, t_j, U) with the cone point inside the band and U on either side of U_j
+   largest |left - right| = 1.6e-28; smallest |U - U_j| in the sample 1.9e-03
+2. E[eps_j ln|U - U_j|] against (U+ (ln U+ - 1) - U- (ln U- - 1)) / pi
+   U_j = -1.2: difference 4.9e-32
+   U_j = +0.3: difference 6.2e-32
+   U_j = +1.5: difference 4.9e-32
+3. first variations at s = 0.8: largest difference from the form without (1) by tanh-sinh quadrature
+   two cone points inside the band, one in each cap; beta = 1.0986
+      10 nodes on a piece: with (1) 2.4e-11, without (1) 4.0e-04
+      20 nodes on a piece: with (1) 3.4e-17, without (1) 1.1e-04
+      40 nodes on a piece: with (1) 4.9e-17, without (1) 2.7e-05
+   four cone points inside the band; beta = 1.0986
+      10 nodes on a piece: with (1) 1.8e-17, without (1) 1.3e-04
+      20 nodes on a piece: with (1) 1.1e-17, without (1) 3.3e-05
+      40 nodes on a piece: with (1) 1.5e-17, without (1) 8.4e-06
+4. first variations with (1), 40 nodes, against central differences of the variance with step 1e-4
+   two cone points inside the band, one in each cap: largest difference 2.2e-10; largest |first variation| 0.0432
+   four cone points inside the band: largest difference 4.4e-10; largest |first variation| 0.0573

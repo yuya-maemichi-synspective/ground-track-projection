@@ -1,0 +1,12 @@
+1. derivatives of T = artanh(s sin U) in U on 20001 phases
+   s = 0.72: largest |T'| 0.7205 (bound 0.7205), largest |T''| 1.4950 (bound 1.6093)
+   s = 0.77: largest |T'| 0.7836 (bound 0.7836), largest |T''| 1.8914 (bound 2.7547)
+   s = 0.779: largest |T'| 0.7974 (bound 0.7974), largest |T''| 1.9814 (bound 3.0583)
+2. second differences of F_4, step 1e-3, 300 random points for each range of s
+   s in [0.721, 0.769]: largest in a band phase 0.68, in s 4.66 (constants 13 and 820)
+   s in [0.771, 0.778]: largest in a band phase 0.64, in s 7.50 (constants 14 and 830)
+3. smallest value of F_4, 40 descents each
+   s = 0.72: +0.021951 at xi [-0.328  0.328  0.328 -0.328], longitudes [  0. 270.  90. 180.]
+   s = 0.77: +0.013626 at xi [ 0.429 -0.429  0.429 -0.429], longitudes [  0. 270. 180.  90.]
+   s = 0.76922338: +0.013791 at xi [ 0.427 -0.427 -0.427  0.427], longitudes [  0. 270.  90. 180.]
+   s = 0.779: +0.011618 at xi [ 0.443 -0.443  0.443 -0.443], longitudes [  0. 270. 180.  90.]

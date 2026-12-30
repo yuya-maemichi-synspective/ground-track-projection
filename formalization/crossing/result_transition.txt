@@ -1,0 +1,7 @@
+mpmath 1.3.0, 30 digits, 2 x the recorded panels, 20 terms of Li2, bisection depth at most 3
+analytic arithmetic at s = 163/200: d/ds V_s(A_M) > 0.3101369956, d/ds F_hat(s, w_min) < 0.2976993865, difference > 1/100: True
+domain 2/5 139/200 0 0: 3 rectangles, exact coverage; F_hat(s, w) - V_s(A_M) > 0 on all, 0 bisected (3 rectangles used); smallest lower bound 1.942895e-03; 0.4 s
+domain 69/100 163/200 0 3/4: 213 rectangles, exact coverage; F_hat(s, w) - V_s(A_M) > 0 on all, 0 bisected (213 rectangles used); smallest lower bound 1.021867e-03; 34.3 s
+F_hat(83/100, 267/500) - V_{83/100}(A_M), 2048 panels: in [-0.000574471, -0.000224450], negative
+bracket of the transition: 163/200 < s < 83/100; sin 54.58 deg < 163/200 and 83/100 < sin 56.10 deg, so 54.58 deg < iota < 56.10 deg
+PASS

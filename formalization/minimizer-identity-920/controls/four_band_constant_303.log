@@ -1,0 +1,10 @@
+phase constant [30.344208 +/- 1.95e-7] used 30.3
+Traceback (most recent call last):
+  File "formalization/minimizer-identity-920/controls/four_band_constant_303.py", line 59, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "formalization/minimizer-identity-920/controls/four_band_constant_303.py", line 43, in main
+    assert c < arb(CPHASE)
+           ^^^^^^^^^^^^^^^
+AssertionError
+exit=1

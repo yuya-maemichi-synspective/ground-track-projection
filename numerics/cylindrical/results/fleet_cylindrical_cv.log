@@ -1,0 +1,10 @@
+Mercator
+   sigma_ls  mean 0.225   SSO group 0.592   38-50 group 0.102   max 0.597
+   CV        mean 0.269   SSO group 0.769   38-50 group 0.103   max 0.778
+cylindrical, free y, minimum of the mean
+   sigma_ls  mean 0.095   SSO group 0.345   38-50 group 0.011   max 0.349
+   CV        mean 0.142   SSO group 0.535   38-50 group 0.011   max 0.546
+cylindrical, free y, minimum of the maximum
+   sigma_ls  mean 0.173   SSO group 0.172   38-50 group 0.173   max 0.176
+   CV        mean 0.173   SSO group 0.217   38-50 group 0.158   max 0.224
+smallest distance of a track from a pole: 7.39 deg

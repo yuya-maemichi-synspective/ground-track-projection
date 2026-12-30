@@ -1,0 +1,44 @@
+1. smallest distance of a cone point from land, lon0 in steps of 0.25 deg: local maxima of 3 deg or more
+   lon0  -144.25: 5.17 deg
+   lon0   -46.75: 5.41 deg
+   lon0   -35.00: 7.00 deg
+2. lon0 | distance from land of V0 V1 V2 V3, deg | sigma_ls mean, max, SSO group, 38-50 group | nearest sample to a cone point, deg
+    -144.25 |  5.17 19.88  6.97  9.77 | 0.1741 0.1965 0.1923 0.1680 | 0.474
+     -46.75 |  5.41  7.31 17.76  6.24 | 0.1758 0.1975 0.1939 0.1698 | 0.200
+     -40.00 |  5.66 11.08 21.12  7.40 | 0.1721 0.1926 0.1880 0.1668 | 0.483
+     -38.00 |  6.09 12.22 20.33  8.58 | 0.1726 0.1908 0.1869 0.1678 | 0.094
+     -36.00 |  6.67 13.37 19.69  7.88 | 0.1744 0.1937 0.1900 0.1691 | 0.240
+     -35.00 |  7.00 13.95 19.44  7.13 | 0.1751 0.1962 0.1917 0.1695 | 0.039
+     -34.00 |  7.35 14.52 19.24  6.40 | 0.1753 0.1967 0.1920 0.1697 | 0.172
+     -32.00 |  8.12 15.48 18.98  4.99 | 0.1762 0.1973 0.1940 0.1703 | 0.357
+     -30.00 |  8.95 16.31 18.92  3.46 | 0.1768 0.1985 0.1975 0.1699 | 0.174
+3. Tokyo (35.68, 139.77): lon0 | distance from V0 V1 V2 V3, deg | nearest | scale k | smallest distance of a cone point from land
+    -144.25 |  53.85 111.26  58.00 139.21 | 53.85 | 0.753 | 5.17
+     -46.75 |  89.41 160.42  57.23  67.01 | 57.23 | 0.725 | 5.41
+     -40.25 |  89.58 160.94  62.02  62.05 | 62.02 | 0.722 | 5.62
+     -40.00 |  89.58 160.94  62.21  61.86 | 61.86 | 0.722 | 5.66
+     -38.00 |  89.56 160.88  63.72  60.37 | 60.37 | 0.722 | 6.09
+     -36.00 |  89.51 160.72  65.24  58.89 | 58.89 | 0.723 | 6.67
+     -35.00 |  89.47 160.60  66.01  58.16 | 58.16 | 0.724 | 7.00
+     -34.00 |  89.43 160.46  66.78  57.44 | 57.44 | 0.724 | 6.40
+     -32.00 |  89.31 160.11  68.33  56.01 | 56.01 | 0.726 | 4.99
+     -30.00 |  89.16 159.68  69.90  54.60 | 54.60 | 0.728 | 3.46
+    +139.75 |  19.06  90.42 117.98 117.95 | 19.06 | 1.056 | 0.00
+   largest nearest distance 62.02 deg at lon0 -40.25; smallest 19.06 deg at +139.75; a face centre is 70.53 deg from its three vertices, with k = 0.707
+4. Tokyo, lon0 = -35: direction of north in the plane, deg from +x (+90 is up)
+   turn -90: north at +176.5 and -3.5; lattice basis (+0.000, -4.857), (+4.207, -2.429); midpoint of the meridian edge (+0.000, -1.214)
+      copy at (+1.638, -0.054): north at +176.5
+      copy at (-1.638, +0.054): north at -3.5
+      copy at (+2.569, -2.375): north at -3.5
+      copy at (-2.569, -2.482): north at +176.5
+   turn +0: north at -93.5 and +86.5; lattice basis (+4.857, +0.000), (+2.429, +4.207); midpoint of the meridian edge (+1.214, +0.000)
+      copy at (+0.054, +1.638): north at -93.5
+      copy at (-0.054, -1.638): north at +86.5
+      copy at (+2.375, +2.569): north at +86.5
+      copy at (+2.482, -2.569): north at -93.5
+   turn +30: north at -63.5 and +116.5; lattice basis (+4.207, +2.429), (+0.000, +4.857); midpoint of the meridian edge (+1.052, +0.607)
+      copy at (-0.772, +1.445): north at -63.5
+      copy at (+0.772, -1.445): north at +116.5
+      copy at (+0.772, +3.412): north at +116.5
+      copy at (+3.434, -0.984): north at -63.5
+   north at Tokyo is exactly up or down for a turn of 3.5 deg modulo 180

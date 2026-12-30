@@ -1,0 +1,69 @@
+1. the evaluation against the kernel quadrature; (N, N, S, S) against the Mercator variance
+   s = 0.3: V_s(N, N, S, S) - V_s(A_M) = +9.3e-15
+   s = 0.6: V_s(N, N, S, S) - V_s(A_M) = +7.0e-15
+   s = 0.9: V_s(N, N, S, S) - V_s(A_M) = +1.1e-15
+   s = 1.0: V_s(N, N, S, S) - V_s(A_M) = -8.7e-11
+   largest |V_s(A) - kernel quadrature| on four mixed configurations: 2.5e-12
+
+2. all cone points outside the band: V_s(A) - [V_s(A_M) + (b_S - b_N)^2 Var T + azimuthal part], and V_s(A) - V_s(A_M)
+   600 samples at s = 0.3, 0.6, 0.9: largest |zonal - V_s(A_M) - (b_S - b_N)^2 Var T| = 8.8e-15; smallest V_s(A) - V_s(A_M) = +7.05e-15
+
+3. K(theta) - K(0) for two cone points on one parallel, over its leading term
+   iota = 60.0, latitude 20.0 (inside the band): ratio at theta = 1e-1 ... 1e-4 (and the remainder over theta^2): 1.6112 (-0.497), 1.3055 (-0.497), 1.2037 (-0.497), 1.1528 (-0.497)
+   iota = 60.0, latitude 60.0 (at the turning latitude): ratio at theta = 1e-1 ... 1e-4: 0.9443, 0.9854, 0.9957, 0.9987
+   iota = 30.0, latitude 30.0 (at the turning latitude): ratio at theta = 1e-1 ... 1e-4: 0.9202, 0.9772, 0.9930, 0.9978
+
+4. a double point outside the band at w = exp(-t + i lam): change of V_s(A) under w -> w +- eps v against (eps^2 / 4) Re(v^2 H(w))
+   v = exp(+0.0000 i): change / eps^2 = +0.033032, Re(v^2 H) / 4 = +0.033022
+   v = exp(+0.7854 i): change / eps^2 = +0.118355, Re(v^2 H) / 4 = +0.118344
+   v = exp(+1.5708 i): change / eps^2 = -0.033012, Re(v^2 H) / 4 = -0.033022
+   v = exp(+2.2201 i): change / eps^2 = -0.122853, Re(v^2 H) / 4 = -0.122864
+   one point moved: derivative of V_s(A) along 1 and i: +0.0103283, +0.2439451; Re and -Im of the coefficient / 4: +0.0103283, +0.2439451
+
+5. the power-sum inequality F >= (ln 2)^2 / sum_{k=1..4} r^(-2k), F = sum_n |A_n|^2 / n^2, r = max |u_j|
+   20000 samples, among them near-opposite pairs and near-squares: smallest F / bound = 2.242
+
+6. s <= 3/10: a cone point in the closed band
+   s = 0.1: smallest azimuthal part on 300 samples 5.904e-02, of the square 9.849e-02; bound 4.989e-03; V_s(A_M) = 3.157e-06
+   s = 0.2: smallest azimuthal part on 300 samples 4.910e-02, of the square 6.172e-02; bound 1.355e-03; V_s(A_M) = 5.207e-05
+   s = 0.3: smallest azimuthal part on 300 samples 3.874e-02, of the square 4.265e-02; bound 3.035e-04; V_s(A_M) = 2.779e-04
+
+7. two cone points in the north cap outside the band (or at the north pole for s = 1): V_s(A) over V_s(A_M) / 2
+   s = 0.3: smallest zonal variance over V_s(A_M) / 2 on 300 samples: 1.4809
+   s = 0.6: smallest zonal variance over V_s(A_M) / 2 on 300 samples: 1.3438
+   s = 0.9: smallest zonal variance over V_s(A_M) / 2 on 300 samples: 1.2957
+   s = 1.0: smallest zonal variance over V_s(A_M) / 2 on 300 samples: 1.1457
+
+8. the member of phase 3/5 of the two-ring family: F_hat(s, 3/5) - V_s(A_M) / 2
+   s = 0.9: -0.002123; s = 0.92: -0.012996; s = 0.95: -0.038111; s = 0.98: -0.092603; s = 0.999: -0.253463; s = 1.0: -0.377199
+   d/ds by differences: s = 0.9: -0.4702; s = 0.95: -1.1235; s = 0.99: -6.0241; bound -0.1
+
+9. polar orbit: a cone point moved from the north pole to ordinate t; change of V_s(A) over -(16 b b_N / pi) t exp(-t), b = 1/4
+   N with three points in the band: ratio at t = 3, 4, 6, 8, 10 (and the remainder times exp(t)): 0.7285 (+0.2593), 0.7890 (+0.2686), 0.8569 (+0.2733), 0.8924 (+0.2739), 0.9139 (+0.2740)
+   N, N with two points in the band: ratio at t = 3, 4, 6, 8, 10 (and the remainder times exp(t)): 1.1247 (-0.2381), 1.0907 (-0.2311), 1.0596 (-0.2275), 1.0446 (-0.2270), 1.0356 (-0.2269)
+
+10. exploration: double point at the north pole and two further cone points (y_b, y_c, longitude difference), best of 40 starts
+   s = 0.6: V_s(A) = 0.00619200 at latitudes -89.999, -89.999 deg, longitude difference 180.09 deg; V_s(A_M) = 0.00619200
+   s = 0.8: V_s(A) = 0.03175234 at latitudes -90.000, -90.000 deg, longitude difference 179.78 deg; V_s(A_M) = 0.03175234; minimum of the two-ring family 0.04157517
+   s = 0.85: V_s(A) = 0.04923834 at latitudes -90.000, -90.000 deg, longitude difference 128.59 deg; V_s(A_M) = 0.04923834; minimum of the two-ring family 0.04005414
+   s = 0.9: V_s(A) = 0.07406165 at latitudes -44.604, -44.604 deg, longitude difference 180.00 deg; V_s(A_M) = 0.08037290; minimum of the two-ring family 0.03806226
+   s = 0.95: V_s(A) = 0.11220621 at latitudes -48.556, -48.556 deg, longitude difference 180.00 deg; V_s(A_M) = 0.14813959; minimum of the two-ring family 0.03590756
+   s = 0.99: V_s(A) = 0.22153152 at latitudes -53.089, -53.089 deg, longitude difference 180.00 deg; V_s(A_M) = 0.33874539; minimum of the two-ring family 0.03427977
+
+11. two cone points north of the band, b in the closed band, c anywhere: V - B >= 0, D_n >= 0, L_n >= 0; and B - U
+   s = 0.250000: on 400 samples smallest V - B = +3.42e-02, smallest of D_1, D_2, L_1, L_2 = -1.1e-32, smallest B - U = +6.00e-03 (U = 0.000130)
+   s = 0.500000: on 400 samples smallest V - B = +2.23e-02, smallest of D_1, D_2, L_1, L_2 = -7.2e-33, smallest B - U = +1.61e-02 (U = 0.002581)
+   s = 0.800000: on 400 samples smallest V - B = +5.53e-03, smallest of D_1, D_2, L_1, L_2 = -1.1e-33, smallest B - U = +7.53e-03 (U = 0.031752)
+   s = 0.828125: on 400 samples smallest V - B = +4.92e-03, smallest of D_1, D_2, L_1, L_2 = -1.5e-33, smallest B - U = +7.25e-03 (U = 0.040466)
+   s = 0.870000: on 400 samples smallest V - B = +5.09e-03, smallest of D_1, D_2, L_1, L_2 = -3.5e-33, smallest B - U = +1.97e-02 (U = 0.039440)
+   s = 0.906250: on 400 samples smallest V - B = +4.80e-03, smallest of D_1, D_2, L_1, L_2 = -2.0e-33, smallest B - U = +3.56e-02 (U = 0.038248)
+   smallest B - U on an 81 x 81 grid of (xi_b, xi_c) at s = 53/64, 0.85, 0.875, 0.9, with the floating variance of the competitor: +8.503e-03
+
+12. the bound through one cone point of the closed band
+   20000 samples of four u_j: smallest F - B_0, F - B_32, F - B_40 over the four moduli: +7.912e-16, +7.912e-16, +7.912e-16; smallest value of the harmonic test functions on the disk +1.18e-05
+   s = 113/200: L_s(xi) on 41 values of xi between 0.0047020 (at xi = 0.000) and 0.0065932; V_s(A_M) = 0.0046028
+   L_s(0) at s = 0.3, 0.45, 0.565, 0.6: 0.009037, 0.006025, 0.004702, 0.004400; V_s(A_M): 0.000278, 0.001598, 0.004603, 0.006192
+   min L_s = V_s(A_M) at s = 0.56702 (34.543 deg): the reach of this bound
+   s = 0.565: smallest variance on 400 random configurations with a point in the band 0.03807, of the square 0.03952; V_s(A_M) = 0.00460
+   s = 0.7: smallest variance on 400 random configurations with a point in the band 0.04370, of the square 0.04191; V_s(A_M) = 0.01400
+   s = 0.8: smallest variance on 400 random configurations with a point in the band 0.04888, of the square 0.04499; V_s(A_M) = 0.03175

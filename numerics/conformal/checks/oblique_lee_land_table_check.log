@@ -1,0 +1,15 @@
+1. rows of the table against opt4_round2.log: F_mean, F_max, smallest distance to land in degrees
+   PASS  M(58.5, 56.6), meridian pair at 32 W: 0.172315 0.198103 6.0002, recorded 0.172 0.198 6.0
+   PASS  Peirce, turned by 163 deg: 0.209418 0.228662 8.5743, recorded 0.209 0.229 8.6
+   PASS  remote-4: 0.253015 0.272175 14.7793, recorded 0.253 0.272 14.8
+
+2. M regular, meridian pair at 32 W, against occupancy_search_end_points_check.log, part 4
+   PASS  0.173887 0.193464, recorded 0.17389 0.19346
+
+3. the oblique Lee map, meridian pair at 35 W: F_mean, F_max, smallest distance to land in degrees
+   0.174040 0.193474 6.9972
+   cone points (latitude, longitude): (54.74, -35.00) (-54.74, -35.00) (0.00, -160.26) (0.00, 90.26)
+   PASS  within the ranges over fifteen rotations, F_mean 0.17389 to 0.17459 and F_max 0.19346 to 0.19353
+   PASS  the distance of cone_point_land_distance_check.log, 6.9972
+
+PASS

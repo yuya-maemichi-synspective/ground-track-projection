@@ -1,0 +1,43 @@
+Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1
+1. scale by differences against the closed forms, meridian pair at -35 deg
+   PASS  against Lee.scale, 40000 random points of the whole sphere: largest relative difference 3.0e-09, above 1e-6: 0 points (bound 1e-6)
+   PASS  the 782 of them within 2 deg of the three cuts of Lee.forward: largest 2.8e-09 (bound 1e-6)
+   PASS  against ObliqueLee.scale = K0 prod chord^(-1/2), K0 = 1.240806: largest 3.0e-09 (bound 1e-6)
+   PASS  against Lee.forward turned by rot, the 9982 points nearest to V0, modulo the group: largest distance 2.0e-13 (bound 1e-9)
+2. agreement of charts modulo the group, meridian pair at -35 deg
+   PASS  40000 points on the six boundaries: largest distance between the two charts 1.4e-15 (bound 1e-12)
+   PASS  25029 random points with |zeta| <= 0.6 in the chart of the second nearest vertex: largest distance 1.3e-15 (bound 1e-12)
+3. continuity of the unfolded 24 h tracks at 10 s, meridian pair at -35 deg
+   PASS  103641 steps farther than 1 deg from every cone point: step / (k at the midpoint x ground distance) between 0.991672 and 1.012442 (bound 1.5)
+         all 103668 steps: between 0.9401 and 1.1876; nearest sample to a cone point 0.039 deg; 27 steps within 1 deg
+4. fleet sigma_ls from the step lengths in the plane, meridian pair at -35 deg
+         mean, max, SSO group, 38-50 group: plane steps 0.1751, 0.1962, 0.1917, 0.1695; closed form at the midpoints 0.1750, 0.1963, 0.1917, 0.1695
+   PASS  the two agree when rounded to three decimals
+         rounded to three decimals 0.175, 0.196, 0.192, 0.170; the row of M regular in report.md, section 7.2, 0.176, 0.197, 0.194, 0.170, is for 32 W
+         largest difference per satellite between the two measures: 5.6e-04
+1. scale by differences against the closed forms, meridian pair at -32 deg
+   PASS  against Lee.scale, 40000 random points of the whole sphere: largest relative difference 3.2e-09, above 1e-6: 0 points (bound 1e-6)
+   PASS  the 794 of them within 2 deg of the three cuts of Lee.forward: largest 2.6e-09 (bound 1e-6)
+   PASS  against ObliqueLee.scale = K0 prod chord^(-1/2), K0 = 1.240806: largest 3.2e-09 (bound 1e-6)
+   PASS  against Lee.forward turned by rot, the 9995 points nearest to V0, modulo the group: largest distance 8.1e-14 (bound 1e-9)
+2. agreement of charts modulo the group, meridian pair at -32 deg
+   PASS  40000 points on the six boundaries: largest distance between the two charts 1.4e-15 (bound 1e-12)
+   PASS  24959 random points with |zeta| <= 0.6 in the chart of the second nearest vertex: largest distance 1.3e-15 (bound 1e-12)
+3. continuity of the unfolded 24 h tracks at 10 s, meridian pair at -32 deg
+   PASS  103644 steps farther than 1 deg from every cone point: step / (k at the midpoint x ground distance) between 0.991745 and 1.007572 (bound 1.5)
+         all 103668 steps: between 0.9093 and 1.0166; nearest sample to a cone point 0.357 deg; 24 steps within 1 deg
+4. fleet sigma_ls from the step lengths in the plane, meridian pair at -32 deg
+         mean, max, SSO group, 38-50 group: plane steps 0.1762, 0.1973, 0.1940, 0.1703; closed form at the midpoints 0.1762, 0.1973, 0.1940, 0.1703
+   PASS  the two agree when rounded to three decimals
+   PASS  rounded to three decimals 0.176, 0.197, 0.194, 0.170: the row of M regular in report.md, section 7.2, 0.176, 0.197, 0.194, 0.170, computed there for 32 W
+         largest difference per satellite between the two measures: 1.2e-04
+5. the plane (rot = 0)
+         (+54.7356,  -35.0000) -> +0.000000 +0.000000 i
+         (-54.7356,  -35.0000) -> +2.428651 -0.000000 i
+         ( +0.0000, -160.2644) -> +1.214325 -2.103273 i
+         ( +0.0000,  +90.2644) -> +1.214325 +2.103273 i
+   PASS  the cone points go to 0, L, L exp(-i pi/3), L exp(+i pi/3), L = 2.428651: largest deviation 8.9e-09 (bound 1e-7; the map is a square root there, so 1e-16 on the sphere is 2e-8 in the plane)
+   PASS  the six edges go to the segments of ObliqueLee.edges: 1999 samples of an edge within 1.3e-15 of one line (bound 1e-12), length within 4.4e-16 of L (bound 1e-7), midpoint within 2.5e-16 (bound 1e-12)
+   PASS  area of one copy, sum over the four regions of the area inside the image of the boundary: 10.216231436 = 2.554058 + 2.554058 + 2.554058 + 2.554058; sqrt(3) L^2 = 10.216231436 (bound 1e-9 relative)
+   PASS  area of one copy, images of the 2 x 720 x 1440 triangles of a 0.25 deg mesh: 10.20849 (bound 1e-3 relative)
+all checks pass

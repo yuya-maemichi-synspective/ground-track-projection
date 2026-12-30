@@ -1,0 +1,22 @@
+Python 3.13.18 numpy 2.5.3 flint 0.9.0 FLINT 3.6.0 Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39
+c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0 -std=c++17 -O3 -fno-fast-math -ffp-contract=off
+kappa=2 modes=40 coupled_modes=3 cap_coupling_rounds=0 phase_cells=4096 angle_cells=2048 margin=2^-15 second_derivatives=49,740
+s=7700/10000 max_step=5/10000 leaves=5562 skipped=291 vertices=6026 band_only=2124 angular_cells=224960 min_units=538286/2^34 unresolved=0
+s=7705/10000 max_step=5/10000 leaves=5596 skipped=292 vertices=6063 band_only=2112 angular_cells=246752 min_units=530154/2^34 unresolved=0
+s=7710/10000 max_step=5/10000 leaves=5643 skipped=293 vertices=6117 band_only=2115 angular_cells=292160 min_units=531375/2^34 unresolved=0
+s=7715/10000 max_step=5/10000 leaves=5691 skipped=299 vertices=6169 band_only=2110 angular_cells=339424 min_units=528665/2^34 unresolved=0
+s=7720/10000 max_step=5/10000 leaves=5778 skipped=304 vertices=6259 band_only=2106 angular_cells=408352 min_units=551699/2^34 unresolved=0
+s=7725/10000 max_step=5/10000 leaves=5846 skipped=309 vertices=6336 band_only=2095 angular_cells=476960 min_units=540976/2^34 unresolved=0
+s=7730/10000 max_step=5/10000 leaves=5924 skipped=312 vertices=6420 band_only=2086 angular_cells=542528 min_units=528980/2^34 unresolved=0
+s=7735/10000 max_step=5/10000 leaves=5995 skipped=319 vertices=6495 band_only=2079 angular_cells=601984 min_units=550539/2^34 unresolved=0
+s=7740/10000 max_step=5/10000 leaves=6058 skipped=321 vertices=6560 band_only=2065 angular_cells=884704 min_units=530639/2^34 unresolved=0
+s=7745/10000 max_step=5/10000 leaves=6145 skipped=324 vertices=6656 band_only=2061 angular_cells=1162208 min_units=524400/2^34 unresolved=0
+s=7750/10000 max_step=5/10000 leaves=6234 skipped=327 vertices=6747 band_only=2062 angular_cells=1424416 min_units=524444/2^34 unresolved=0
+s=7755/10000 max_step=5/10000 leaves=6370 skipped=340 vertices=6909 band_only=2054 angular_cells=1881696 min_units=524413/2^34 unresolved=0
+s=7760/10000 max_step=5/10000 leaves=6529 skipped=352 vertices=7077 band_only=2051 angular_cells=2400320 min_units=536672/2^34 unresolved=0
+s=7765/10000 max_step=5/10000 leaves=6840 skipped=372 vertices=7408 band_only=2042 angular_cells=3331136 min_units=527585/2^34 unresolved=0
+s=7770/10000 max_step=5/10000 leaves=7186 skipped=388 vertices=7775 band_only=2031 angular_cells=4318208 min_units=533675/2^34 unresolved=0
+s=7775/10000 max_step=5/10000 leaves=8522 skipped=480 vertices=9236 band_only=2016 angular_cells=8401280 min_units=524370/2^34 unresolved=0
+anchor_leaves=99919 vertices=108253 angular_cells=26937088 minimum=524370/2^34
+closed_slabs=15 uniform_gap=1/32768 unresolved=0 runtime_seconds=341.231
+PASS

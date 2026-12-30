@@ -1,0 +1,8 @@
+s = 0.920000, lowest minimum 0.02709429
+class 3,  5 modes: smallest bound less the minimum -0.002773 at xi [-0.367 -0.367 -0.367], longitudes [240. 120.]
+class 3, 20 modes: smallest bound less the minimum -0.000168 at xi [-0.368 -0.368 -0.368], longitudes [120. 240.]
+class 3, 40 modes: smallest bound less the minimum -0.000044 at xi [-0.368 -0.368 -0.368], longitudes [120. 240.]
+class 4,  4 modes: smallest bound less the minimum +0.007180 at xi [-0.578 -0.557  0.557  0.578]
+class 4, 12 modes: smallest bound less the minimum +0.009659 at xi [-0.571 -0.571  0.571  0.571]
+class 2, 12 modes: smallest bound less the minimum +0.003867 at xi [0. 0.], longitude difference 180.0
+class 2, 24 modes: smallest bound less the minimum +0.004052 at xi [ 0. -0.], longitude difference 180.0

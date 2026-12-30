@@ -1,0 +1,8 @@
+NumPy 2.5.3 96 nodes per subinterval
+cell average error <= [5.101061845693834085808731733236437062e-15 +/- 9.01e-52]
+phase charges, min/max in 2^-30 units 57459 162236
+mesh cases 48 full grid 110592 min/max differences in units 2.809653 6.507413
+expected rejection UNRESOLVED 111 119 123 126 trial level 31425316 cutoff 31451580
+401 geometries, smallest sampled energy 0.0343045439
+max sampled norm slope 1.9610691, max symmetry error 2.220e-16
+PASS

@@ -1,0 +1,89 @@
+1. the descents of anchor_survey.py, repeated
+   PASS  s = 0.80: the 120 end points give anchor_survey_0.80.log
+   PASS  s = 0.866025: the 120 end points give anchor_survey_0.866025.log
+   PASS  s = 0.92: the 120 end points give anchor_survey_0.92.log
+   PASS  s = 0.96: the 120 end points give anchor_survey_0.96.log
+   PASS  s = 0.99: the 120 end points give anchor_survey_0.99.log
+
+2. s = 0.80, the end point V = 0.03068763
+   PASS  one descent of the 120 ends there
+   cone point | ordinate t | longitude, rad | latitude, deg | distance from the nearer pole, deg | 1 / cosh t
+      1 | -19.688947956319 | 1.372094055896 | -90.00000000 | 3.2e-07 | 5.626e-09
+      2 | 0.009008120244 | 1.673438370529 | 0.51612029 | 8.9e+01 | 1.000e+00
+      3 | 0.009008172290 | 4.511556797249 | 0.51612327 | 8.9e+01 | 1.000e+00
+      4 | 2.195150971785 | 6.234090305955 | 77.29351012 | 1.3e+01 | 2.200e-01
+   variance in the coordinates of the descent 0.0306876336, from the points on the sphere 0.0306876336
+   PASS  both are 0.03068763
+   gradient in the coordinates of the descent (d/dt, d/dlam) and in the regular chart (two orthonormal directions, per radian), step 1e-4
+      1 | -9.9e-12 +6.5e-11 | -0.011761 +0.000578 | length in the regular chart 0.011775
+      2 | -3.1e-09 -8.4e-09 | +0.000000 +0.000000 | length in the regular chart 0.000000
+      3 | +4.7e-10 +8.0e-09 | +0.000000 +0.000000 | length in the regular chart 0.000000
+      4 | -1.3e-09 +2.8e-10 | +0.000000 +0.000000 | length in the regular chart 0.000000
+   PASS  the steps 1e-4 and 1e-5 give the same gradients within 1e-8
+   PASS  in the coordinates of the descent every component is below 3e-7
+   PASS  in the regular chart the gradient in the cone point at the pole is above 0.01, and every component in the three others is below 3e-7
+   along the direction of steepest descent, displacement in deg and change of the variance: 0.1 -2.04e-05; 1 -1.89e-04; 2 -3.43e-04
+
+3. descent from that end point in the regular chart
+   start 0.0306876336, end 0.0270069260, latitudes -70.12 0.00 0.00 70.12  longitudes 0.0 114.7 245.3 0.0
+   Hessian at the end, eigenvalues in the regular chart: 0.0000 0.0284 0.0468 0.1040 0.1587 0.2274 0.2852 0.3494
+   minimizer of the equatorial-pair family: 0.0270069215, cap points at +-70.12 deg, equatorial points at +-65.34 deg from the opposite meridian
+   variance.py at that minimizer: 0.0270069260
+   PASS  every component of the gradient at the end is below 1e-7 in the regular chart
+   PASS  the Hessian at the end is positive in the seven directions other than the common rotation
+   PASS  the variance at the end is that of this minimizer, within 1e-9 by variance.py and within 1e-8 of the evaluation of the family
+   PASS  the latitudes and the six distances between cone points are those of that minimizer within 0.01 deg
+
+4. all end points in the regular chart, by group
+   V | count | with a cone point within 0.1 deg of a pole | largest gradient component | farthest from a stationary point, deg | negative Hessian eigenvalues there | latitudes and longitudes of the lowest member
+   s = 0.80
+      0.02700693 | 37 | 0 | 2.7e-08 | 0.000 | 0 | latitudes -70.12 0.00 0.00 70.12  longitudes 0.0 245.3 114.7 0.0
+      0.02726900 | 45 | 45 | 9.8e-06 | 0.011 | 0 | latitudes -15.81 -15.81 -15.81 90.00  longitudes 0.0 240.0 120.0 302.9
+      0.03068763 | 1 | 1 | 1.2e-02 | none within 0.1 | - | latitudes -90.00 0.52 0.52 77.29  longitudes 0.0 17.3 179.9 278.6
+      0.03081581 | 6 | 6 | 8.5e-05 | 0.089 | 1 | latitudes -89.91 0.00 0.00 90.00  longitudes 0.0 95.3 275.2 301.2
+      0.03175234 | 5 | 5 | two cone points closer than 2 deg, no test | latitudes -89.99 -89.99 89.99 89.99  longitudes 0.0 222.0 1.4 180.3
+      0.04157517 | 20 | 0 | 1.5e-08 | 0.000 | 0 | latitudes -22.12 -22.12 22.12 22.12  longitudes 0.0 180.0 270.0 90.0
+      0.04273603 | 5 | 0 | 1.4e-08 | 0.000 | 0 | latitudes -74.95 -74.95 30.64 65.09  longitudes 0.0 232.8 116.4 296.4
+      0.04981248 | 1 | 0 | 3.3e-08 | 0.000 | 0 | latitudes -37.93 -37.93 75.54 75.54  longitudes 0.0 180.0 90.0 270.0
+   s = 0.866025
+      0.02634116 | 43 | 43 | 1.3e-05 | 0.008 | 0 | latitudes -17.80 -17.80 -17.80 90.00  longitudes 0.0 240.0 120.0 312.0
+      0.02911997 | 14 | 0 | 2.3e-08 | 0.000 | 0 | latitudes -78.03 0.00 0.00 78.03  longitudes 0.0 106.9 253.1 0.0
+      0.02985764 | 6 | 6 | 1.3e-05 | 0.007 | 1 | latitudes -90.00 0.00 0.00 90.00  longitudes 0.0 127.9 307.9 62.6
+      0.03945231 | 46 | 0 | 2.5e-08 | 0.000 | 0 | latitudes -27.96 -27.96 27.96 27.96  longitudes 0.0 180.0 270.0 90.0
+      0.05717988 | 2 | 2 | two cone points closer than 2 deg, no test | latitudes -90.00 -90.00 90.00 90.00  longitudes 0.0 181.3 157.1 354.3
+      0.05962172 | 7 | 0 | 3.5e-08 | 0.000 | 0 | latitudes -69.15 -33.99 79.37 79.37  longitudes 0.0 180.0 299.1 60.9
+      0.06171972 | 1 | 0 | 4.7e-09 | 0.000 | 0 | latitudes -80.61 -80.61 42.19 42.19  longitudes 0.0 180.0 90.0 270.0
+      0.06186210 | 1 | 1 | two cone points closer than 2 deg, no test | latitudes -89.99 -89.99 42.26 42.26  longitudes 0.0 186.8 55.6 235.6
+   s = 0.92
+      0.02709429 | 34 | 34 | 1.7e-05 | 0.007 | 0 | latitudes -90.00 19.77 19.77 19.77  longitudes 0.0 201.4 81.4 321.4
+      0.03267594 | 8 | 8 | 2.2e-05 | 0.006 | 0 | latitudes -90.00 0.00 0.00 90.00  longitudes 0.0 303.7 123.7 19.6
+      0.03720244 | 72 | 0 | 1.3e-08 | 0.000 | 0 | latitudes -31.71 -31.71 31.71 31.71  longitudes 0.0 180.0 90.0 270.0
+      0.08506712 | 3 | 0 | 4.0e-08 | 0.000 | 0 | latitudes -84.38 -84.38 46.07 46.07  longitudes 0.0 180.0 270.0 90.0
+      0.08510873 | 1 | 1 | two cone points closer than 2 deg, no test | latitudes -46.09 -46.09 90.00 90.00  longitudes 0.0 180.0 91.0 26.2
+      0.08932256 | 1 | 0 | 2.3e-08 | 0.000 | 0 | latitudes -82.71 -82.71 36.21 73.63  longitudes 0.0 114.8 237.4 57.4
+      0.32383079 | 1 | 1 | two cone points closer than 2 deg, no test | latitudes -89.74 -89.60 -89.49 90.00  longitudes 0.0 277.3 128.0 124.3
+   s = 0.96
+      0.03089843 | 17 | 17 | 2.0e-05 | 0.007 | 0 | latitudes -90.00 21.70 21.70 21.70  longitudes 0.0 174.0 294.0 54.0
+      0.03548481 | 98 | 0 | 1.5e-08 | 0.000 | 0 | latitudes -34.00 -34.00 34.00 34.00  longitudes 0.0 180.0 270.0 90.0
+      0.04198020 | 4 | 4 | 5.1e-05 | 0.010 | 0 | latitudes -90.00 0.00 0.00 90.00  longitudes 0.0 149.2 329.2 38.2
+      0.13938965 | 1 | 0 | 3.1e-08 | 0.000 | 0 | latitudes -78.29 -37.31 85.24 85.24  longitudes 0.0 180.0 306.6 53.4
+   s = 0.99
+      0.03427977 | 118 | 0 | 1.6e-08 | 0.000 | 0 | latitudes -35.47 -35.47 35.47 35.47  longitudes 0.0 180.0 270.0 90.0
+      0.04435874 | 2 | 2 | 2.6e-05 | 0.002 | 0 | latitudes -24.02 -24.02 -24.02 90.00  longitudes 0.0 240.0 120.0 295.8
+   600 end points, 590 with cone points at least 2 deg apart, 166 of these with a cone point within 0.1 deg of a pole; not stationary: 1
+   PASS  every end point is in a group
+   PASS  the end point V = 0.03068763 at s = 0.80 is the only one that is not stationary
+
+5. the polar orbit
+   minimum 0.0339079475, latitudes -35.90 -35.90 35.90 35.90  longitudes 0.0 180.0 270.0 90.0
+   PASS  every component of its gradient is below 1e-7 in the regular chart
+   the other stationary points as printed (0.01 deg in latitude, 0.1 deg in longitude): V - minimum in the log | nearest cone point to a pole, deg | largest gradient component | distance to the stationary point, deg | V - minimum there | negative eigenvalues there, in the log
+      0.002375 | 37.65 | 7.8e-05 | 0.038 | 0.002375 | 1, 1
+      0.013472 | 50.27 | 2.0e-05 | 0.010 | 0.013472 | 1, 1
+      0.015635 | 46.50 | 1.8e-06 | 0.004 | 0.015635 | 2, 2
+      0.053140 | 45.10 | two cone points coincide in the digits printed, no test
+      0.087681 | 16.57 | two cone points coincide in the digits printed, no test
+      0.259697 | 7.45 | two cone points coincide in the digits printed, no test
+   PASS  the three stationary points with a line of their own in the survey are stationary within 0.1 deg of the printed positions, with the values and the counts of the log
+
+PASS

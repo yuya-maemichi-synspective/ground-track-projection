@@ -1,0 +1,31 @@
+mpmath 1.3.0, 30 digits; configuration: equator at longitudes +-arccos(2/5), sin(latitude) = +-15/16 at longitude pi
+s = 39/50, 4096 panels: zonal part in [0.001082612, 0.001085744], azimuthal part in [0.025612129, 0.025689825]
+V(A*) in [0.026694740, 0.026775570], V_s(A_M) in [0.026850621780, 0.026850621780], V(A*) - V_s(A_M) in [-1.558816e-04, -7.505212e-05]
+  s in [39/50, 313/400]: derivative of the smooth part below -0.133104
+  s in [313/400, 157/200]: derivative of the smooth part below -0.136563
+  s in [157/200, 63/80]: derivative of the smooth part below -0.140109
+  s in [63/80, 79/100]: derivative of the smooth part below -0.143744
+  s in [79/100, 317/400]: derivative of the smooth part below -0.147472
+  s in [317/400, 159/200]: derivative of the smooth part below -0.151295
+  s in [159/200, 319/400]: derivative of the smooth part below -0.155216
+  s in [319/400, 4/5]: derivative of the smooth part below -0.159240
+  s in [4/5, 321/400]: derivative of the smooth part below -0.163369
+  s in [321/400, 161/200]: derivative of the smooth part below -0.167607
+  s in [161/200, 323/400]: derivative of the smooth part below -0.171958
+  s in [323/400, 81/100]: derivative of the smooth part below -0.176426
+  s in [81/100, 13/16]: derivative of the smooth part below -0.181015
+  s in [13/16, 163/200]: derivative of the smooth part below -0.185730
+  s in [163/200, 327/400]: derivative of the smooth part below -0.190574
+  s in [327/400, 41/50]: derivative of the smooth part below -0.195552
+  s in [41/50, 329/400]: derivative of the smooth part below -0.200670
+  s in [329/400, 33/40]: derivative of the smooth part below -0.205932
+  s in [33/40, 331/400]: derivative of the smooth part below -0.211343
+  s in [331/400, 83/100]: derivative of the smooth part below -0.216910
+derivative below -0.133104 on all 20 intervals of [39/50, 83/100], 1024 panels
+sin 51.26 deg < 39/50 < sin 51.27 deg
+10 s
+PASS
+
+real	0m9.649s
+user	0m9.604s
+sys	0m0.027s

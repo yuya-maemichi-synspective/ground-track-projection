@@ -1,0 +1,11 @@
+Python 3.13.18 python-flint 0.9.0 bits 128
+cells per phase 256 unordered pairs with repetition 33153 coefficients 165765
+minimum coefficient 0 [0.029554829095952 +/- 3.40e-16]
+minimum coefficient 1 [0.031168166170797 +/- 2.43e-16]
+minimum coefficient 2 [0.048628852757109 +/- 1.15e-16]
+minimum coefficient 3 [0.044449091555070 +/- 1.50e-17]
+minimum coefficient 4 [0.068417755226035 +/- 6.39e-17]
+one-column error bound [0.000471000000000 +/- 3e-20] vertex mean ceiling at target [0.0293937210031341 +/- 4.67e-17]
+four-mode bound > 0.029, surplus over statement 3 > 0.001898
+projected sum through mode 3 at equatorial antipodes [0.0268843643940369 +/- 3.33e-17]
+PASS

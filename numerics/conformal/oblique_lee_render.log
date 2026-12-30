@@ -1,0 +1,19 @@
+rule: of the 96 starts 0, 1, ..., 95 min after the newest epoch of the fleet, the one with the largest smallest |latitude|
+      over the start of every track, its end after 96 min and, for STRIX-1 and STRIX-6, its end after 3 h
+newest epoch: 2026-12-07 06:49:23 UTC
+start: 78 min after it, 2026-12-07 08:07:23 UTC; smallest |latitude| of an end 12.19 deg; with the start at the newest epoch 0.00 deg
+geodetic latitude [deg]   start | after 96 min | after 3 h
+   STRIX-1                   35.89 |        47.05 |     12.19
+   STRIX-3                   74.63 |        70.21 |         -
+   STRIX-4                  -36.29 |       -31.77 |         -
+   STRIX-2                   63.92 |        66.10 |         -
+   STRIX-5                   38.26 |        37.66 |         -
+   STRIX-6                  -50.25 |       -50.17 |    -36.75
+   STRIX-7                  -15.04 |       -15.70 |         -
+   STRIX-8                  -14.26 |       -15.38 |         -
+   STRIX-9                  -32.94 |       -33.34 |         -
+   STRIX-10                  37.19 |        36.92 |         -
+   STRIX-12                 -13.36 |       -12.44 |         -
+   STRIX-13                  38.03 |        37.92 |         -
+wrote numerics/conformal/oblique_lee_tiled.png
+wrote numerics/conformal/oblique_lee_unfolded.png

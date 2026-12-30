@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: dataset
+title: "Uniform apparent speed of satellite ground tracks: the dispersion of the log scale factor of a conformal world map"
+authors:
+  - family-names: Maemichi
+    given-names: Yuya
+version: "2026-12-29"
+repository-code: "https://github.com/yuya-maemichi-synspective/ground-track-projection"
+license:
+  - CC-BY-4.0
+  - Apache-2.0

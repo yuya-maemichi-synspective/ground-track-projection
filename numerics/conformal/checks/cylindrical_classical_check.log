@@ -1,0 +1,10 @@
+12 tracks, highest latitude 82.61 deg
+plate carree: axis ratio at 85 deg 11.5
+      sigma_ls  mean 0.2087  SSO group 0.5289  38-50 group 0.1020  max 0.5331
+      CV        mean 0.3007  SSO group 0.8895  38-50 group 0.1044  max 0.9023
+Lambert cylindrical equal-area: axis ratio at 85 deg 131.6
+      sigma_ls  mean 0.2274  SSO group 0.5951  38-50 group 0.1049  max 0.6006
+      CV        mean 0.3367  SSO group 1.0214  38-50 group 0.1084  max 1.0367
+Mercator: axis ratio at 85 deg 1.0
+      sigma_ls  mean 0.2246  SSO group 0.5917  38-50 group 0.1022  max 0.5968
+      CV        mean 0.2694  SSO group 0.7688  38-50 group 0.1029  max 0.7775

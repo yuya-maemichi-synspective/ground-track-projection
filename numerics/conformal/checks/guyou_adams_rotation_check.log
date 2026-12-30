@@ -1,0 +1,19 @@
+pyproj 3.8.0 PROJ 9.8.1
+1. peirce_q, the three shapes
+   max |ln k(diamond) - ln k(square)| = 1.76e-09 over 3992 points
+   max |ln k(horizontal) - ln k(square)| = 2.87e-09 over 3992 points
+2. closed form with four cone points: standard deviation of ln k - closed form
+   peirce_q +shape=square   equator, 45 deg off the central meridian         2.52e-07
+   peirce_q +shape=square   latitudes +-45 deg on the meridians 90 deg off   3.91e-01
+   peirce_q +shape=square   poles and the equator 90 deg off                 3.36e-01
+   guyou                    equator, 45 deg off the central meridian         3.78e-01
+   guyou                    latitudes +-45 deg on the meridians 90 deg off   3.83e-07
+   guyou                    poles and the equator 90 deg off                 1.76e-01
+   adams_hemi               equator, 45 deg off the central meridian         3.30e-01
+   adams_hemi               latitudes +-45 deg on the meridians 90 deg off   1.76e-01
+   adams_hemi               poles and the equator 90 deg off                 3.96e-07
+3. rotations of the sphere
+   guyou: rotation by 90 deg about the equatorial axis through longitude 90 deg; cone points to those of peirce_q within 0.0e+00 deg;
+      ln k(peirce_q after the rotation) - ln k(guyou): mean -5.48e-09, standard deviation 3.62e-07, 3995 points
+   adams_hemi: rotation by the same, then 45 deg about the polar axis; cone points to those of peirce_q within 0.0e+00 deg;
+      ln k(peirce_q after the rotation) - ln k(adams_hemi): mean +3.30e-10, standard deviation 3.86e-07, 3991 points

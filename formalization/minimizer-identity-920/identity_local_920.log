@@ -1,0 +1,5 @@
+box: |t_j - t0| <= 0.002 with tanh(t0) = -s 3677/10000, |lam_2 - 2pi/3|, |lam_3 - 4pi/3| <= 0.002, |x|, |y| <= 0.02; 4096 panels
+eigenvalues of the midpoint [0.0147  0.01625 0.03656 0.05201 0.07201 0.13741 0.26975]
+largest radius of an entry 7.06e-03, tail 1.4e-09, g_1 [0.17096265 +/- 1.29e-9]
+smallest row margin of Q^T (H_c - RHO) Q 0.00282
+PASS

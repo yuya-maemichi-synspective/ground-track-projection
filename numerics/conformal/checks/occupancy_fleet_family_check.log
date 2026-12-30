@@ -1,0 +1,36 @@
+
+fleet_2026-10-15.json: 11 satellites, inclinations [37.8648, 38.0469, 38.1557, 41.9285, 41.9887, 43.0163, 44.9072, 50.2796, 97.4344, 97.6438, 97.6767]
+  Peirce's square                              F_mean 0.21025  F_max 0.22933  
+  Lee vertex-up                                F_mean 0.20136  F_max 0.22277  
+  M*, alpha 58.6, beta 56.6                    F_mean 0.17345  F_max 0.19926  
+  regular member of M, 54.74                   F_mean 0.17592  F_max 0.19450  
+ minimizing F_mean
+    M(alpha, beta)                             F_mean 0.17333  F_max 0.19967  alpha 58.57 beta 57.52
+    two-ring family                            F_mean 0.17889  F_max 0.29595  latitude 58.98
+    pole-triangle family                       F_mean 0.19627  F_max 0.24047  latitude of the parallel -15.35
+ minimizing F_max
+    M(alpha, beta)                             F_mean 0.17707  F_max 0.19383  alpha 54.61 beta 52.31
+    two-ring family                            F_mean 0.21041  F_max 0.21290  latitude 16.55
+    pole-triangle family                       F_mean 0.20837  F_max 0.21720  latitude of the parallel -21.78
+  per-satellite best known: mean 0.12763  max 0.18504
+   0.0833 0.0842 0.0847 0.1041 0.1044 0.1101 0.1212 0.1567 0.1850 0.1850 0.1850
+
+fleet_2026-12-07.json: 12 satellites, inclinations [37.8667, 38.0175, 38.0495, 38.1574, 41.928, 41.99, 43.0173, 44.9085, 50.2842, 97.4284, 97.6519, 97.6808]
+  Peirce's square                              F_mean 0.20942  F_max 0.22933  
+  Lee vertex-up                                F_mean 0.20159  F_max 0.22282  
+  M*, alpha 58.6, beta 56.6                    F_mean 0.17254  F_max 0.19926  
+  regular member of M, 54.74                   F_mean 0.17481  F_max 0.19451  
+ minimizing F_mean
+    M(alpha, beta)                             F_mean 0.17236  F_max 0.19958  alpha 58.47 beta 57.61
+    two-ring family                            F_mean 0.17294  F_max 0.30333  latitude 59.73
+    pole-triangle family                       F_mean 0.19552  F_max 0.24254  latitude of the parallel -14.98
+ minimizing F_max
+    M(alpha, beta)                             F_mean 0.17608  F_max 0.19383  alpha 54.61 beta 52.31
+    two-ring family                            F_mean 0.21060  F_max 0.21290  latitude 16.56
+    pole-triangle family                       F_mean 0.20908  F_max 0.21723  latitude of the parallel -21.79
+    descent of F_mean, eight coordinates       F_mean 0.17236  F_max 0.19958  latitudes +58.5 -58.5 -0.0 +0.0; longitudes 0.0 0.0 237.6 122.4
+    descent of F_mean, eight coordinates       F_mean 0.19552  F_max 0.24254  latitudes +90.0 -15.0 -15.0 -15.0; longitudes 0.0 358.2 118.2 238.2
+    descent of F_mean, eight coordinates       F_mean 0.19406  F_max 0.21753  latitudes +65.1 -3.2 -19.4 -19.4; longitudes 0.0 180.0 289.3 70.7
+    descent of F_mean, eight coordinates       F_mean 0.17236  F_max 0.19958  latitudes +58.5 -58.5 +0.0 -0.0; longitudes 0.0 0.0 122.4 237.6
+  per-satellite best known: mean 0.12400  max 0.18504
+   0.0833 0.0841 0.0842 0.0847 0.1041 0.1044 0.1101 0.1212 0.1567 0.1850 0.1850 0.1850

@@ -1,0 +1,5 @@
+a [1.2757759 +/- 7.71e-9] b [5.9895833 +/- 3.34e-8] zonal factor [13.5042 +/- 2.06e-5] second derivative in a phase [118.51770 +/- 1.34e-6]
+hole: {'PL': 660, 'PH': 897, 'XA': 39, 'XB': 46, 'YA': 82, 'YB': 89} phases -0.5584 to -0.1948 rad, angles within (1.9144, 2.2580) x (4.0252, 4.3688) rad
+s=9200/10000 max_step=0/10000 leaves=1140763 skipped=35702 vertices=1189079 independent=192205 angular_cells=11890345472 min_units=65537/2^30 unresolved=0 
+runtime_seconds=16.6
+PASS

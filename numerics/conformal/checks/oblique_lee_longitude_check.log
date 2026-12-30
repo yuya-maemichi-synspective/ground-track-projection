@@ -1,0 +1,105 @@
+12 satellites, 24 h, step 10 s; meridian pair at 36 longitudes, every 10 deg, and at 35 W
+
+1. comparisons with the records
+   PASS  window from each satellite's own epoch: Peirce 0.2111 0.2336 and oblique Lee at 35 W 0.1750 0.1963, as in oblique_lee_window_check.log
+   PASS  window from each satellite's own epoch: the reductions at 35 W, 17.1 % and 16.0 %, as in oblique_lee_window_check.log
+   PASS  window from the newest epoch of the fleet: Peirce 0.2127 0.2335 and oblique Lee at 35 W 0.1770 0.2001, as in oblique_lee_window_check.log
+   PASS  window from the newest epoch of the fleet: the reductions at 35 W, 16.8 % and 14.3 %, as in oblique_lee_window_check.log
+   PASS  window from each satellite's own epoch: the row at 40 W of oblique_lee_start_scan_check.log, 0.1721 0.1927 18.47 17.53
+   PASS  window from each satellite's own epoch: the row at 30 W of oblique_lee_start_scan_check.log, 0.1769 0.1985 16.21 15.04
+
+2. turns of the cone points about the axis
+   smallest over the turns: 1.0000 deg, at a turn of 1 deg
+   PASS  no turn of 1 to 359 deg brings the four points onto themselves: the period in longitude is the full circle, and every longitude is computed
+
+3. window from each satellite's own epoch: sigma_ls mean, maximum; reduction against Peirce in percent, mean, maximum
+   Peirce             0.211135 0.233611
+   oblique Lee, 180 W 0.174999 0.194938    17.1152  16.5543
+   oblique Lee, 170 W 0.174781 0.197488    17.2185  15.4630
+   oblique Lee, 160 W 0.172599 0.192049    18.2520  17.7912
+   oblique Lee, 150 W 0.174475 0.197158    17.3634  15.6041
+   oblique Lee, 140 W 0.176490 0.198550    16.4087  15.0080
+   oblique Lee, 130 W 0.177158 0.200267    16.0925  14.2731
+   oblique Lee, 120 W 0.177149 0.201255    16.0967  13.8502
+   oblique Lee, 110 W 0.176392 0.206049    16.4554  11.7981
+   oblique Lee, 100 W 0.175904 0.197676    16.6865  15.3822
+   oblique Lee, 90 W  0.173654 0.195458    17.7523  16.3317
+   oblique Lee, 80 W  0.176736 0.199818    16.2925  14.4655
+   oblique Lee, 70 W  0.176852 0.197726    16.2376  15.3609
+   oblique Lee, 60 W  0.174164 0.199693    17.5103  14.5190
+   oblique Lee, 50 W  0.173909 0.199029    17.6313  14.8032
+   oblique Lee, 40 W  0.172132 0.192663    18.4732  17.5283
+   oblique Lee, 35 W  0.175044 0.196280    17.0937  15.9797
+   oblique Lee, 30 W  0.176904 0.198481    16.2130  15.0378
+   oblique Lee, 20 W  0.177495 0.198199    15.9328  15.1583
+   oblique Lee, 10 W  0.177269 0.199675    16.0400  14.5265
+   oblique Lee, 0     0.178546 0.201555    15.4351  13.7220
+   oblique Lee, 10 E  0.174902 0.193600    17.1609  17.1271
+   oblique Lee, 20 E  0.174558 0.196990    17.3241  15.6759
+   oblique Lee, 30 E  0.175287 0.200214    16.9784  14.2960
+   oblique Lee, 40 E  0.175834 0.197744    16.7195  15.3531
+   oblique Lee, 50 E  0.176315 0.198200    16.4919  15.1580
+   oblique Lee, 60 E  0.175718 0.197315    16.7747  15.5367
+   oblique Lee, 70 E  0.174528 0.197190    17.3382  15.5904
+   oblique Lee, 80 E  0.174042 0.201329    17.5683  13.8188
+   oblique Lee, 90 E  0.176250 0.198975    16.5226  14.8263
+   oblique Lee, 100 E 0.175000 0.194998    17.1146  16.5287
+   oblique Lee, 110 E 0.176127 0.204100    16.5810  12.6325
+   oblique Lee, 120 E 0.175469 0.199147    16.8925  14.7526
+   oblique Lee, 130 E 0.172387 0.194496    18.3522  16.7437
+   oblique Lee, 140 E 0.175325 0.207506    16.9606  11.1744
+   oblique Lee, 150 E 0.174002 0.197299    17.5873  15.5437
+   oblique Lee, 160 E 0.175134 0.197579    17.0513  15.4237
+   oblique Lee, 170 E 0.177683 0.199454    15.8436  14.6214
+
+4. window from the newest epoch of the fleet: sigma_ls mean, maximum; reduction against Peirce in percent, mean, maximum
+   Peirce             0.212653 0.233490
+   oblique Lee, 180 W 0.175858 0.204445    17.3031  12.4398
+   oblique Lee, 170 W 0.175080 0.199928    17.6687  14.3740
+   oblique Lee, 160 W 0.172704 0.200422    18.7859  14.1625
+   oblique Lee, 150 W 0.175196 0.197462    17.6144  15.4304
+   oblique Lee, 140 W 0.174607 0.196217    17.8913  15.9637
+   oblique Lee, 130 W 0.176287 0.198110    17.1012  15.1527
+   oblique Lee, 120 W 0.175066 0.197531    17.6753  15.4008
+   oblique Lee, 110 W 0.172284 0.195013    18.9835  16.4793
+   oblique Lee, 100 W 0.174971 0.196921    17.7202  15.6620
+   oblique Lee, 90 W  0.173710 0.193486    18.3133  17.1330
+   oblique Lee, 80 W  0.176886 0.200257    16.8195  14.2334
+   oblique Lee, 70 W  0.178209 0.198496    16.1973  14.9875
+   oblique Lee, 60 W  0.175224 0.193855    17.6012  16.9749
+   oblique Lee, 50 W  0.174698 0.205452    17.8482  12.0084
+   oblique Lee, 40 W  0.174010 0.195388    18.1718  16.3185
+   oblique Lee, 35 W  0.176964 0.200147    16.7827  14.2805
+   oblique Lee, 30 W  0.175883 0.199180    17.2912  14.6944
+   oblique Lee, 20 W  0.177913 0.202028    16.3366  13.4746
+   oblique Lee, 10 W  0.176149 0.197499    17.1660  15.4146
+   oblique Lee, 0     0.175644 0.197321    17.4037  15.4907
+   oblique Lee, 10 E  0.172987 0.200656    18.6528  14.0622
+   oblique Lee, 20 E  0.174584 0.195104    17.9021  16.4401
+   oblique Lee, 30 E  0.173588 0.199771    18.3703  14.4415
+   oblique Lee, 40 E  0.177598 0.206907    16.4846  11.3851
+   oblique Lee, 50 E  0.176723 0.198155    16.8961  15.1336
+   oblique Lee, 60 E  0.175200 0.203526    17.6124  12.8332
+   oblique Lee, 70 E  0.175033 0.197143    17.6909  15.5667
+   oblique Lee, 80 E  0.173378 0.195841    18.4690  16.1244
+   oblique Lee, 90 E  0.177419 0.205851    16.5689  11.8373
+   oblique Lee, 100 E 0.175819 0.197546    17.3213  15.3944
+   oblique Lee, 110 E 0.176013 0.198592    17.2299  14.9462
+   oblique Lee, 120 E 0.175633 0.198273    17.4086  15.0831
+   oblique Lee, 130 E 0.173896 0.192979    18.2254  17.3502
+   oblique Lee, 140 E 0.173233 0.197996    18.5375  15.2017
+   oblique Lee, 150 E 0.175204 0.195284    17.6107  16.3629
+   oblique Lee, 160 E 0.176278 0.197068    17.1057  15.5990
+   oblique Lee, 170 E 0.177374 0.199267    16.5899  14.6574
+
+5. over the 36 longitudes of the circle
+   window from each satellite's own epoch: reduction of the mean from 15.4351 (0) to 18.4732 (40 W)
+   window from each satellite's own epoch: reduction of the maximum from 11.1744 (140 E) to 17.7912 (160 W)
+   window from the newest epoch of the fleet: reduction of the mean from 16.1973 (70 W) to 18.9835 (110 W)
+   window from the newest epoch of the fleet: reduction of the maximum from 11.3851 (40 E) to 17.3502 (130 E)
+   PASS  window from each satellite's own epoch: the oblique Lee map is below Peirce's map in the mean at every longitude
+   PASS  window from each satellite's own epoch: the oblique Lee map is below Peirce's map in the maximum at every longitude
+   PASS  window from the newest epoch of the fleet: the oblique Lee map is below Peirce's map in the mean at every longitude
+   PASS  window from the newest epoch of the fleet: the oblique Lee map is below Peirce's map in the maximum at every longitude
+
+PASS

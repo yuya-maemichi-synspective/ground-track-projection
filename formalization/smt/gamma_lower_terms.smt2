@@ -1,0 +1,12 @@
+(set-logic QF_NRA)
+; configuration-theory.md, section 6: on the lower bracket every grouped term of the critical form of Gamma is negative.
+(declare-const s Real)
+(declare-const p Real)
+(declare-const h0 Real)
+(declare-const h2 Real)
+(assert (and (> p (/ 314159 100000)) (< p (/ 314160 100000)) (> s (/ 9 100)) (< s (/ 10 100))))
+(assert (= (* h0 p s) 1))
+(assert (= (* h2 s s) (* h0 (- 1 (* 2 s s)))))
+(check-sat-using qfnra-nlsat)
+(assert (not (and (> h0 3) (< (+ (- (* 24 h0 h0)) (* 22 h0)) 0) (> h2 0) (< (- (* 2 p s) (* 2 s s) 4) 0) (< (+ (- (* 12 s)) (* 8 s s s)) 0))))
+(check-sat-using qfnra-nlsat)

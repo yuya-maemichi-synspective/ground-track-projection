@@ -1,0 +1,10 @@
+1. the three best end points: coarse grid; F_mean / F_max on the grid 720 by 1440
+   PASS  0.193469; 0.177856 / 0.194838, recorded 0.1935; 0.1779 / 0.1948
+   PASS  0.193554; 0.179340 / 0.194848, recorded 0.1936; 0.1793 / 0.1948
+   PASS  0.193609; 0.177032 / 0.194954, recorded 0.1936; 0.1770 / 0.1950
+
+2. the end point with the lowest F_max on the grid 720 by 1440
+   number 1 of the three: F_mean 0.177856   F_max 0.194838
+   PASS  F_max as in signatures_fleet_check.log, part 3: 0.1948
+
+PASS

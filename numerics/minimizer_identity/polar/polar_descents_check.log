@@ -1,0 +1,3 @@
+one evaluation: 0.84 ms
+smallest value 0.0339079475, excess over the two-ring minimum -1.30e-11
+V = 0.03390795  (+-0.00000)  latitudes (np.float64(-35.9), np.float64(-35.9), np.float64(35.9), np.float64(35.9))  count 240  |grad| 1.1e-08

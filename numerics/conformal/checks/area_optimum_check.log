@@ -1,0 +1,37 @@
+p2 (2,2,2,2): best of 60 starts 0.20238422; starts within 1e-7 of the best: 60; worst start 0.202384
+   Jensen minimum 0.20238422
+   separations 1-2: 109.47, 1-3: 109.47, 1-4: 109.47, 2-3: 109.47, 2-4: 109.47, 3-4: 109.47   (orders [2, 2, 2, 2])
+p3 (3,3,3): best of 60 starts 0.28602864; starts within 1e-7 of the best: 60; worst start 0.286029
+   Jensen minimum 0.28602864
+   separations 1-2: 120.00, 1-3: 120.00, 2-3: 120.00; triple product 9.5e-09 (0 = on one great circle)   (orders [3, 3, 3])
+p4 (4,4,2): best of 60 starts 0.29906333; starts within 1e-7 of the best: 60; worst start 0.299063
+   separations 1-2: 136.35, 1-3: 111.83, 2-3: 111.83; triple product 3.6e-09 (0 = on one great circle)   (orders [4, 4, 2])
+p6 (6,3,2): best of 60 starts 0.30472590; starts within 1e-7 of the best: 60; worst start 0.304726
+   separations 1-2: 136.50, 1-3: 120.62, 2-3: 102.88; triple product 7.6e-09 (0 = on one great circle)   (orders [6, 3, 2])
+
+2. cross-signature lower bound
+   p2 minimum 0.202384;  Li2(1/3) = 0.366213 <= 3/8, so sigma*^2 <= 41/32 - pi^2/8 = 0.047549
+   p3: Q = 1.333333, bound on sigma^2 0.070044, on sigma 0.264658
+   p4: Q = 1.375000, bound on sigma^2 0.076762, on sigma 0.277060
+   p6: Q = 1.388889, bound on sigma^2 0.079001, on sigma 0.281072
+   41/32 - pi^2/8 < 7/6 - pi^2/9  is  11/96 = 0.114583 < pi^2/72 = 0.137078
+
+3. Gram-matrix formulation for p4 and p6
+   p4 (4,4,2): sigma_mu_area = 0.29906333; separations 1-2 136.3496, 1-3 111.8252, 2-3 111.8252 deg
+      elliptope solve (SLSQP, 8 feasible of 8 starts): objective 0.3378537181 against 0.3378537181; largest entry difference 2.5e-08; spread of objective over starts 7.2e-16
+      eigenvalues of B: 9.2e-17, 1.276435, 1.723565  (rank two); largest off-diagonal entry -0.371776 (points distinct)
+      pair objective 0.337854; smallest value with two points coincident (third antipodal) 0.616850
+      KKT: v = [0.389029 0.389029 0.289263], lambda = v^2; |sum v_j A_j| / |v| = 5.6e-09; |S B| = 1.3e-09; smallest eigenvalue of S -4.2e-17
+   p6 (6,3,2): sigma_mu_area = 0.30472590; separations 1-2 136.4966, 1-3 120.6215, 2-3 102.8819 deg
+      elliptope solve (SLSQP, 8 feasible of 8 starts): objective 0.3332685534 against 0.3332685534; largest entry difference 4.0e-09; spread of objective over starts 3.0e-14
+      eigenvalues of B: 1.1e-16, 1.208001, 1.791999  (rank two); largest off-diagonal entry -0.222943 (points distinct)
+      pair objective 0.333269; smallest value with two points coincident (third antipodal) 0.548311
+      KKT: v = [0.411388 0.363161 0.290511], lambda = v^2; |sum v_j A_j| / |v| = 1.0e-08; |S B| = 2.6e-09; smallest eigenvalue of S -4.6e-18
+
+4. weighted Jensen bound sigma_mu_area^2 >= 1 - pi^2/6 + pi^2 Q/24 + ((4 - Q)/4) Li2((2 - Q)/(4 - Q))
+   p2: Q = 1, argument 1/3, bound on sigma 0.202384
+   p3: Q = 4/3, argument 1/4, bound on sigma 0.286029
+   p4: Q = 11/8, argument 5/21, bound on sigma 0.295301
+   p6: Q = 25/18, argument 11/47, bound on sigma 0.298353
+   p4 bound minus p3 minimum, in sigma^2, exact rational lower bound with pi^2 > 9.8696: 0.005390 > 0: True
+   p6 bound minus p3 minimum, in sigma^2, exact rational lower bound with pi^2 > 9.8696: 0.007202 > 0: True

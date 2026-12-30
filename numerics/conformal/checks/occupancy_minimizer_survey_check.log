@@ -1,0 +1,9 @@
+s = 0.8: Mercator 0.031752; equatorial pair 0.027007, cap points at 70.12 deg; pole-triangle 0.027269, parallel at 15.81 deg; poles and equator 0.030816; two-ring 0.041575, rings at 22.12 deg
+s = 0.866025: Mercator 0.057180; equatorial pair 0.029120, cap points at 78.03 deg; pole-triangle 0.026341, parallel at 17.80 deg; poles and equator 0.029858; two-ring 0.039452, rings at 27.96 deg
+s = 0.92: Mercator 0.100412; equatorial pair 0.032676, cap points at 90.00 deg; pole-triangle 0.027094, parallel at 19.77 deg; poles and equator 0.032676; two-ring 0.037202, rings at 31.71 deg
+s = 0.96: Mercator 0.172872; equatorial pair 0.041980, cap points at 90.00 deg; pole-triangle 0.030898, parallel at 21.70 deg; poles and equator 0.041980; two-ring 0.035485, rings at 34.00 deg
+s = 0.99: Mercator 0.338745; equatorial pair 0.071262, cap points at 90.00 deg; pole-triangle 0.044359, parallel at 24.02 deg; poles and equator 0.071262; two-ring 0.034280, rings at 35.47 deg
+s = 1.0: Mercator infinite; two-ring 0.033908, rings at 35.90 deg
+s = 0.77: largest |d2T/dU2| on 2000001 phases 1.891427 at U = -90.0 deg; s/(1 - s^2) = 1.891427; s^3/(1 - s^2)^2 = 2.7547
+s = 0.779: largest |d2T/dU2| on 2000001 phases 1.981387 at U = -90.0 deg; s/(1 - s^2) = 1.981387; s^3/(1 - s^2)^2 = 3.0583
+s = 0.92: largest |d2T/dU2| on 2000001 phases 5.989583 at U = -90.0 deg; s/(1 - s^2) = 5.989583; s^3/(1 - s^2)^2 = 33.0051

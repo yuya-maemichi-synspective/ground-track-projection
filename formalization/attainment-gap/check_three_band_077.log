@@ -1,0 +1,22 @@
+Python 3.13.18 NumPy 2.5.3 python-flint 0.9.0 FLINT 3.6.0 Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39
+c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0 -std=c++17 -O3 -fno-fast-math -ffp-contract=off
+fleet_s: 0.76922337 < sin(50.2842 degrees) < 0.76922338
+s=7200/10000 max_step=50/10000 leaves=558276 skipped=21084 vertices=581759 independent=241039 angular_cells=292320256 min_units=1048607/2^30 unresolved=0
+s=7250/10000 max_step=50/10000 leaves=589656 skipped=21769 vertices=614475 independent=237583 angular_cells=345883648 min_units=1048594/2^30 unresolved=0
+s=7300/10000 max_step=50/10000 leaves=623942 skipped=22404 vertices=650541 independent=234489 angular_cells=412138496 min_units=1048584/2^30 unresolved=0
+s=7350/10000 max_step=50/10000 leaves=664193 skipped=23257 vertices=693057 independent=231454 angular_cells=508539648 min_units=1048583/2^30 unresolved=0
+s=7400/10000 max_step=50/10000 leaves=713862 skipped=24593 vertices=744865 independent=228693 angular_cells=647302144 min_units=1048590/2^30 unresolved=0
+s=7450/10000 max_step=50/10000 leaves=779690 skipped=26361 vertices=812443 independent=225898 angular_cells=863918336 min_units=1048581/2^30 unresolved=0
+s=7500/10000 max_step=50/10000 leaves=873703 skipped=28682 vertices=908981 independent=223312 angular_cells=1236177152 min_units=1048591/2^30 unresolved=0
+s=7525/10000 max_step=25/10000 leaves=499125 skipped=18952 vertices=519663 independent=168559 angular_cells=528065536 min_units=1048588/2^30 unresolved=0
+s=7550/10000 max_step=25/10000 leaves=517900 skipped=19617 vertices=539392 independent=167446 angular_cells=609622528 min_units=1048602/2^30 unresolved=0
+s=7575/10000 max_step=25/10000 leaves=540431 skipped=20418 vertices=562832 independent=166429 angular_cells=710480640 min_units=1048577/2^30 unresolved=0
+s=7600/10000 max_step=25/10000 leaves=571339 skipped=21489 vertices=594185 independent=165292 angular_cells=852999424 min_units=1048591/2^30 unresolved=0
+s=7620/10000 max_step=20/10000 leaves=562567 skipped=21280 vertices=581557 independent=161252 angular_cells=857680128 min_units=1048581/2^30 unresolved=0
+s=7640/10000 max_step=20/10000 leaves=593113 skipped=22153 vertices=612234 independent=160368 angular_cells=1003308544 min_units=1048591/2^30 unresolved=0
+s=7660/10000 max_step=20/10000 leaves=636705 skipped=23746 vertices=656935 independent=159531 angular_cells=1224988672 min_units=1048580/2^30 unresolved=0
+s=7680/10000 max_step=20/10000 leaves=715664 skipped=26241 vertices=737733 independent=158722 angular_cells=1672291072 min_units=1048579/2^30 unresolved=0
+s=7700/10000 max_step=20/10000 leaves=804191 skipped=27761 vertices=831739 independent=158010 angular_cells=2465191168 min_units=1048579/2^30 unresolved=0
+anchor_leaves=10244357 vertices=10642391 angular_cells=14230907392 minimum=1048577/2^30
+closed_slabs=15 uniform_gap=1/1024 unresolved=0 runtime_seconds=23.449
+PASS

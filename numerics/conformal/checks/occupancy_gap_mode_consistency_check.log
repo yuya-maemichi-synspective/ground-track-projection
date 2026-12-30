@@ -1,0 +1,24 @@
+1. s = 0.72, xi = (0.807, -0.807), 180 deg: projection less V_s(A_M) -0.0000973989, correction 0.0187507136, sum less V_s(A_M) +0.0186533147, L_(s,2) less V_s(A_M) -0.0000953487
+2. the variance less the corrected bound, 12 random configurations with a cone point in each cap
+   s 0.770 caps  78.3  -70.7: variance 0.091329  projection 0.031436  correction 0.000684
+   s 0.707 caps  76.3  -73.7: variance 0.119938  projection 0.025130  correction 0.005055
+   s 0.689 caps  59.9  -76.9: variance 0.139948  projection 0.031781  correction 0.021073
+   s 0.735 caps  69.5  -81.0: variance 0.142338  projection 0.077822  correction 0.001104
+   s 0.688 caps  85.4  -68.1: variance 0.248749  projection 0.044592  correction 0.022263
+   s 0.747 caps  67.5  -89.7: variance 0.193490  projection 0.046147  correction 0.027026
+   s 0.775 caps  56.7  -89.9: variance 0.302733  projection 0.047031  correction 0.023561
+   s 0.723 caps  89.7  -61.3: variance 0.075867  projection 0.020436  correction 0.011158
+   s 0.723 caps  47.8  -80.2: variance 0.134510  projection 0.025463  correction 0.009147
+   s 0.680 caps  85.9  -64.7: variance 0.148565  projection 0.036481  correction 0.016799
+   s 0.714 caps  85.4  -79.3: variance 0.075809  projection 0.016020  correction 0.017839
+   s 0.743 caps  50.1  -77.0: variance 0.092950  projection 0.022748  correction 0.024658
+   smallest variance less corrected bound: 0.041950
+3. smallest value less V_s(A_M) of the larger of the corrected bound and L_(s,2), 40 descents each
+   s = 0.71: +0.008152 at (+0.000, +0.000, 120.7 deg); there projection +0.008068, correction 0.000084
+   s = 0.72: +0.007137 at (-0.000, +0.000, 121.7 deg); there projection +0.007032, correction 0.000105
+   s = 0.73: +0.006017 at (+0.000, -0.000, 122.7 deg); there projection +0.005887, correction 0.000130
+   s = 0.74: +0.004781 at (-0.000, +0.000, 236.3 deg); there projection +0.004623, correction 0.000158
+   s = 0.75: +0.003417 at (-0.000, +0.000, 235.2 deg); there projection +0.003228, correction 0.000189
+   s = 0.76: +0.001914 at (-0.000, +0.000, 126.0 deg); there projection +0.001691, correction 0.000223
+   s = 0.77: +0.000255 at (+0.000, -0.000, 232.8 deg); there projection -0.000004, correction 0.000259
+   s = 0.7788: -0.001346 at (+0.000, -0.000, 128.3 deg); there projection -0.001640, correction 0.000294

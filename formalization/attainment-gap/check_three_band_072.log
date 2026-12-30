@@ -1,0 +1,14 @@
+Python 3.13.18 python-flint 0.9.0 FLINT 3.6.0 NumPy 2.5.3 Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39
+kappa=3 panels 512 latitude cells 96 angle cells per circle 96 modes 5 Arb bits 96 unit 1/268435456
+s=[710/1000,711/1000] zonal=88652 angular_triples=63444 angular_boxes=584699904 failed=0 min_units=268470 example=None
+s=[711/1000,712/1000] zonal=88517 angular_triples=63579 angular_boxes=585944064 failed=0 min_units=268496 example=None
+s=[712/1000,713/1000] zonal=88420 angular_triples=63676 angular_boxes=586838016 failed=0 min_units=268451 example=None
+s=[713/1000,714/1000] zonal=88303 angular_triples=63793 angular_boxes=587916288 failed=0 min_units=268440 example=None
+s=[714/1000,715/1000] zonal=88201 angular_triples=63895 angular_boxes=588856320 failed=0 min_units=268438 example=None
+s=[715/1000,716/1000] zonal=88079 angular_triples=64017 angular_boxes=589980672 failed=0 min_units=268550 example=None
+s=[716/1000,717/1000] zonal=87982 angular_triples=64114 angular_boxes=590874624 failed=0 min_units=268439 example=None
+s=[717/1000,718/1000] zonal=87842 angular_triples=64254 angular_boxes=592164864 failed=0 min_units=268445 example=None
+s=[718/1000,719/1000] zonal=87724 angular_triples=64372 angular_boxes=593252352 failed=0 min_units=268443 example=None
+s=[719/1000,720/1000] zonal=87563 angular_triples=64533 angular_boxes=594736128 failed=0 min_units=268446 example=None
+coverage=[71/100,18/25] slabs=10 leaves=5896144515 unresolved=0 minimum=268438/268435456 runtime_seconds=149.510
+PASS

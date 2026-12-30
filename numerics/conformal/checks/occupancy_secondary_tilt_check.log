@@ -1,0 +1,36 @@
+1. the rule and the first variations
+   285 and 571 nodes on a piece at 50 digits: largest difference of a first variation 1.2271488e-50
+   against central differences of the variance at a configuration off the symmetry: largest difference 6.7e-09
+2. the event at the recorded centre: V_x = 0 and H_o (1, k, m) = 0
+   V_b, V_tc, V_theta, V_chi: 5.5620625e-48, 3.0034035e-48, -2.0110597e-48, 1.1939314e-49
+   V_y, V_d, V_l on the fixed space: 5.7553185e-51, -1.0215504e-52, -6.6748596e-52
+   the odd components of the derivative of the gradient along (1, k, m): -6.0486458e-27, -4.5674885e-29, -6.4432026e-29; the even ones: -3.7024578e-37, -2.4156079e-37, -3.9044304e-39, -1.2609676e-38
+3. the Hessian at the centre, normalized by the Euclidean metric
+   largest asymmetry 5.4350125e-25; largest entry between the even and the odd coordinates 2.4512788e-39
+   even block: -0.0300767706135, -0.0189543315679, 0.131412067484, 0.404495356614
+   odd block: -2.6723881591e-23, 0.0292434654062, 0.270057645196
+4. the constants of the reduction; enclosures of the note in brackets
+   g = (1/2) D_w^2 V_x: -3.5124634663, -0.660483811887, 0.367499080352, 0.0040809098377; tangent of the branch dx/ds: 5.27581251748, 0.981876899559, 0.0185129962475, -1.06603354427; nu^2 = 2.2681943802
+   direct fourth-order coefficient: -2.93258102049 [-2.93259, -2.93257]
+   correction (1/2) g^T H_e^-1 g: -22.025192542 [-22.02521, -22.02518]
+   reduced coefficient: 19.0926115215 [19.0926, 19.09263]
+   slope of the eigenvalue: -10.1213812325 [-10.122, -10.12]
+   amplitude coefficient A: 0.364046808434 [0.3639, 0.3642]
+   the same in the mean equatorial ordinate: 0.241722508728 [0.2415, 0.2419]
+   in the mean equatorial ordinate: direct -15.0872664279, correction -113.313134636, reduced 98.2258682083, derivative of the second-order coefficient -11.4786300157
+5. the branch from s_2 along the recorded polynomial: residual of (V_b / b, V_tc, V_theta, V_chi / b)
+   b = 2.4e-5: s = 0.123072292678, t_c = 0.718284489533, theta = 0.949003262141, chi / b = -0.185347745278, residual 5.420778e-31
+   b = 0.0012: s = 0.123078363998, t_c = 0.718290473327, theta = 0.949003380088, chi / b = -0.185362967055, residual 1.693982e-38
+   b = 0.006: s = 0.123224041455, t_c = 0.718434031746, theta = 0.949006205615, chi / b = -0.185728529541, residual 6.7223882e-39
+   b = 0.012: s = 0.123678144177, t_c = 0.718881296465, theta = 0.949014957229, chi / b = -0.186872075008, residual 1.3836784e-38
+   b = 0.018: s = 0.124431187907, t_c = 0.719622227309, theta = 0.949029281435, chi / b = -0.188781926851, residual 1.4847468e-38
+   b = 0.024: s = 0.125477625436, t_c = 0.720650240053, theta = 0.949048790054, chi / b = -0.191464095704, residual 2.4632139e-38
+   at the ordinate of the event the polynomial differs from the centre by 5.9470385e-36
+   at b = 0: s = 0.123072290249, K = -0.185347739; minimizer of the family there (p, eta) = (0.2377420604, 1.1946429328) against (0.2377420601, 1.1946429354); delta_T = +1.2e-17; -m / (p L) = -0.185347739
+6. stationary points near the event, at 30 digits
+   branch from s_2 at s - s* = -1e-4: gradient 3.3118965e-27, negative eigenvalues 2, eigenvalues -0.0290268, -0.0187689, 0.00100811, 0.0293883, 0.131438, 0.270067, 0.404551
+   branch from s_2 at s - s* = 1e-4: gradient 3.1732317e-27, negative eigenvalues 3, eigenvalues -0.0311605, -0.0191042, -0.00101589, 0.0291079, 0.131386, 0.270048, 0.404439
+   born at the event, y = 0.002: s - s* = 6.844229325e-5, |y| / sqrt(s - s*) = 0.24175069, (d, l) / y = (-0.3613059, 0.04296112): gradient 2.584598e-31, negative eigenvalues 2, eigenvalues -0.0316281, -0.0192686, 0.00130176, 0.0293181, 0.131393, 0.270041, 0.404461
+   born at the event, y = 0.001: s - s* = 1.711356521e-5, |y| / sqrt(s - s*) = 0.24172956, (d, l) / y = (-0.3611962, 0.04282843): gradient 1.5411295e-29, negative eigenvalues 2, eigenvalues -0.0304673, -0.0190452, 0.000340737, 0.0292618, 0.131407, 0.270053, 0.404487
+   born at the event, y = 0.0005: s - s* = 4.27857838e-6, |y| / sqrt(s - s*) = 0.24172427, (d, l) / y = (-0.3611687, 0.04279517): gradient 2.0125968e-31, negative eigenvalues 2, eigenvalues -0.0301745, -0.018978, 8.62465e-5, 0.029248, 0.131411, 0.270057, 0.404493
+   born at the event, y = -0.0005: s - s* = 4.27857838e-6, |y| / sqrt(s - s*) = 0.24172427, (d, l) / y = (-0.3611687, 0.04279517): gradient 6.3074206e-31, negative eigenvalues 2, eigenvalues -0.0301745, -0.018978, 8.62465e-5, 0.029248, 0.131411, 0.270057, 0.404493

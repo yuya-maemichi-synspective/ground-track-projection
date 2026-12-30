@@ -1,0 +1,74 @@
+
+s = 0.65  V_s(A_M) = 0.009347  min_Ce V_s - V_s(A_M) = +0.016407  minimizer: theta = 58.87 deg, cap latitude 59.10 deg
+  L_(s,2) - V_s(A_M): smallest -0.002703 at xi = [-0.05  0.05]
+  L_(s,3) - V_s(A_M): smallest +0.001473 at xi = [-0.702 -0.621  0.393]
+  L_(s,4) - V_s(A_M): smallest +0.004275 at xi = [-0.724 -0.643  0.643  0.724]
+  L^P,  6 modes: smallest - V_s(A_M) -0.000497 at (xi_b, xi_c, lam_bc) = (np.float64(0.9), np.float64(-0.9), np.float64(152.5)); grid points at or below V_s(A_M): 3, |xi| up to 1.0; two equatorial points: at or below V_s(A_M) for lam_bc in no lam_bc; at the longitude difference 2 theta of the minimizer min_Ce V_s - L^P = 0.005151
+  L^P, 12 modes: smallest - V_s(A_M) -0.000000 at (xi_b, xi_c, lam_bc) = (np.float64(1.0), np.float64(-1.0), np.float64(180.0)); grid points at or below V_s(A_M): 1, |xi| up to 1.0; two equatorial points: at or below V_s(A_M) for lam_bc in no lam_bc; at the longitude difference 2 theta of the minimizer min_Ce V_s - L^P = 0.004237
+  L^P, 24 modes: smallest - V_s(A_M) -0.000000 at (xi_b, xi_c, lam_bc) = (np.float64(1.0), np.float64(-1.0), np.float64(180.0)); grid points at or below V_s(A_M): 1, |xi| up to 1.0; two equatorial points: at or below V_s(A_M) for lam_bc in no lam_bc; at the longitude difference 2 theta of the minimizer min_Ce V_s - L^P = 0.003964
+
+s = 0.68  V_s(A_M) = 0.011918  min_Ce V_s - V_s(A_M) = +0.013805  minimizer: theta = 59.67 deg, cap latitude 60.94 deg
+  L_(s,2) - V_s(A_M): smallest -0.005617 at xi = [-0.048  0.048]
+  L_(s,3) - V_s(A_M): smallest -0.001607 at xi = [-0.698 -0.622  0.386]
+  L_(s,4) - V_s(A_M): smallest +0.001058 at xi = [-0.718 -0.643  0.643  0.718]
+  L^P,  6 modes: smallest - V_s(A_M) -0.000814 at (xi_b, xi_c, lam_bc) = (np.float64(0.9), np.float64(-0.9), np.float64(159.8)); grid points at or below V_s(A_M): 5, |xi| up to 1.0; two equatorial points: at or below V_s(A_M) for lam_bc in no lam_bc; at the longitude difference 2 theta of the minimizer min_Ce V_s - L^P = 0.004324
+  L^P, 12 modes: smallest - V_s(A_M) -0.000198 at (xi_b, xi_c, lam_bc) = (np.float64(0.9), np.float64(-0.9), np.float64(170.2)); grid points at or below V_s(A_M): 3, |xi| up to 1.0; two equatorial points: at or below V_s(A_M) for lam_bc in no lam_bc; at the longitude difference 2 theta of the minimizer min_Ce V_s - L^P = 0.003472
+  L^P, 24 modes: smallest - V_s(A_M) -0.000000 at (xi_b, xi_c, lam_bc) = (np.float64(1.0), np.float64(-1.0), np.float64(180.0)); grid points at or below V_s(A_M): 1, |xi| up to 1.0; two equatorial points: at or below V_s(A_M) for lam_bc in no lam_bc; at the longitude difference 2 theta of the minimizer min_Ce V_s - L^P = 0.003217
+
+s = 0.7  V_s(A_M) = 0.014003  min_Ce V_s - V_s(A_M) = +0.011770  minimizer: theta = 60.29 deg, cap latitude 62.25 deg
+  L_(s,2) - V_s(A_M): smallest -0.007907 at xi = [-0.046  0.046]
+  L_(s,3) - V_s(A_M): smallest -0.003995 at xi = [-0.694 -0.62   0.377]
+  L_(s,4) - V_s(A_M): smallest -0.001423 at xi = [-0.714 -0.642  0.642  0.714]
+  L^P,  6 modes: smallest - V_s(A_M) -0.001090 at (xi_b, xi_c, lam_bc) = (np.float64(0.9), np.float64(-0.9), np.float64(170.5)); grid points at or below V_s(A_M): 5, |xi| up to 1.0; two equatorial points: at or below V_s(A_M) for lam_bc in no lam_bc; at the longitude difference 2 theta of the minimizer min_Ce V_s - L^P = 0.003844
+  L^P, 12 modes: smallest - V_s(A_M) -0.000455 at (xi_b, xi_c, lam_bc) = (np.float64(0.9), np.float64(-0.9), np.float64(180.0)); grid points at or below V_s(A_M): 3, |xi| up to 1.0; two equatorial points: at or below V_s(A_M) for lam_bc in no lam_bc; at the longitude difference 2 theta of the minimizer min_Ce V_s - L^P = 0.003031
+  L^P, 24 modes: smallest - V_s(A_M) -0.000141 at (xi_b, xi_c, lam_bc) = (np.float64(0.9), np.float64(-0.9), np.float64(180.0)); grid points at or below V_s(A_M): 2, |xi| up to 1.0; two equatorial points: at or below V_s(A_M) for lam_bc in no lam_bc; at the longitude difference 2 theta of the minimizer min_Ce V_s - L^P = 0.002787
+
+s = 0.72  V_s(A_M) = 0.016453  min_Ce V_s - V_s(A_M) = +0.009429  minimizer: theta = 61.01 deg, cap latitude 63.62 deg
+  L_(s,2) - V_s(A_M): smallest -0.010536 at xi = [-0.045  0.045]
+  L_(s,3) - V_s(A_M): smallest -0.006715 at xi = [-0.69  -0.619  0.368]
+  L_(s,4) - V_s(A_M): smallest -0.004241 at xi = [-0.709 -0.64   0.64   0.709]
+  L^P,  6 modes: smallest - V_s(A_M) -0.001435 at (xi_b, xi_c, lam_bc) = (np.float64(0.9), np.float64(-0.9), np.float64(180.0)); grid points at or below V_s(A_M): 9, |xi| up to 1.0; two equatorial points: at or below V_s(A_M) for lam_bc in no lam_bc; at the longitude difference 2 theta of the minimizer min_Ce V_s - L^P = 0.003421
+  L^P, 12 modes: smallest - V_s(A_M) -0.000783 at (xi_b, xi_c, lam_bc) = (np.float64(0.9), np.float64(-0.9), np.float64(180.0)); grid points at or below V_s(A_M): 5, |xi| up to 1.0; two equatorial points: at or below V_s(A_M) for lam_bc in no lam_bc; at the longitude difference 2 theta of the minimizer min_Ce V_s - L^P = 0.002644
+  L^P, 24 modes: smallest - V_s(A_M) -0.000478 at (xi_b, xi_c, lam_bc) = (np.float64(0.9), np.float64(-0.9), np.float64(180.0)); grid points at or below V_s(A_M): 5, |xi| up to 1.0; two equatorial points: at or below V_s(A_M) for lam_bc in no lam_bc; at the longitude difference 2 theta of the minimizer min_Ce V_s - L^P = 0.002411
+
+s = 0.74  V_s(A_M) = 0.019343  min_Ce V_s - V_s(A_M) = +0.006712  minimizer: theta = 61.84 deg, cap latitude 65.08 deg
+  L_(s,2) - V_s(A_M): smallest -0.013571 at xi = [-0.044  0.044]
+  L_(s,3) - V_s(A_M): smallest -0.009838 at xi = [-0.685 -0.617  0.358]
+  L_(s,4) - V_s(A_M): smallest -0.007471 at xi = [-0.704 -0.638  0.638  0.704]
+  L^P,  6 modes: smallest - V_s(A_M) -0.002106 at (xi_b, xi_c, lam_bc) = (np.float64(0.8), np.float64(-0.8), np.float64(180.0)); grid points at or below V_s(A_M): 13, |xi| up to 1.0; two equatorial points: at or below V_s(A_M) for lam_bc in no lam_bc; at the longitude difference 2 theta of the minimizer min_Ce V_s - L^P = 0.003057
+  L^P, 12 modes: smallest - V_s(A_M) -0.001219 at (xi_b, xi_c, lam_bc) = (np.float64(0.8), np.float64(-0.8), np.float64(180.0)); grid points at or below V_s(A_M): 7, |xi| up to 1.0; two equatorial points: at or below V_s(A_M) for lam_bc in no lam_bc; at the longitude difference 2 theta of the minimizer min_Ce V_s - L^P = 0.002313
+  L^P, 24 modes: smallest - V_s(A_M) -0.000944 at (xi_b, xi_c, lam_bc) = (np.float64(0.8), np.float64(-0.8), np.float64(180.0)); grid points at or below V_s(A_M): 7, |xi| up to 1.0; two equatorial points: at or below V_s(A_M) for lam_bc in no lam_bc; at the longitude difference 2 theta of the minimizer min_Ce V_s - L^P = 0.002087
+
+s = 0.76  V_s(A_M) = 0.022768  min_Ce V_s - V_s(A_M) = +0.003527  minimizer: theta = 62.81 deg, cap latitude 66.63 deg
+  L_(s,2) - V_s(A_M): smallest -0.017093 at xi = [-0.043  0.043]
+  L_(s,3) - V_s(A_M): smallest -0.013453 at xi = [-0.68  -0.615  0.347]
+  L_(s,4) - V_s(A_M): smallest -0.011208 at xi = [-0.699 -0.635  0.635  0.699]
+  L^P,  6 modes: smallest - V_s(A_M) -0.003192 at (xi_b, xi_c, lam_bc) = (np.float64(0.8), np.float64(-0.8), np.float64(180.0)); grid points at or below V_s(A_M): 29, |xi| up to 1.0; two equatorial points: at or below V_s(A_M) for lam_bc in [139.75, 180.00] deg; at the longitude difference 2 theta of the minimizer min_Ce V_s - L^P = 0.002754
+  L^P, 12 modes: smallest - V_s(A_M) -0.002330 at (xi_b, xi_c, lam_bc) = (np.float64(0.8), np.float64(-0.8), np.float64(180.0)); grid points at or below V_s(A_M): 20, |xi| up to 1.0; two equatorial points: at or below V_s(A_M) for lam_bc in no lam_bc; at the longitude difference 2 theta of the minimizer min_Ce V_s - L^P = 0.002038
+  L^P, 24 modes: smallest - V_s(A_M) -0.002070 at (xi_b, xi_c, lam_bc) = (np.float64(0.8), np.float64(-0.8), np.float64(180.0)); grid points at or below V_s(A_M): 18, |xi| up to 1.0; two equatorial points: at or below V_s(A_M) for lam_bc in no lam_bc; at the longitude difference 2 theta of the minimizer min_Ce V_s - L^P = 0.001816
+
+s = 0.77  V_s(A_M) = 0.024718  min_Ce V_s - V_s(A_M) = +0.001724  minimizer: theta = 63.36 deg, cap latitude 67.45 deg
+  L_(s,2) - V_s(A_M): smallest -0.019070 at xi = [-0.042  0.042]
+  L_(s,3) - V_s(A_M): smallest -0.015479 at xi = [-0.677 -0.614  0.34 ]
+  L_(s,4) - V_s(A_M): smallest -0.013304 at xi = [-0.696 -0.634  0.634  0.696]
+  L^P,  6 modes: smallest - V_s(A_M) -0.004071 at (xi_b, xi_c, lam_bc) = (np.float64(0.7), np.float64(-0.7), np.float64(180.0)); grid points at or below V_s(A_M): 37, |xi| up to 1.0; two equatorial points: at or below V_s(A_M) for lam_bc in [112.00, 180.00] deg; at the longitude difference 2 theta of the minimizer min_Ce V_s - L^P = 0.002627
+  L^P, 12 modes: smallest - V_s(A_M) -0.003205 at (xi_b, xi_c, lam_bc) = (np.float64(0.7), np.float64(-0.7), np.float64(180.0)); grid points at or below V_s(A_M): 32, |xi| up to 1.0; two equatorial points: at or below V_s(A_M) for lam_bc in [123.75, 180.00] deg; at the longitude difference 2 theta of the minimizer min_Ce V_s - L^P = 0.001923
+  L^P, 24 modes: smallest - V_s(A_M) -0.002962 at (xi_b, xi_c, lam_bc) = (np.float64(0.7), np.float64(-0.7), np.float64(180.0)); grid points at or below V_s(A_M): 30, |xi| up to 1.0; two equatorial points: at or below V_s(A_M) for lam_bc in [127.25, 180.00] deg; at the longitude difference 2 theta of the minimizer min_Ce V_s - L^P = 0.001700
+
+s = 0.7788  V_s(A_M) = 0.026584  min_Ce V_s - V_s(A_M) = +0.000004  minimizer: theta = 63.88 deg, cap latitude 68.20 deg
+  L_(s,2) - V_s(A_M): smallest -0.020945 at xi = [-0.042  0.042]
+  L_(s,3) - V_s(A_M): smallest -0.017402 at xi = [-0.675 -0.612  0.334]
+  L_(s,4) - V_s(A_M): smallest -0.015292 at xi = [-0.694 -0.632  0.632  0.694]
+  L^P,  6 modes: smallest - V_s(A_M) -0.005017 at (xi_b, xi_c, lam_bc) = (np.float64(0.6), np.float64(-0.6), np.float64(180.0)); grid points at or below V_s(A_M): 40, |xi| up to 1.0; two equatorial points: at or below V_s(A_M) for lam_bc in [99.25, 180.00] deg; at the longitude difference 2 theta of the minimizer min_Ce V_s - L^P = 0.002530
+  L^P, 12 modes: smallest - V_s(A_M) -0.004165 at (xi_b, xi_c, lam_bc) = (np.float64(0.6), np.float64(-0.6), np.float64(180.0)); grid points at or below V_s(A_M): 39, |xi| up to 1.0; two equatorial points: at or below V_s(A_M) for lam_bc in [106.75, 180.00] deg; at the longitude difference 2 theta of the minimizer min_Ce V_s - L^P = 0.001835
+  L^P, 24 modes: smallest - V_s(A_M) -0.003929 at (xi_b, xi_c, lam_bc) = (np.float64(0.6), np.float64(-0.6), np.float64(180.0)); grid points at or below V_s(A_M): 39, |xi| up to 1.0; two equatorial points: at or below V_s(A_M) for lam_bc in [109.00, 180.00] deg; at the longitude difference 2 theta of the minimizer min_Ce V_s - L^P = 0.001610
+
+smallest L_(s,3) and L_(s,4) less V_s(A_M)
+  s = 0.655: +0.000996  +0.003775
+  s = 0.66: +0.000505  +0.003262
+  s = 0.665: +0.000000  +0.002734
+  s = 0.67: -0.000520  +0.002191
+  s = 0.675: -0.001055  +0.001633
+  s = 0.68: -0.001607  +0.001058
+  s = 0.685: -0.002176  +0.000466
+  s = 0.69: -0.002764  -0.000144

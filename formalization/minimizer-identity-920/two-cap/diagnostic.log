@@ -1,0 +1,5 @@
+64-node split quadrature with weighted QR, seed 230025
+vertex comparisons 360 largest absolute discrepancy 1.610e-15
+96 off-grid checks, smallest slack in transfer upper bound 0.0004441029
+equatorial antipodes, N=3 and N=4 0.02688436439404 0.02955482909595
+PASS

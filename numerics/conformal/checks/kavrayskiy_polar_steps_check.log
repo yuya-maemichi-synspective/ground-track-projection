@@ -1,0 +1,27 @@
+1. mean over six nodes: inclination | sigma_ls, CV_eps by reeval.py | sigma_ls, CV_eps by the differences
+   i =     0: 0.000002 0.000002 | 0.000002 0.000002
+   i =     2: 0.000271 0.000271 | 0.000271 0.000271
+   i =     5: 0.001653 0.001653 | 0.001653 0.001653
+   i =    15: 0.014383 0.014380 | 0.014383 0.014379
+   i =    30: 0.052894 0.052827 | 0.052892 0.052826
+   i =    45: 0.108158 0.108642 | 0.108155 0.108640
+   i =    55: 0.153339 0.157159 | 0.153335 0.157154
+   i =    65: 0.208032 0.223920 | 0.208026 0.223912
+   i =    75: 0.280499 0.336468 | 0.280488 0.336445
+   i =  82.6: 0.358678 0.526264 | 0.358680 0.526211
+   i =    87: 0.415703 0.860585 | 0.415837 0.859930
+   i =    90: 0.187830 0.207267 | 0.327811 0.207269
+   i =  97.4: 0.365510 0.530758 | 0.365489 0.530645
+   PASS  the speed of reeval.py is that of the definition within a relative 1e-5 in every step of every track
+   PASS  the first two columns are those of reeval_sweep.md in its three decimals
+   PASS  away from 90 deg no step turns by more than 90 deg
+   largest difference between the two pairs of columns away from 90 deg, in either measure: 0.0007
+2. i = 90: node | steps that turn by more than 90 deg | per orbit | smallest turn, deg | farthest midpoint from a pole, deg | smallest speed by the differences over the median | sigma_ls by reeval.py | by the differences | by the differences without these steps
+     0 | 30 | 1.97 | 180.0 | 0.306 | 117.6 | 0.1883 | 0.3284 | 0.1774
+    60 | 30 | 1.97 | 180.0 | 0.306 | 117.5 | 0.1862 | 0.3270 | 0.1747
+   120 | 30 | 1.97 | 180.0 | 0.306 | 118.0 | 0.1887 | 0.3282 | 0.1772
+   180 | 30 | 1.97 | 180.0 | 0.306 | 117.4 | 0.1868 | 0.3275 | 0.1758
+   240 | 30 | 1.97 | 180.0 | 0.306 | 117.1 | 0.1890 | 0.3282 | 0.1773
+   300 | 30 | 1.97 | 180.0 | 0.306 | 118.1 | 0.1880 | 0.3276 | 0.1760
+   PASS  every one of these steps is among those that CV_eps leaves out
+PASS

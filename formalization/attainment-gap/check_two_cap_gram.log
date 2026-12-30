@@ -1,0 +1,16 @@
+Python 3.13.18 numpy 2.5.3 flint 0.9.0 FLINT 3.6.0 Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39
+c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0 -std=c++17 -O3 -fno-fast-math -ffp-contract=off
+kappa=2 modes=40 coupled_modes=3 cap_coupling_rounds=1 phase_cells=4096 angle_cells=2048 margin=2^-18 second_derivatives=49,740
+s=7775/10000 max_step=1/10000 leaves=6902 skipped=375 vertices=7472 band_only=2006 angular_cells=3633856 min_units=66062/2^34 unresolved=0
+s=7776/10000 max_step=1/10000 leaves=6963 skipped=379 vertices=7537 band_only=2003 angular_cells=3821376 min_units=67263/2^34 unresolved=0
+s=7777/10000 max_step=1/10000 leaves=7036 skipped=381 vertices=7614 band_only=2004 angular_cells=4023616 min_units=68432/2^34 unresolved=0
+s=7778/10000 max_step=1/10000 leaves=7110 skipped=385 vertices=7690 band_only=2004 angular_cells=4229696 min_units=69907/2^34 unresolved=0
+s=7779/10000 max_step=1/10000 leaves=7177 skipped=389 vertices=7764 band_only=1999 angular_cells=4448288 min_units=66035/2^34 unresolved=0
+s=7780/10000 max_step=1/10000 leaves=7324 skipped=403 vertices=7936 band_only=1998 angular_cells=4924736 min_units=67647/2^34 unresolved=0
+s=7781/10000 max_step=1/10000 leaves=7471 skipped=411 vertices=8095 band_only=1999 angular_cells=5337984 min_units=66942/2^34 unresolved=0
+s=7782/10000 max_step=1/10000 leaves=7750 skipped=430 vertices=8394 band_only=1998 angular_cells=6166400 min_units=65825/2^34 unresolved=0
+s=7783/10000 max_step=1/10000 leaves=8025 skipped=442 vertices=8684 band_only=1996 angular_cells=6975616 min_units=67357/2^34 unresolved=0
+s=7784/10000 max_step=1/10000 leaves=8689 skipped=489 vertices=9411 band_only=1995 angular_cells=8961280 min_units=65960/2^34 unresolved=0
+anchor_leaves=74447 vertices=80597 angular_cells=52522848 minimum=65825/2^34
+closed_slabs=9 uniform_gap=1/262144 unresolved=0 runtime_seconds=2969.799
+PASS
